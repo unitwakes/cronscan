@@ -61,4 +61,26 @@ t("python", () => {
   assert.equal(at("py/timer.timer", 2).kind, "systemd");
 });
 t("busy minutes", () => { assert.equal(res.busy_minutes[0].utc, "03:00"); assert.ok(res.busy_minutes[0].count >= 5); });
-console.log(`${n} groups passed, ${res.schedules.length} schedules`);
+
+
+// Round-1 blind-test cases
+t("round 1: python", () => {
+  const c = at("r1/c.py", 5); assert.equal(c.next, "2027-01-04T06:00:00Z"); // Celery ANDs day fields; conf.timezone Chicago
+  assert.equal(at("r1/c.py", 6).expression, "0 4 * * *"); // positional args
+  assert.equal(at("r1/aps.py", 2).expression, "30 8 * * *"); assert.equal(at("r1/aps.py", 3).zone, "Europe/Paris");
+  assert.equal(at("r1/dag.py", 4).zone, "UTC");
+  assert.equal(at("r1/pf.py", 3).platform, "Prefect schedule"); assert.equal(at("r1/pf.py", 4).platform, "Prefect deployment");
+});
+t("round 1: js/go/jvm/cs", () => {
+  assert.equal(at("r1/n.js", 1).zone, "Europe/Madrid"); assert.equal(at("r1/n.js", 4).zone, "America/Los_Angeles");
+  assert.equal(at("r1/m.go", 2).errors.length, 0); assert.equal(at("r1/m.go", 3).zone, "Asia/Tokyo"); assert.equal(at("r1/m.go", 4).kind, "every");
+  assert.equal(at("r1/Q.java", 1).zone, "America/Chicago"); assert.ok(at("r1/Q.java", 2).errors.length);
+  assert.equal(at("r1/Az.cs", 1).kind, "dynamic"); assert.equal(at("r1/Az.cs", 2).zone, "Europe/Berlin");
+});
+t("round 1: sql/yaml/json", () => {
+  assert.equal(at("r1/a.sql", 1).expression, "0 4 * * *"); assert.equal(at("r1/a.sql", 2).next, "2026-12-31T00:00:00Z"); assert.ok(at("r1/a.sql", 3).errors.length);
+  assert.ok(!res.schedules.some(s => s.file === "r1/rules.yaml"), "prometheus rate() is not a schedule");
+  assert.equal(res.schedules.filter(s => s.file === "r1/argo.yaml").length, 2);
+  assert.equal(res.schedules.filter(s => s.file === "r1/cfn.json").length, 2);
+});
+console.log("all passed");

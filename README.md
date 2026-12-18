@@ -68,8 +68,9 @@ if they share a database or an API quota.
 | systemd `*.timer` | listed (calendar syntax isn't cron: check with `systemd-analyze calendar`) |
 | any other YAML/JSON/TOML | `schedule:` / `cron:` keys with a cron-looking value, sibling `timezone` |
 
-Values built at runtime (`${...}`, `{{ ... }}`) are listed as "can't read". Test folders and test files
-are skipped unless you pass `--include-tests`.
+Values built at runtime (`${...}`, `{{ ... }}`, `%Setting%`) are listed as "can't read". Test folders and test files
+are skipped unless you pass `--include-tests`. Also skipped: `node_modules`, `vendor`, build output, files over 512 kB,
+binary files, and symlinks (never followed).
 
 Every expression goes through the same engine as [cron.unitwakes.dev](https://cron.unitwakes.dev/):
 plain-English description, day-of-month/day-of-week OR rule, short months, `*/N` restarts, steps

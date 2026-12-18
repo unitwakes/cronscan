@@ -39,7 +39,7 @@ if (opt.tz && !validTz(opt.tz)) { console.error(`unknown time zone "${opt.tz}"`)
 if (!["none", "error", "warning"].includes(opt.failOn)) { console.error(`--fail-on takes error or warning`); process.exit(2); }
 
 let res;
-try { res = scan(opt.path, { tz: opt.tz, tests: !!opt.tests }); } catch (e) { console.error(`cronscan: ${e.message}`); process.exit(2); }
+try { res = scan(opt.path, { tz: opt.tz, tests: !!opt.tests }); } catch (e) { console.error(e.code === "ENOENT" ? `cronscan: no such file or directory: ${opt.path}` : `cronscan: ${e.message}`); process.exit(2); }
 const S = res.schedules;
 const tty = process.stdout.isTTY && !process.env.NO_COLOR;
 const c = (code, s) => (tty ? `\x1b[${code}m${s}\x1b[0m` : s);

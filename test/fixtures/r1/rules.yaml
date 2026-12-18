@@ -1,0 +1,3 @@
+groups:
+  - rules:
+    - expr: rate(http_requests_total[5m]) > 1

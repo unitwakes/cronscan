@@ -1,0 +1,2 @@
+{"Resources":{"R":{"Type":"AWS::Events::Rule","Properties":{
+  "ScheduleExpression": "cron(0 6 ? * 2 *)"}}, "S": {"Properties": {"ScheduleExpression": "rate(1 minutes)"}}}}

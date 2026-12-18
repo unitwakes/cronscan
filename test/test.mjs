@@ -96,3 +96,9 @@ t("round 2: comments, strings, zone leaks", () => {
   assert.equal(at("r2/ap.py", 5).warnings.length, 0);
 });
 console.log("round 2 passed");
+t("round 3: regex literals, C# verbatim, Kotlin nested comments", () => {
+  const n = f => res.schedules.filter(s => s.file === f).length;
+  assert.ok(n("r3/j.js") >= 7); assert.equal(n("r3/d.cs"), 7);
+  assert.ok(!res.schedules.some(s => s.file === "r3/c.kt" && s.expression === "59 1 * * * *"));
+});
+console.log("round 3 passed");

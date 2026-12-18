@@ -11,6 +11,8 @@ const KIND_TEXT = {
   interval: e => `Every ${e}, counted from when pg_cron started the job.`,
   airflow_once: () => "Runs once (@once).",
   every: e => `Fixed interval (${e.replace(/^@every\s+/, "")}) from when the scheduler started, not clock times.`,
+  aps_day: e => `APScheduler day expression ${e.replace(/^day=/, "")} (e.g. "last sun", "1st fri"): no cron equivalent, so no times are listed.`,
+  aps_week: e => `APScheduler trigger with year/week fields (${e}): no cron equivalent, so no times are listed.`,
   airflow_continuous: () => "Starts a new run as soon as the previous one finishes (@continuous).",
 };
 
@@ -100,7 +102,7 @@ export function evaluate(find, { now = Date.now(), tz: viewTz, count = 100 } = {
   for (const w of x.warnings) {
     if (/^Seconds field/.test(w)) r.notes.push(w);
     else if (/^Spring checks BOTH/.test(w) && andNote) r.notes.push(`${andNote} requires BOTH day fields to match (day-of-month AND day-of-week), unlike crontab, which runs when either matches. The meaning below follows ${andNote}.`);
-    else if (pg && /^L, W and # are extensions/.test(w)) continue;
+    else if ((pg || find.platform === "APScheduler") && /^L, W and # are extensions/.test(w)) continue;
     else if (!/^Read as (Quartz|Spring)/.test(w)) r.warnings.push(w);
   }
   platformChecks(r, find, expr, x);

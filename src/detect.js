@@ -161,10 +161,12 @@ D.push({
     const plat = /^vercel/i.test(b) ? ["Vercel cron", "cron", "UTC"] : /^wrangler/i.test(b) ? ["Cloudflare Workers", "cloudflare", "UTC"]
       : /^railway/i.test(b) ? ["Railway cron", "cron", "UTC"] : /^function\.json$/i.test(b) && /timerTrigger/.test(text) ? ["Azure Functions timer", "ncrontab", "UTC"] : null;
     for (const m of text.matchAll(/"(?:ScheduleExpression|schedule_expression)"\s*:\s*"((?:cron|rate|at)\([^"]*\))"/g)) {
-      const line = lineAt(text, m.index), win = text.slice(Math.max(0, m.index - 600), m.index + 600);
+      const line = lineAt(text, m.index);
+      const prevType = text.lastIndexOf('"Type"', m.index), nextType = text.indexOf('"Type"', m.index);
+      const win = text.slice(prevType < 0 ? Math.max(0, m.index - 600) : prevType, nextType < 0 ? m.index + 600 : nextType);
       const z = (win.match(/"ScheduleExpressionTimezone"\s*:\s*"([^"]+)"/) || [])[1];
       const kind = m[1].slice(0, 4) === "rate" ? "rate" : m[1].startsWith("at(") ? "once" : null;
-      out.push(kind ? { line, expr: m[1], platform: "AWS (CloudFormation JSON)", kind } : { line, expr: m[1], platform: z ? "AWS EventBridge Scheduler" : "AWS EventBridge", dialect: "aws", tz: z || "UTC", tzNote: z ? null : "EventBridge rules run in UTC" });
+      out.push(kind ? { line, expr: m[1], platform: "AWS (CloudFormation JSON)", kind } : { line, expr: m[1], platform: z || /AWS::Scheduler/.test(win) ? "AWS EventBridge Scheduler" : "AWS EventBridge", dialect: "aws", tz: z || "UTC", tzNote: z ? null : "EventBridge rules run in UTC" });
     }
     for (const m of text.matchAll(/"(schedule|crons|cronSchedule|cron|cronExpression|cron_expression)"\s*:\s*(\[[^\]]*\]|"(?:[^"\\]|\\.)*")/g)) {
       const start = lineAt(text, m.index);
@@ -215,9 +217,10 @@ D.push({
 D.push({
   id: "pg_cron",
   match: p => /\.sql$/i.test(p),
-  scan(text) {
-    const out = [];
-    for (const m of text.matchAll(/cron\.schedule(?:_in_database)?\s*\(/gi)) {
+  scan(text, path) {
+    const out = [], mk = mask(text, path);
+    for (const m of mk.code.matchAll(/cron\.schedule(?:_in_database)?\s*\(/gi)) {
+      if (mk.inStr[m.index]) continue;
       const args = [], re = /\s*(?:'((?:[^']|'')*)'|\$(\w*)\$([\s\S]*?)\$\2\$|([^,()]+))\s*(,|\))/gy;
       re.lastIndex = m.index + m[0].length;
       for (let k = 0, x; k < 4 && (x = re.exec(text)); k++) { args.push(x[1] ?? x[3] ?? (x[4] || "").trim()); if (x[5] === ")") break; }
@@ -262,6 +265,56 @@ function callArgs(text, from) {
   }
   return text.slice(open + 1, open + 400);
 }
+// Blank out comments (keeping newlines, so offsets and line numbers stay put) and mark string literals,
+// so commented-out code and code-inside-strings don't count as schedules.
+function mask(text, path) {
+  const py = /\.py$/i.test(path), sql = /\.sql$/i.test(path), hashC = py || /\.(rb|ex|exs)$/i.test(path);
+  const out = text.split(""), inStr = new Uint8Array(text.length + 1);
+  const blank = (a, b) => { for (let k = a; k < b; k++) if (out[k] !== "\n") out[k] = " "; };
+  for (let i = 0; i < text.length;) {
+    const c = text[i], two = text.slice(i, i + 2), three = text.slice(i, i + 3);
+    if ((!hashC && !sql && two === "//") || (hashC && c === "#") || (sql && two === "--")) { const e = text.indexOf("\n", i); const end = e < 0 ? text.length : e; blank(i, end); i = end; continue; }
+    if (!hashC && two === "/*") { const e = text.indexOf("*/", i + 2); const end = e < 0 ? text.length : e + 2; blank(i, end); i = end; continue; }
+    if (sql && c === "$") { const t = text.slice(i, i + 40).match(/^\$(\w*)\$/); if (t) { const e = text.indexOf(t[0], i + t[0].length); const end = e < 0 ? text.length : e + t[0].length; inStr.fill(1, i + t[0].length, end - t[0].length); i = end; continue; } }
+    if ((py || /\.(java|kt|scala)$/i.test(path)) && (three === '"""' || three === "'''")) { const e = text.indexOf(three, i + 3); const end = e < 0 ? text.length : e + 3; inStr.fill(1, i + 3, end - 3); i = end; continue; }
+    if (c === '"' || c === "'" || c === "`") {
+      if (c === "'" && /\.(java|kt|cs|go|rs|scala)$/i.test(path) && text[i + 2] === "'") { i += 3; continue; } // char literal
+      let j = i + 1;
+      while (j < text.length && text[j] !== c && (c === "`" || text[j] !== "\n")) j += text[j] === "\\" ? 2 : 1;
+      inStr.fill(1, i + 1, j); i = j + 1; continue;
+    }
+    i++;
+  }
+  return { code: out.join(""), inStr };
+}
+// Split call arguments at top-level commas (outside quotes and brackets).
+function topArgs(args) {
+  const parts = []; let depth = 0, q = null, start = 0;
+  for (let i = 0; i < args.length; i++) {
+    const ch = args[i];
+    if (q) { if (ch === "\\") i++; else if (ch === q) q = null; continue; }
+    if (ch === '"' || ch === "'" || ch === "`") q = ch;
+    else if ("([{".includes(ch)) depth++;
+    else if (")]}".includes(ch)) depth--;
+    else if (ch === "," && depth === 0) { parts.push(args.slice(start, i)); start = i + 1; }
+  }
+  parts.push(args.slice(start));
+  return parts.map(x => x.trim()).filter(Boolean);
+}
+const isFn = a => /=>|^\s*(async\s+)?function\b|^\s*\w+\s*$/.test(a);
+// Zone from an options argument, ignoring callbacks.
+const optZone = (args, re) => zoneOf(topArgs(args).slice(1).filter(a => !isFn(a)).join(","), re);
+// Nearest enclosing call (one of the openers) whose argument list contains position `at`.
+function enclosing(text, at, opener) {
+  const from = Math.max(0, at - 2000), before = text.slice(from, at);
+  for (const o of [...before.matchAll(opener)].reverse()) {
+    const start = from + o.index, open = text.indexOf("(", start);
+    const args = callArgs(text, start);
+    if (open >= 0 && open < at && open + 1 + args.length >= at) return args;
+  }
+  return null;
+}
+const PYZONE = /(?:timezone|tz|execution_timezone)\s*=\s*(?:(?:pendulum\.timezone|ZoneInfo|pytz\.timezone|gettz|tz\.gettz)\s*\(\s*)?["']([^"']+)["']/;
 const zoneOf = (s, re) => { const m = s && s.match(re); return m ? m[1] : null; };
 const IANA = /["'`]((?:Africa|America|Antarctica|Asia|Atlantic|Australia|Europe|Indian|Pacific|Etc)\/[A-Za-z0-9_+\-\/]+|UTC)["'`]/;
 const CODE_RULES = [
@@ -279,13 +332,13 @@ const CODE_RULES = [
     } },
   // NestJS @Cron('...', { timeZone })
   { lang: JS, re: new RegExp(`@Cron\\s*\\(\\s*${STR}`, "g"), f: (m, path, text) => {
-      const z = zoneOf(callArgs(text, m.index), /timeZone\s*:\s*["'`]([^"'`]+)/);
+      const z = optZone(callArgs(text, m.index), /timeZone\s*:\s*["'`]([^"'`]+)/);
       return { expr: s3(m, 1), platform: "NestJS @Cron", dialect: "node", tz: z, tzNote: z ? null : "the process's local time zone (TZ)", strict: true };
     } },
   // node-cron cron.schedule('...'), node-schedule scheduleJob('...'), new CronJob('...', fn, onComplete, start, 'Zone'), CronJob.from({cronTime}), croner Cron('...')
   { lang: JS, re: new RegExp(`(?:\\bcron\\.schedule|\\bschedule\\.scheduleJob|\\bscheduleJob|new\\s+CronJob|\\bCronJob\\.from\\s*\\(\\s*\\{[^}]*?cronTime\\s*:|\\bnew\\s+Cron|(?<![.@\\w])Cron)\\s*\\(?\\s*${STR}`, "g"), f: (m, path, text) => {
       const args = callArgs(text, m.index);
-      const z = zoneOf(args, /(?:timezone|timeZone|tz)\s*:\s*["'`]([^"'`]+)/) || (/CronJob/.test(m[0]) ? zoneOf(args.split(/,/).slice(4).join(","), IANA) : null);
+      const z = optZone(args, /(?:timezone|timeZone|tz)\s*:\s*["'`]([^"'`]+)/) || (/CronJob/.test(m[0]) ? zoneOf(topArgs(args).slice(4).join(","), IANA) : null);
       return { expr: s3(m, 1), platform: "Node.js cron library", dialect: "node", tz: z, tzNote: z ? null : "the process's local time zone (TZ)", strict: true };
     } },
   // Netlify: schedule("...", handler) or export const config = { schedule: "..." }
@@ -295,20 +348,20 @@ const CODE_RULES = [
   // Airflow DAG(schedule="..."/schedule_interval="..."), @dag(schedule=...), CronTriggerTimetable("...", timezone=...)
   { lang: PY, re: new RegExp(`\\bschedule(?:_interval)?\\s*=\\s*${STR}`, "g"), f: (m, path, text) => airflow(m, text) },
   { lang: PY, re: new RegExp(`\\bCron(?:Trigger|DataInterval)Timetable\\s*\\(\\s*(?:cron\\s*=\\s*)?${STR}`, "g"), f: (m, path, text) => {
-      const z = zoneOf(callArgs(text, m.index), /timezone\s*=\s*["']([^"']+)/);
+      const z = zoneOf(callArgs(text, m.index), PYZONE);
       return { expr: s3(m, 1), platform: "Airflow timetable", dialect: "cron", tz: z || "UTC", tzNote: z ? null : "no timezone: UTC", strict: true };
     } },
-  // Dagster ScheduleDefinition(cron_schedule="..." | [...], execution_timezone=...)
+  // Dagster ScheduleDefinition(cron_schedule="..." | [...], execution_timezone=...), @schedule(...)
   { lang: PY, re: /\bcron_schedule\s*=\s*/g, f: (m, path, text) => {
       const rest = text.slice(m.index + m[0].length, m.index + m[0].length + 600);
       const list = rest.startsWith("[") ? rest.slice(1, rest.indexOf("]")) : (rest.match(new RegExp(`^${STR}`)) || [""])[0];
-      const z = zoneOf(text.slice(Math.max(0, m.index - 600), m.index + 600).match(/ScheduleDefinition|@schedule|schedule\(/) ? text.slice(m.index - 400 < 0 ? 0 : m.index - 400, m.index + 600) : "", /execution_timezone\s*=\s*["']([^"']+)/);
+      const z = zoneOf(enclosing(text, m.index, /\b(?:ScheduleDefinition|build_schedule_from_partitioned_job|schedule)\s*\(/g), PYZONE);
       return [...list.matchAll(new RegExp(STR, "g"))].map(x => ({ expr: s3(x, 1), platform: "Dagster schedule", dialect: "cron", tz: z || "UTC", tzNote: z ? null : "no execution_timezone: UTC", strict: true }));
     } },
   // Prefect CronSchedule(cron=..., timezone=...) / Cron(...) / flow.serve(cron=...) / .deploy(cron=...)
   { lang: PY, re: new RegExp(`\\b(?:CronSchedule|Cron)\\s*\\(\\s*(?:cron\\s*=\\s*)?${STR}`, "g"), f: (m, path, text) => {
       if (!/prefect/.test(text)) return null;
-      const z = zoneOf(callArgs(text, m.index), /timezone\s*=\s*["']([^"']+)/);
+      const z = zoneOf(callArgs(text, m.index), PYZONE);
       return { expr: s3(m, 1), platform: "Prefect schedule", dialect: "cron", tz: z || "UTC", tzNote: z ? null : "no timezone: UTC", strict: true };
     } },
   { lang: PY, re: /\.(?:serve|deploy|to_deployment)\s*\(/g, f: (m, path, text) => {
@@ -318,7 +371,7 @@ const CODE_RULES = [
     } },
   // APScheduler: CronTrigger.from_crontab("..."), CronTrigger(hour=...), add_job(f, 'cron', ...), @scheduled_job('cron', ...)
   { lang: PY, re: new RegExp(`CronTrigger\\.from_crontab\\s*\\(\\s*${STR}`, "g"), f: (m, path, text) => {
-      const z = zoneOf(callArgs(text, m.index), /timezone\s*=\s*["']([^"']+)/);
+      const z = zoneOf(callArgs(text, m.index), PYZONE);
       return { expr: s3(m, 1), platform: "APScheduler", dialect: "apscheduler", tz: z, tzNote: z ? null : "the scheduler's timezone (default: local)", strict: true };
     } },
   { lang: PY, re: /(?<![.\w])CronTrigger\s*\(|\b(?:add_job|scheduled_job)\s*\(/g, f: (m, path, text) => {
@@ -360,7 +413,7 @@ function airflow(m, text) {
   if (!args.includes(m[0])) return null;
   const v = s3(m, 1);
   if (/^@(once|continuous)$/.test(v)) return { expr: v, platform: "Airflow DAG", kind: v === "@once" ? "airflow_once" : "airflow_continuous" };
-  const zone = zoneOf(args, /\btz\s*=\s*["']([^"']+)["']|pendulum\.timezone\(\s*["']([^"']+)/) || zoneOf(args, /pendulum\.timezone\(\s*["']([^"']+)/);
+  const zone = zoneOf(args, /\btz\s*=\s*["']([^"']+)["']/) || zoneOf(args, /(?:pendulum\.timezone|ZoneInfo|pytz\.timezone)\s*\(\s*["']([^"']+)/);
   return { expr: v, platform: "Airflow DAG", dialect: "cron", tz: zone || "UTC", tzNote: zone ? "from the DAG's start_date zone" : "Airflow's default_timezone (UTC unless configured); a zone-aware start_date overrides it", strict: true };
 }
 function celeryTz(text) {
@@ -370,7 +423,7 @@ function celery(args, text) {
   args = args.trim();
   const kw = {}, pos = [];
   // split top-level commas
-  for (const part of args.split(/,(?![^(]*\))/).map(x => x.trim()).filter(Boolean)) {
+  for (const part of topArgs(args)) {
     const k = part.match(/^(\w+)\s*=\s*(.*)$/s);
     const val = (k ? k[2] : part).trim(), lit = val.match(/^["']([^"']*)["']$|^(\d+)$/);
     if (!lit) return null; // a variable or expression: can't resolve
@@ -386,7 +439,13 @@ function celery(args, text) {
 }
 function apscheduler(args) {
   const kw = {};
-  for (const x of args.matchAll(/\b(year|month|day|week|day_of_week|hour|minute|second|timezone)\s*=\s*(?:["']([^"']*)["']|(\d+))/g)) kw[x[1]] = String(x[2] ?? x[3]).replace(/\s+/g, "");
+  for (const x of args.matchAll(/\b(year|month|day|week|day_of_week|hour|minute|second)\s*=\s*(?:["']([^"']*)["']|(\d+))/g)) kw[x[1]] = String(x[2] ?? x[3]).trim();
+  const tz = zoneOf(args, PYZONE);
+  if (kw.day && /[a-z]/i.test(kw.day)) {
+    if (/^last$/i.test(kw.day)) kw.day = "L";
+    else return { expr: `day="${kw.day}"`, platform: "APScheduler", kind: "aps_day", tz };
+  }
+  for (const k in kw) kw[k] = kw[k].replace(/\s+/g, "");
   if (/\b(?:year|month|day|week|day_of_week|hour|minute|second)\s*=\s*[A-Za-z_]/.test(args)) return null;
   // APScheduler: fields more significant than the most significant one given are "*", less significant ones default to their minimum.
   const order = ["year", "month", "day", "week", "day_of_week", "hour", "minute", "second"];
@@ -394,25 +453,27 @@ function apscheduler(args) {
   if (!given.length) return null;
   const first = order.indexOf(given[0]);
   const val = (k, min) => kw[k] ?? (order.indexOf(k) > first ? min : "*");
-  if ("year" in kw || "week" in kw) return { expr: args.trim(), platform: "APScheduler", kind: "dynamic" };
+  if ("year" in kw || "week" in kw) return { expr: given.map(k => `${k}=${kw[k]}`).join(", "), platform: "APScheduler", kind: "aps_week" };
   const dow = kw.day_of_week ?? "*";
   const sec = val("second", "0");
   const expr = `${val("minute", "0")} ${val("hour", "0")} ${val("day", "*")} ${val("month", "*")} ${dow}`;
-  return { expr, platform: "APScheduler", dialect: "apscheduler", tz: kw.timezone || null, tzNote: kw.timezone ? null : "the scheduler's timezone (default: local)", from: `CronTrigger(${given.map(k => `${k}=${kw[k]}`).join(", ")})`, seconds: sec !== "0" ? sec : null, strict: true };
+  return { expr, platform: "APScheduler", dialect: "apscheduler", tz: tz || null, tzNote: tz ? null : "the scheduler's timezone (default: local)", from: `CronTrigger(${given.map(k => `${k}=${kw[k]}`).join(", ")})`, seconds: sec !== "0" ? sec : null, strict: true };
 }
 D.push({
   id: "code",
   match: p => CODE.test(p),
   scan(text, path) {
     if (!/cron|schedul|TimerTrigger|Recurring/i.test(text)) return [];
-    const out = [], seen = new Set();
+    const out = [], seen = new Set(), raw = text, mk = mask(text, path);
+    text = mk.code;
     for (const r of CODE_RULES) {
       if (r.lang && !r.lang.test(path)) continue;
       for (const m of text.matchAll(r.re)) {
+        if (mk.inStr[m.index]) continue;
         let hits = r.f(m, path, text);
         if (!hits) continue;
         if (!Array.isArray(hits)) hits = [hits];
-        const line = lineAt(text, m.index + (m[0].length - m[0].trimStart().length));
+        const line = lineAt(raw, m.index + (m[0].length - m[0].trimStart().length));
         for (const hit of hits) {
           if (hit.expr == null || seen.has(line + "|" + hit.expr)) continue;
           seen.add(line + "|" + hit.expr);

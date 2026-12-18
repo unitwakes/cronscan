@@ -84,3 +84,15 @@ t("round 1: sql/yaml/json", () => {
   assert.equal(res.schedules.filter(s => s.file === "r1/cfn.json").length, 2);
 });
 console.log("all passed");
+t("round 2: comments, strings, zone leaks", () => {
+  const sch = f => res.schedules.filter(s => s.file === f);
+  assert.deepEqual(sch("r2/A.java").map(s => s.line), [2, 4, 5, 10]);
+  assert.deepEqual(sch("r2/dg.py").map(s => s.zone), ["Asia/Tokyo", "UTC", "UTC"]);
+  assert.equal(at("r2/aws.json", 2).zone, "UTC"); assert.equal(at("r2/aws.json", 2).platform, "AWS EventBridge");
+  assert.equal(at("r2/c.py", 3).expression, "0 4,16 * * mon,fri");
+  assert.equal(at("r2/n.js", 2).zone, null); assert.equal(at("r2/n.js", 5).zone, null);
+  assert.ok(!sch("r2/pg.sql").some(s => s.line === 11));
+  assert.equal(at("r2/dag.py", 22).zone, "Asia/Tokyo");
+  assert.equal(at("r2/ap.py", 5).warnings.length, 0);
+});
+console.log("round 2 passed");

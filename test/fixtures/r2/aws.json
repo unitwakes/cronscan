@@ -1,0 +1,4 @@
+{"Resources":{
+ "R":{"Type":"AWS::Events::Rule","Properties":{"ScheduleExpression":"cron(0 6 ? * 2 *)"}},
+ "S":{"Type":"AWS::Scheduler::Schedule","Properties":{"ScheduleExpression":"cron(0 7 * * ? *)","ScheduleExpressionTimezone":"Asia/Tokyo"}}
+}}

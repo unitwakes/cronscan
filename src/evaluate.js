@@ -14,7 +14,7 @@ const KIND_TEXT = {
 };
 
 const MINUTELY = 60;
-export function evaluate(find, { now = Date.now(), tz: viewTz } = {}) {
+export function evaluate(find, { now = Date.now(), tz: viewTz, count = 100 } = {}) {
   const r = { file: find.file, line: find.line, platform: find.platform, expression: find.expr, zone: find.tz || null, errors: [], warnings: [], notes: [] };
   if (find.problem) { r.errors.push(find.problem); return r; }
   if (find.from) r.notes.push(`Read from ${find.from}.`);
@@ -25,7 +25,7 @@ export function evaluate(find, { now = Date.now(), tz: viewTz } = {}) {
     r.description = s.description || null;
     r.errors.push(...s.errors); r.warnings.push(...s.warnings); r.notes.push(...(s.dst || []));
     if (s.next_runs && s.next_runs[0]) r.next = s.next_runs[0].utc;
-    if (!s.errors.length && s.cron) addRuns(r, s.cron, "cron", r.zone, now);
+    if (!s.errors.length && s.cron) addRuns(r, s.cron, "cron", r.zone, now, false, count);
     return r;
   }
   if (find.kind) { r.kind = find.kind; r.description = KIND_TEXT[find.kind](find.expr); return r; }
@@ -68,15 +68,15 @@ export function evaluate(find, { now = Date.now(), tz: viewTz } = {}) {
   r.description = x.description;
   for (const w of x.warnings) if (/^Seconds field/.test(w)) r.notes.push(w); else if (!/^Read as (Quartz|Spring)/.test(w)) r.warnings.push(w);
   platformChecks(r, find, expr, x);
-  addRuns(r, expr, dialect, r.zone || "UTC", now, !r.zone);
+  addRuns(r, expr, dialect, r.zone || "UTC", now, !r.zone, count);
   if (x.fields.second && x.fields.second.length > 1) r.interval = null;
   if (viewTz && r.runs && r.runs[0]) r.next_local = nextRuns(expr, { tz: viewTz, count: 1, dialect, after: new Date(now).toISOString() }).runs[0]?.local;
   return r;
 }
 
-function addRuns(r, expr, dialect, tz, now, assumed) {
+function addRuns(r, expr, dialect, tz, now, assumed, count = 100) {
   try {
-    const n = nextRuns(expr, { tz, count: 100, dialect, after: new Date(now).toISOString() });
+    const n = nextRuns(expr, { tz, count, dialect, after: new Date(now).toISOString() });
     r.runs = n.runs.map(x => x.unix);
     r.next = n.runs[0] ? n.runs[0].utc : null;
     if (tz !== "UTC") r.next_in_zone = n.runs[0] ? n.runs[0].local : null;

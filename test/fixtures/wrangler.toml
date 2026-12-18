@@ -1,0 +1,8 @@
+name = "w"
+main = "src/index.js"
+
+[triggers]
+crons = [
+  "0 3 * * *",
+  "0 12 * * 2#1",
+]

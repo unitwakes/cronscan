@@ -1,0 +1,10 @@
+Resources:
+  A:
+    Type: AWS::Scheduler::Schedule
+    Properties:
+      ScheduleExpressionTimezone: Asia/Tokyo
+      ScheduleExpression: cron(0 9 * * ? *)
+  B:
+    Type: AWS::Events::Rule
+    Properties:
+      ScheduleExpression: "cron(0 12 ? * 2#1 *)"

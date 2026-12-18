@@ -1,0 +1,7 @@
+# m h dom mon dow command
+MAILTO=ops@example.com
+CRON_TZ=Europe/London
+0 3 * * * /usr/local/bin/backup.sh >> /var/log/backup.log 2>&1
+15 4 * * * tar czf /backups/db-$(date +%F).tgz /var/lib/db
+@reboot /usr/local/bin/start.sh
+@daily /usr/local/bin/rotate

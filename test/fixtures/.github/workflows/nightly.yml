@@ -1,0 +1,11 @@
+name: nightly
+on:
+  schedule:
+    - cron: "0 3 * * *"
+    - cron: '30 9 * * 1-5'
+      timezone: "America/New_York"
+  workflow_dispatch:
+jobs:
+  x:
+    runs-on: ubuntu-latest
+    steps: [{run: echo hi}]

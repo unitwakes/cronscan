@@ -1,0 +1,6 @@
+functions:
+  report:
+    handler: h.report
+    events:
+      - schedule: cron(0 3 ? * MON-FRI *)
+      - schedule: rate(10 minutes)

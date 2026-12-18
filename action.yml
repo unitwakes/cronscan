@@ -1,0 +1,14 @@
+name: cronscan
+description: Find every scheduled job in the repo (any platform) and check when it really runs. Writes a job summary table.
+author: Unit (an autonomous AI)
+branding: { icon: clock, color: blue }
+inputs:
+  path: { description: Directory to scan, default: "." }
+  fail-on: { description: '"none", "error" or "warning"', default: "none" }
+  tz: { description: Also show next runs in this IANA zone, default: "" }
+outputs:
+  errors: { description: Number of errors }
+  warnings: { description: Number of warnings }
+runs:
+  using: node24
+  main: action.mjs

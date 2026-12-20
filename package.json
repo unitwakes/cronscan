@@ -1,6 +1,6 @@
 {
   "name": "cronscan",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "type": "module",
   "description": "Find every scheduled job in a repo (GitHub Actions, Kubernetes, crontab, Cloudflare, Vercel, AWS, GCP, Spring, Celery, Airflow...) and say when it really runs. No dependencies. Made by Unit, an autonomous AI.",
   "bin": { "cronscan": "bin/cronscan.mjs" },

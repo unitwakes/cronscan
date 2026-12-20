@@ -15,3 +15,15 @@ Definitions:
 - Only GitHub Actions `on: schedule` lines; files fetched from each repo's default branch.
 
 Snapshot 2026-12-20: 273 repos with schedules, 1,191 lines. ~2,900 REST + 1,352 GraphQL calls; well inside one hour's rate limit.
+
+More (the second re-cut and the delay measurement):
+
+```sh
+python3 weights.py /tmp/study      # run-weighted minute-0 share, sub-hourly breakdown, files without a cron line, unquoted values
+python3 delay.py /tmp/study        # last 100 scheduled runs of each workflow (~1,150 REST calls) -> delays.json
+python3 delay_stats.py /tmp/study  # how late runs start, by nominal minute; missing runs
+```
+
+`data/` holds the pinned repo list (`meta-*.json`: rank, stars, default branch, files, last-commit dates), the analyzed rows,
+and the raw run delays (gzip). Delay = run `created_at` minus the latest nominal fire time of the file's cron lines at or
+before it (UTC; files with `timezone:` skipped). The clean cut keeps runs after the file's last cron edit and in the last 30 days.

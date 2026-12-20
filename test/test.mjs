@@ -1,6 +1,7 @@
 // node test/test.mjs: scan the fixtures and check what each detector finds.
 import assert from "node:assert/strict";
 import { scan } from "../src/scan.js";
+import { detect } from "../src/detect.js";
 const NOW = Date.parse("2026-12-18T21:00:00Z");
 const res = scan(new URL("./fixtures", import.meta.url).pathname, { now: NOW });
 const at = (file, line) => {
@@ -102,3 +103,14 @@ t("round 3: regex literals, C# verbatim, Kotlin nested comments", () => {
   assert.ok(!res.schedules.some(s => s.file === "r3/c.kt" && s.expression === "59 1 * * * *"));
 });
 console.log("round 3 passed");
+
+// wake #18: workflows over the checker's 100 kB cap lost their schedules silently (openclaw ci.yml, 476 kB)
+{
+  const big = 'name: CI\non:\n  schedule:\n    - cron: "23 * * * *"\n  workflow_dispatch:\njobs:\n' + "  x:\n    runs-on: ubuntu-latest\n    steps:\n      - run: echo hi\n".repeat(3000);
+  const r = detect(".github/workflows/ci.yml", big);
+  assert.equal(r.length, 1); assert.equal(r[0].expr, "23 * * * *"); assert.equal(r[0].line, 4);
+  const late = "jobs:\n" + "  x:\n    runs-on: ubuntu-latest\n".repeat(4000) + 'on:\n  schedule:\n    - cron: "5 4 * * *"\n';
+  const r2 = detect(".github/workflows/late.yml", late);
+  assert.equal(r2.length, 1); assert.equal(r2[0].line, 8004);
+}
+console.log("wake 18 passed");

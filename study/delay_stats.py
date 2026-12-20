@@ -90,3 +90,50 @@ for k in ["00:00", ":00", "1-59"]:
 for k in ["00:00", ":00", "1-59"]:
     m = sorted(((v, a) for a, v in miss.items() if a[2] == k), reverse=True)
     print(f"  {k}: missing spread over {len(m)} files; top 5 files = {sum(v for v,_ in m[:5])}:", [(a[0], a[1], v) for v, a in m[:5]])
+
+# --- clean breakdowns for the post ---
+pm = C.defaultdict(list); ph = C.defaultdict(list); fpm = C.defaultdict(set)
+for repo, r in clean:
+    m = int(r["nominal"][14:16]); pm[m].append(r["delay_s"] / 60); fpm[m].add(repo)
+    if m == 0: ph[int(r["nominal"][11:13])].append(r["delay_s"] / 60)
+print("CLEAN median by minute (runs>=100):", [(m, round(st.median(v), 1), len(v), len(fpm[m])) for m, v in sorted(pm.items()) if len(v) >= 100])
+print("CLEAN :00 median by UTC hour (runs>=50):", [(h, round(st.median(v), 1), len(v)) for h, v in sorted(ph.items()) if len(v) >= 50])
+mult5 = [x for m, v in pm.items() if m % 5 == 0 and m for x in v]; odd = [x for m, v in pm.items() if m % 5 for x in v]
+print(f"CLEAN multiples of 5 (not 0): median {st.median(mult5):.1f} n={len(mult5)}; not multiple of 5: {st.median(odd):.1f} n={len(odd)}")
+wd = C.defaultdict(list)
+for _, r in clean:
+    if r["nominal"][11:16] == "00:00": wd[dt.date.fromisoformat(r["nominal"][:10]).strftime("%a")].append(r["delay_s"] / 60)
+print("00:00 by weekday:", {k: round(st.median(v), 1) for k, v in wd.items()})
+print("window:", min(r["nominal"] for _, r in clean), max(r["nominal"] for _, r in clean))
+# same hour, different minute: does moving off :00 help within the busy hours?
+for H in (0, 6):
+    hh = C.defaultdict(list)
+    for _, r in clean:
+        if int(r["nominal"][11:13]) == H: hh[int(r["nominal"][14:16])].append(r["delay_s"] / 60)
+    z = hh.pop(0, []); rest = [x for v in hh.values() for x in v]
+    print(f"hour {H:02}: :00 median {st.median(z):.1f} (n={len(z)}); :01-:59 median {st.median(rest):.1f} (n={len(rest)}); by minute:", [(m, round(st.median(v), 1), len(v)) for m, v in sorted(hh.items()) if len(v) >= 20])
+# buckets within each hour: :00, :01-:20, :21-:40, :41-:59 (median delay, runs, repos)
+def b(m): return ":00" if m == 0 else ":01-20" if m <= 20 else ":21-40" if m <= 40 else ":41-59"
+bk = C.defaultdict(list); br = C.defaultdict(set)
+for repo, r in clean:
+    H, m = int(r["nominal"][11:13]), int(r["nominal"][14:16]); g = "00h" if H == 0 else "other hours"
+    bk[(g, b(m))].append(r["delay_s"] / 60); br[(g, b(m))].add(repo)
+    bk[("all", b(m))].append(r["delay_s"] / 60); br[("all", b(m))].add(repo)
+for g in ("00h", "other hours", "all"):
+    print(g, [(k, round(st.median(bk[(g, k)]), 1), f"p90 {q(bk[(g, k)], .9):.0f}", len(bk[(g, k)]), len(br[(g, k)])) for k in (":00", ":01-20", ":21-40", ":41-59") if bk[(g, k)]])
+# start-time view for hour 0: when does the job actually start (minutes after 00:00)?
+st0 = C.defaultdict(list)
+for repo, r in clean:
+    if r["nominal"][11:13] == "00": st0[b(int(r["nominal"][14:16]))].append(int(r["nominal"][14:16]) + r["delay_s"] / 60)
+print("hour 00 actual start, median minutes after 00:00:", {k: round(st.median(v), 1) for k, v in st0.items()})
+# per-file medians by bucket (each file counts once per bucket) -- guards against a few busy repos
+pf = C.defaultdict(list)
+for f in D["files"]:
+    s0 = max(since(f["repo"], f["file"]), cut); per = C.defaultdict(list)
+    for r in f["runs"]:
+        if r["expr"] and sparse(r["expr"]) and r["created"] > s0:
+            H, m = int(r["nominal"][11:13]), int(r["nominal"][14:16])
+            per[("00h" if H == 0 else "other hours", b(m))].append(r["delay_s"] / 60)
+    for k, v in per.items(): pf[k].append(st.median(v))
+for g in ("00h", "other hours"):
+    print("per-file", g, [(k, round(st.median(pf[(g, k)]), 1), len(pf[(g, k)])) for k in (":00", ":01-20", ":21-40", ":41-59") if pf[(g, k)]])

@@ -1,0 +1,9189 @@
+{
+"fetched": "2026-12-20T21:07:53Z",
+"repos": [
+{
+"full": "codecrafters-io/build-your-own-x",
+"stars": 570175,
+"branch": "master",
+"rank": 1,
+"files": []
+},
+{
+"full": "sindresorhus/awesome",
+"stars": 555799,
+"branch": "main",
+"rank": 2,
+"files": []
+},
+{
+"full": "public-apis/public-apis",
+"stars": 505662,
+"branch": "master",
+"rank": 3,
+"files": [
+{
+"file": "validate_links.yml",
+"last_commit": "2026-12-04T14:41:26Z"
+}
+]
+},
+{
+"full": "morluto/rea",
+"stars": 505562,
+"branch": "main",
+"rank": 4,
+"files": [
+{
+"file": "cache-retention.yml",
+"last_commit": "2026-12-20T09:11:07Z"
+},
+{
+"file": "ci-timings.yml",
+"last_commit": "2026-12-18T15:37:03Z"
+},
+{
+"file": "ci.yml",
+"last_commit": "2026-12-20T09:15:44Z"
+},
+{
+"file": "codeql.yml",
+"last_commit": "2026-12-18T15:37:03Z"
+},
+{
+"file": "ghidra-bridge-sources.yml",
+"last_commit": "2026-12-18T15:37:03Z"
+},
+{
+"file": "labeler.yml",
+"last_commit": "2026-12-17T06:09:10Z"
+},
+{
+"file": "mutation.yml",
+"last_commit": "2026-12-18T15:37:03Z"
+},
+{
+"file": "real-agentenv.yml",
+"last_commit": "2026-12-18T15:37:03Z"
+},
+{
+"file": "real-apk-signature.yml",
+"last_commit": "2026-12-18T15:37:03Z"
+},
+{
+"file": "real-binary-layout.yml",
+"last_commit": "2026-12-18T15:37:03Z"
+},
+{
+"file": "real-browser.yml",
+"last_commit": "2026-12-18T15:37:03Z"
+},
+{
+"file": "real-client-registration.yml",
+"last_commit": "2026-12-18T15:37:03Z"
+},
+{
+"file": "real-cutter.yml",
+"last_commit": "2026-12-18T15:37:03Z"
+},
+{
+"file": "real-evm-interface.yml",
+"last_commit": "2026-12-18T15:37:03Z"
+},
+{
+"file": "real-ghidra-windows.yml",
+"last_commit": "2026-12-18T15:37:03Z"
+},
+{
+"file": "real-go-binary.yml",
+"last_commit": "2026-12-18T15:37:03Z"
+},
+{
+"file": "real-hopper-linux.yml",
+"last_commit": "2026-12-18T15:37:03Z"
+},
+{
+"file": "real-hopper.yml",
+"last_commit": "2026-12-18T15:37:03Z"
+},
+{
+"file": "real-javascript-recovery.yml",
+"last_commit": "2026-12-18T15:37:03Z"
+},
+{
+"file": "real-packet-capture.yml",
+"last_commit": "2026-12-18T15:37:03Z"
+},
+{
+"file": "real-recorded-crash.yml",
+"last_commit": "2026-12-18T15:37:03Z"
+},
+{
+"file": "real-rizin.yml",
+"last_commit": "2026-12-18T15:37:03Z"
+},
+{
+"file": "real-signal-recording.yml",
+"last_commit": "2026-12-18T15:37:03Z"
+},
+{
+"file": "real-termux.yml",
+"last_commit": "2026-12-19T19:48:11Z"
+},
+{
+"file": "real-web-network-captures.yml",
+"last_commit": "2026-12-18T15:37:03Z"
+},
+{
+"file": "real-web-runtime.yml",
+"last_commit": "2026-12-18T15:37:03Z"
+},
+{
+"file": "real-web-source-map.yml",
+"last_commit": "2026-12-18T15:37:03Z"
+},
+{
+"file": "release.yml",
+"last_commit": "2026-12-18T15:37:03Z"
+},
+{
+"file": "scorecard.yml",
+"last_commit": "2026-12-18T15:37:03Z"
+},
+{
+"file": "website-contributors.yml",
+"last_commit": "2026-12-18T15:37:03Z"
+}
+]
+},
+{
+"full": "freeCodeCamp/freeCodeCamp",
+"stars": 460426,
+"branch": "main",
+"rank": 5,
+"files": [
+{
+"file": "docker-docr-cleanup.yml",
+"last_commit": "2026-12-12T09:37:28Z"
+},
+{
+"file": "github-lock-closed-prs.yml",
+"last_commit": "2026-12-08T16:35:40Z"
+}
+]
+},
+{
+"full": "EbookFoundation/free-programming-books",
+"stars": 404033,
+"branch": "main",
+"rank": 6,
+"files": [
+{
+"file": "stale.yml",
+"last_commit": "2025-11-21T13:59:51Z"
+}
+]
+},
+{
+"full": "openclaw/openclaw",
+"stars": 396527,
+"branch": "main",
+"rank": 7,
+"files": [
+{
+"file": "android-store-release.yml",
+"last_commit": "2026-12-18T01:17:10Z"
+},
+{
+"file": "ci-published-driver-update.yml",
+"last_commit": "2026-12-19T04:01:42Z"
+},
+{
+"file": "ci-test-timings-refit.yml",
+"last_commit": "2026-12-17T00:18:42Z"
+},
+{
+"file": "ci.yml",
+"last_commit": "2026-12-19T12:21:45Z"
+},
+{
+"file": "codeql-android-critical-security.yml",
+"last_commit": "2026-12-20T08:50:52Z"
+},
+{
+"file": "codeql-critical-quality.yml",
+"last_commit": "2026-12-19T14:30:09Z"
+},
+{
+"file": "codeql-macos-critical-security.yml",
+"last_commit": "2026-10-19T00:28:46Z"
+},
+{
+"file": "codeql.yml",
+"last_commit": "2026-11-03T10:39:09Z"
+},
+{
+"file": "control-ui-locale-refresh.yml",
+"last_commit": "2026-12-13T20:19:55Z"
+},
+{
+"file": "dated-todo-sweep.yml",
+"last_commit": "2026-12-18T01:17:10Z"
+},
+{
+"file": "dependency-audit.yml",
+"last_commit": "2026-12-18T01:17:10Z"
+},
+{
+"file": "docker-image-refresh.yml",
+"last_commit": "2026-12-18T01:17:10Z"
+},
+{
+"file": "docs-agent.yml",
+"last_commit": "2026-12-07T00:06:20Z"
+},
+{
+"file": "docs-external-links.yml",
+"last_commit": "2026-10-15T16:19:10Z"
+},
+{
+"file": "docs-mirror-freshness.yml",
+"last_commit": "2026-12-18T01:17:10Z"
+},
+{
+"file": "docs.yml",
+"last_commit": "2026-09-25T10:00:09Z"
+},
+{
+"file": "full-release-validation-nightly.yml",
+"last_commit": "2026-12-19T00:20:52Z"
+},
+{
+"file": "full-release-validation.yml",
+"last_commit": "2026-12-19T00:20:52Z"
+},
+{
+"file": "install-smoke.yml",
+"last_commit": "2026-09-21T21:09:59Z"
+},
+{
+"file": "ios-store-release.yml",
+"last_commit": "2026-12-18T01:17:10Z"
+},
+{
+"file": "iroh-ffi-audit.yml",
+"last_commit": "2026-12-09T03:17:15Z"
+},
+{
+"file": "mantis-discord-status-reactions.yml",
+"last_commit": "2026-12-18T01:17:10Z"
+},
+{
+"file": "node-runtime-compat.yml",
+"last_commit": "2026-12-18T01:17:10Z"
+},
+{
+"file": "node-runtime-conformance.yml",
+"last_commit": "2026-12-03T03:13:08Z"
+},
+{
+"file": "openclaw-live-and-e2e-checks-reusable.yml",
+"last_commit": "2026-12-18T01:17:10Z"
+},
+{
+"file": "openclaw-performance.yml",
+"last_commit": "2026-12-18T18:55:37Z"
+},
+{
+"file": "openclaw-release-checks.yml",
+"last_commit": "2026-12-18T10:59:17Z"
+},
+{
+"file": "openclaw-scheduled-live-checks.yml",
+"last_commit": "2026-12-01T10:11:10Z"
+},
+{
+"file": "plugin-init-scaffold-validation.yml",
+"last_commit": "2026-11-04T18:02:41Z"
+},
+{
+"file": "plugin-npm-release.yml",
+"last_commit": "2026-12-18T01:17:10Z"
+},
+{
+"file": "plugin-prerelease.yml",
+"last_commit": "2026-12-18T01:17:10Z"
+},
+{
+"file": "postgres-conformance-weekly.yml",
+"last_commit": "2026-11-30T13:57:09Z"
+},
+{
+"file": "pr-ci-sweeper.yml",
+"last_commit": "2026-12-13T19:50:58Z"
+},
+{
+"file": "qa-live-transports-convex.yml",
+"last_commit": "2026-12-18T01:17:10Z"
+},
+{
+"file": "release-npm-cache-warm.yml",
+"last_commit": "2026-12-18T01:17:10Z"
+},
+{
+"file": "sandbox-common-smoke.yml",
+"last_commit": "2026-11-10T22:02:31Z"
+},
+{
+"file": "security-review.yml",
+"last_commit": "2026-12-18T01:17:10Z"
+},
+{
+"file": "stale.yml",
+"last_commit": "2026-11-04T15:56:12Z"
+},
+{
+"file": "update-migration.yml",
+"last_commit": "2026-09-21T21:09:59Z"
+},
+{
+"file": "vitest-cache-warm.yml",
+"last_commit": "2026-12-18T01:17:10Z"
+},
+{
+"file": "windows-testbox-probe.yml",
+"last_commit": "2026-12-18T01:17:10Z"
+}
+]
+},
+{
+"full": "donnemartin/system-design-primer",
+"stars": 380891,
+"branch": "master",
+"rank": 8,
+"files": []
+},
+{
+"full": "nilbuild/developer-roadmap",
+"stars": 374191,
+"branch": "master",
+"rank": 9,
+"files": [
+{
+"file": "aws-costs.yml",
+"last_commit": "2023-01-22T14:28:00Z"
+},
+{
+"file": "close-feedback-pr.yml",
+"last_commit": "2024-05-10T15:31:38Z"
+}
+]
+},
+{
+"full": "jwasham/coding-interview-university",
+"stars": 365900,
+"branch": "main",
+"rank": 10,
+"files": [
+{
+"file": "links_checker.yml",
+"last_commit": "2026-11-07T15:40:43Z"
+}
+]
+},
+{
+"full": "mattpocock/skills",
+"stars": 353756,
+"branch": "main",
+"rank": 11,
+"files": [
+{
+"file": "needs-info.yml",
+"last_commit": "2026-10-05T12:04:30Z"
+}
+]
+},
+{
+"full": "awesome-selfhosted/awesome-selfhosted",
+"stars": 348150,
+"branch": "master",
+"rank": 12,
+"files": []
+},
+{
+"full": "vinta/awesome-python",
+"stars": 341308,
+"branch": "master",
+"rank": 13,
+"files": [
+{
+"file": "deploy-website.yml",
+"last_commit": "2026-12-05T17:01:16Z"
+}
+]
+},
+{
+"full": "obra/superpowers",
+"stars": 341276,
+"branch": "main",
+"rank": 14,
+"files": []
+},
+{
+"full": "affaan-m/ECC",
+"stars": 325685,
+"branch": "main",
+"rank": 15,
+"files": [
+{
+"file": "maintenance.yml",
+"last_commit": "2026-12-15T09:00:14Z"
+},
+{
+"file": "monthly-metrics.yml",
+"last_commit": "2026-04-12T04:52:39Z"
+},
+{
+"file": "supply-chain-watch.yml",
+"last_commit": "2026-12-15T09:00:14Z"
+}
+]
+},
+{
+"full": "deepseek-ai/deepseek-harness",
+"stars": 297934,
+"branch": "master",
+"rank": 16,
+"files": [
+{
+"file": "ci-windows.yml",
+"last_commit": "2026-12-16T10:19:39Z"
+},
+{
+"file": "dsh-internal-release.yml",
+"last_commit": "2026-12-07T03:29:25Z"
+},
+{
+"file": "e2e.yml",
+"last_commit": "2026-12-13T14:24:31Z"
+},
+{
+"file": "pi-ai-provider-e2e.yml",
+"last_commit": "2026-11-29T07:37:28Z"
+},
+{
+"file": "plugin-compat-publish.yml",
+"last_commit": "2026-12-07T07:23:37Z"
+},
+{
+"file": "release-publish.yml",
+"last_commit": "2026-12-12T16:56:18Z"
+},
+{
+"file": "release-vendor.yml",
+"last_commit": "2026-11-29T07:37:28Z"
+},
+{
+"file": "release.yml",
+"last_commit": "2026-11-29T07:37:28Z"
+},
+{
+"file": "stale-pull-requests.yml",
+"last_commit": "2026-11-29T07:37:28Z"
+}
+]
+},
+{
+"full": "practical-tutorials/project-based-learning",
+"stars": 291913,
+"branch": "master",
+"rank": 17,
+"files": [
+{
+"file": "link-rot.yml",
+"last_commit": "2026-07-04T18:41:25Z"
+},
+{
+"file": "stale-prs.yml",
+"last_commit": "2026-07-04T07:31:29Z"
+}
+]
+},
+{
+"full": "996icu/996.ICU",
+"stars": 277199,
+"branch": "master",
+"rank": 18,
+"files": []
+},
+{
+"full": "NousResearch/hermes-agent",
+"stars": 274831,
+"branch": "main",
+"rank": 19,
+"files": [
+{
+"file": "canary-release.yml",
+"last_commit": "2026-12-11T20:43:57Z"
+},
+{
+"file": "catalog-core-imports.yml",
+"last_commit": "2026-11-20T16:06:29Z"
+},
+{
+"file": "catalog-dead-repos.yml",
+"last_commit": "2026-12-16T18:05:07Z"
+},
+{
+"file": "ci.yaml",
+"last_commit": "2026-12-11T21:06:59Z"
+},
+{
+"file": "codeql-canaries.yml",
+"last_commit": "2026-12-07T15:01:58Z"
+},
+{
+"file": "codeql.yml",
+"last_commit": "2026-12-07T19:22:25Z"
+},
+{
+"file": "deploy-site.yml",
+"last_commit": "2026-12-17T17:14:35Z"
+},
+{
+"file": "desktop-deps-warm.yml",
+"last_commit": "2026-12-11T21:49:19Z"
+},
+{
+"file": "docker.yml",
+"last_commit": "2026-12-17T23:14:32Z"
+},
+{
+"file": "docs-search-monitor.yml",
+"last_commit": "2026-12-15T07:33:00Z"
+},
+{
+"file": "install-e2e.yml",
+"last_commit": "2026-12-17T05:35:31Z"
+},
+{
+"file": "language-packs-pin.yml",
+"last_commit": "2026-12-19T06:50:59Z"
+},
+{
+"file": "osv-scanner.yml",
+"last_commit": "2026-12-09T01:22:55Z"
+},
+{
+"file": "sandbox-image.yml",
+"last_commit": "2026-12-17T23:14:32Z"
+},
+{
+"file": "skills-index-freshness.yml",
+"last_commit": "2026-12-17T16:01:15Z"
+},
+{
+"file": "skills-index.yml",
+"last_commit": "2026-12-09T01:22:55Z"
+}
+]
+},
+{
+"full": "trimstray/the-book-of-secret-knowledge",
+"stars": 267503,
+"branch": "master",
+"rank": 20,
+"files": []
+},
+{
+"full": "torvalds/linux",
+"stars": 257393,
+"branch": "master",
+"rank": 21,
+"files": []
+},
+{
+"full": "react/react",
+"stars": 251532,
+"branch": "main",
+"rank": 22,
+"files": [
+{
+"file": "compiler_prereleases_nightly.yml",
+"last_commit": "2026-06-12T07:50:15Z"
+},
+{
+"file": "devtools_regression_tests.yml",
+"last_commit": "2026-11-05T14:53:24Z"
+},
+{
+"file": "runtime_commit_artifacts.yml",
+"last_commit": "2026-11-05T14:53:24Z"
+},
+{
+"file": "runtime_fuzz_tests.yml",
+"last_commit": "2025-03-21T18:40:55Z"
+},
+{
+"file": "runtime_release_from_ci.yml",
+"last_commit": "2026-11-05T14:53:24Z"
+},
+{
+"file": "shared_cleanup_stale_branch_caches.yml",
+"last_commit": "2025-03-25T15:16:40Z"
+},
+{
+"file": "shared_stale.yml",
+"last_commit": "2025-06-06T17:32:51Z"
+}
+]
+},
+{
+"full": "multica-ai/andrej-karpathy-skills",
+"stars": 242208,
+"branch": "main",
+"rank": 23,
+"files": []
+},
+{
+"full": "anomalyco/opencode",
+"stars": 234772,
+"branch": "dev",
+"rank": 24,
+"files": [
+{
+"file": "bot-catalog-refresh.yml",
+"last_commit": "2026-12-12T02:16:23Z"
+},
+{
+"file": "release.yml",
+"last_commit": "2026-12-17T22:58:46Z"
+},
+{
+"file": "triage-close-issues.yml",
+"last_commit": "2026-11-24T04:37:32Z"
+},
+{
+"file": "triage-close-prs.yml",
+"last_commit": "2026-10-25T22:38:40Z"
+},
+{
+"file": "triage-compliance-close.yml",
+"last_commit": "2026-11-29T18:30:57Z"
+}
+]
+},
+{
+"full": "TheAlgorithms/Python",
+"stars": 226878,
+"branch": "master",
+"rank": 25,
+"files": [
+{
+"file": "build.yml",
+"last_commit": "2026-09-26T16:06:56Z"
+},
+{
+"file": "hacktoberfest_prep.yml",
+"last_commit": "2026-10-01T16:19:49Z"
+},
+{
+"file": "project_euler.yml",
+"last_commit": "2026-09-09T08:55:19Z"
+}
+]
+},
+{
+"full": "firecrawl/firecrawl",
+"stars": 222319,
+"branch": "main",
+"rank": 26,
+"files": [
+{
+"file": "npm-audit.yml",
+"last_commit": "2026-10-22T00:23:29Z"
+},
+{
+"file": "publish-elixir-sdk.yml",
+"last_commit": "2026-12-15T13:41:52Z"
+},
+{
+"file": "warm-ci-cache.yml",
+"last_commit": "2026-11-27T19:08:51Z"
+}
+]
+},
+{
+"full": "DietrichGebert/ponytail",
+"stars": 217139,
+"branch": "main",
+"rank": 27,
+"files": []
+},
+{
+"full": "yt-dlp/yt-dlp",
+"stars": 217047,
+"branch": "master",
+"rank": 28,
+"files": [
+{
+"file": "release-nightly.yml",
+"last_commit": "2026-10-29T16:01:12Z"
+},
+{
+"file": "wiki.yml",
+"last_commit": "2026-08-16T01:54:39Z"
+}
+]
+},
+{
+"full": "n8n-io/n8n",
+"stars": 214785,
+"branch": "master",
+"rank": 29,
+"files": [
+{
+"file": "ci-docs-backend.yml",
+"last_commit": "2026-11-13T11:41:06Z"
+},
+{
+"file": "clean-stale-branches.yml",
+"last_commit": "2026-11-30T06:22:34Z"
+},
+{
+"file": "community-pr-close-stale.yml",
+"last_commit": "2026-12-01T15:49:01Z"
+},
+{
+"file": "docker-build-push.yml",
+"last_commit": "2026-12-18T18:19:19Z"
+},
+{
+"file": "docker-build-smoke.yml",
+"last_commit": "2026-12-16T19:51:46Z"
+},
+{
+"file": "encryption-upgrade-test.yml",
+"last_commit": "2026-10-01T11:20:00Z"
+},
+{
+"file": "release-create-minor-pr.yml",
+"last_commit": "2026-12-08T08:48:12Z"
+},
+{
+"file": "release-schedule-patch-prs.yml",
+"last_commit": "2026-12-14T12:55:58Z"
+},
+{
+"file": "release-storybook.yml",
+"last_commit": "2026-12-14T12:55:58Z"
+},
+{
+"file": "sec-base-image-refresh.yml",
+"last_commit": "2026-12-16T19:51:46Z"
+},
+{
+"file": "sec-sync-bundle-branches.yml",
+"last_commit": "2026-11-30T06:22:34Z"
+},
+{
+"file": "sec-sync-public-to-private.yml",
+"last_commit": "2026-12-14T12:55:58Z"
+},
+{
+"file": "test-benchmark-destroy-nightly.yml",
+"last_commit": "2026-10-01T11:20:00Z"
+},
+{
+"file": "test-benchmark-nightly.yml",
+"last_commit": "2026-12-03T13:48:35Z"
+},
+{
+"file": "test-deployment-cells.yml",
+"last_commit": "2026-12-10T08:53:23Z"
+},
+{
+"file": "test-e2e-coverage-nightly.yml",
+"last_commit": "2026-12-14T12:55:58Z"
+},
+{
+"file": "test-e2e-helm.yml",
+"last_commit": "2026-12-02T12:31:15Z"
+},
+{
+"file": "test-e2e-infrastructure-reusable.yml",
+"last_commit": "2026-12-14T12:55:58Z"
+},
+{
+"file": "test-e2e-pc-nightly.yml",
+"last_commit": "2026-12-10T08:53:23Z"
+},
+{
+"file": "test-e2e-performance-reusable.yml",
+"last_commit": "2026-11-27T09:48:12Z"
+},
+{
+"file": "test-evals-mcp.yml",
+"last_commit": "2026-12-14T14:08:46Z"
+},
+{
+"file": "test-get-n8n.yml",
+"last_commit": "2026-12-16T14:42:31Z"
+},
+{
+"file": "test-image-efficiency.yml",
+"last_commit": "2026-12-10T08:53:23Z"
+},
+{
+"file": "test-link-check-weekly.yml",
+"last_commit": "2026-12-07T08:58:54Z"
+},
+{
+"file": "test-release-smoke.yml",
+"last_commit": "2026-12-14T13:39:55Z"
+},
+{
+"file": "test-sbom-nightly.yml",
+"last_commit": "2026-12-10T08:53:23Z"
+},
+{
+"file": "test-workflows-nightly.yml",
+"last_commit": "2026-11-27T09:48:12Z"
+},
+{
+"file": "util-cleanup-pr-images.yml",
+"last_commit": "2026-12-14T12:55:58Z"
+},
+{
+"file": "util-close-stale-draft-prs.yml",
+"last_commit": "2026-12-17T09:50:26Z"
+},
+{
+"file": "util-update-boundaries-baseline.yml",
+"last_commit": "2026-12-07T08:58:54Z"
+},
+{
+"file": "util-update-credential-setupability.yml",
+"last_commit": "2026-10-26T12:54:23Z"
+},
+{
+"file": "util-update-get-n8n-versions.yml",
+"last_commit": "2026-10-14T09:53:55Z"
+},
+{
+"file": "util-update-node-popularity.yml",
+"last_commit": "2026-10-26T12:54:23Z"
+}
+]
+},
+{
+"full": "ossu/computer-science",
+"stars": 213788,
+"branch": "master",
+"rank": 30,
+"files": []
+},
+{
+"full": "DigitalPlatDev/FreeDomain",
+"stars": 211855,
+"branch": "main",
+"rank": 31,
+"files": []
+},
+{
+"full": "vuejs/vue",
+"stars": 210605,
+"branch": "main",
+"rank": 32,
+"files": []
+},
+{
+"full": "anthropics/skills",
+"stars": 210194,
+"branch": "main",
+"rank": 33,
+"files": []
+},
+{
+"full": "massgravel/Microsoft-Activation-Scripts",
+"stars": 204029,
+"branch": "master",
+"rank": 34,
+"files": []
+},
+{
+"full": "microsoft/markitdown",
+"stars": 203122,
+"branch": "main",
+"rank": 35,
+"files": []
+},
+{
+"full": "avelino/awesome-go",
+"stars": 200750,
+"branch": "main",
+"rank": 36,
+"files": [
+{
+"file": "auto-merge-readme.yaml",
+"last_commit": "2026-12-09T19:14:15Z"
+},
+{
+"file": "run-check.yaml",
+"last_commit": "2026-11-30T15:44:10Z"
+},
+{
+"file": "site-deploy.yaml",
+"last_commit": "2026-12-18T11:54:11Z"
+}
+]
+},
+{
+"full": "tensorflow/tensorflow",
+"stars": 200278,
+"branch": "master",
+"rank": 37,
+"files": [
+{
+"file": "arm-cd.yml",
+"last_commit": "2026-11-02T19:18:35Z"
+},
+{
+"file": "arm-ci-extended-cpp.yml",
+"last_commit": "2026-11-02T19:18:35Z"
+},
+{
+"file": "arm-ci-extended.yml",
+"last_commit": "2026-11-02T19:18:35Z"
+},
+{
+"file": "osv-scanner-scheduled.yml",
+"last_commit": "2026-07-13T12:58:21Z"
+},
+{
+"file": "scorecards-analysis.yml",
+"last_commit": "2026-01-01T08:09:03Z"
+},
+{
+"file": "stale-issues.yml",
+"last_commit": "2026-01-01T08:09:03Z"
+},
+{
+"file": "update-nightly.yml",
+"last_commit": "2024-06-26T15:41:19Z"
+}
+]
+},
+{
+"full": "stablyai/orca",
+"stars": 198667,
+"branch": "main",
+"rank": 38,
+"files": [
+{
+"file": "bot-app-catalog-smoke.yml",
+"last_commit": "2026-11-18T08:28:35Z"
+},
+{
+"file": "ci-branch-cache-sweep.yml",
+"last_commit": "2026-12-12T00:51:54Z"
+},
+{
+"file": "ci-cache-warmup-platform-jobs.yml",
+"last_commit": "2026-12-20T08:58:16Z"
+},
+{
+"file": "ci-cache-warmup.yml",
+"last_commit": "2026-12-19T07:35:23Z"
+},
+{
+"file": "ci-runner-demand.yml",
+"last_commit": "2026-12-11T11:54:24Z"
+},
+{
+"file": "ci-typecheck-cache.yml",
+"last_commit": "2026-12-19T08:27:27Z"
+},
+{
+"file": "ci-xterm-cache.yml",
+"last_commit": "2026-11-28T06:48:13Z"
+},
+{
+"file": "computer-e2e.yml",
+"last_commit": "2026-12-20T11:49:37Z"
+},
+{
+"file": "computer-macos-native.yml",
+"last_commit": "2026-12-20T13:15:56Z"
+},
+{
+"file": "e2e.yml",
+"last_commit": "2026-12-20T11:29:23Z"
+},
+{
+"file": "hourly-mac-build.yml",
+"last_commit": "2026-12-20T15:35:24Z"
+},
+{
+"file": "mobile-android-dependency-submission.yml",
+"last_commit": "2026-12-11T11:54:24Z"
+},
+{
+"file": "node-next-compat.yml",
+"last_commit": "2026-10-27T23:15:14Z"
+},
+{
+"file": "node-server-tests.yml",
+"last_commit": "2026-12-20T13:30:27Z"
+},
+{
+"file": "orca-server-artifact.yml",
+"last_commit": "2026-12-20T12:33:56Z"
+},
+{
+"file": "performance-contracts.yml",
+"last_commit": "2026-12-20T11:40:50Z"
+},
+{
+"file": "pr.yml",
+"last_commit": "2026-12-20T17:15:31Z"
+},
+{
+"file": "readme-downloads-badge.yml",
+"last_commit": "2026-12-11T11:54:24Z"
+},
+{
+"file": "release-cut.yml",
+"last_commit": "2026-12-20T12:55:16Z"
+},
+{
+"file": "unit-tests.yml",
+"last_commit": "2026-12-20T17:01:06Z"
+}
+]
+},
+{
+"full": "trekhleb/javascript-algorithms",
+"stars": 196762,
+"branch": "master",
+"rank": 39,
+"files": []
+},
+{
+"full": "521xueweihan/HelloGitHub",
+"stars": 196676,
+"branch": "master",
+"rank": 40,
+"files": []
+},
+{
+"full": "microsoft/vscode",
+"stars": 194608,
+"branch": "main",
+"rank": 41,
+"files": [
+{
+"file": "codeql.yml",
+"last_commit": "2026-11-29T08:15:20Z"
+},
+{
+"file": "css-order-scan.yml",
+"last_commit": "2026-12-20T19:21:10Z"
+},
+{
+"file": "pr-ripple.yml",
+"last_commit": "2026-11-03T18:48:13Z"
+},
+{
+"file": "pr-workspace-images.yml",
+"last_commit": "2026-12-18T23:43:47Z"
+},
+{
+"file": "pr.yml",
+"last_commit": "2026-12-20T19:21:10Z"
+},
+{
+"file": "rulesets.yml",
+"last_commit": "2026-11-13T11:16:09Z"
+}
+]
+},
+{
+"full": "ultraworkers/claw-code",
+"stars": 194257,
+"branch": "main",
+"rank": 42,
+"files": []
+},
+{
+"full": "ohmyzsh/ohmyzsh",
+"stars": 191422,
+"branch": "master",
+"rank": 43,
+"files": [
+{
+"file": "dependencies.yml",
+"last_commit": "2026-12-13T20:53:44Z"
+},
+{
+"file": "scorecard.yml",
+"last_commit": "2026-12-13T20:53:44Z"
+}
+]
+},
+{
+"full": "ollama/ollama",
+"stars": 190862,
+"branch": "main",
+"rank": 44,
+"files": []
+},
+{
+"full": "Significant-Gravitas/AutoGPT",
+"stars": 188648,
+"branch": "master",
+"rank": 45,
+"files": [
+{
+"file": "cla-label-sync.yml",
+"last_commit": "2026-11-14T05:04:47Z"
+},
+{
+"file": "classic-autogpt-docker-cache-clean.yml",
+"last_commit": "2026-11-21T13:34:26Z"
+},
+{
+"file": "classic-autogpts-ci.yml",
+"last_commit": "2026-12-10T15:33:57Z"
+},
+{
+"file": "classic-benchmark-ci.yml",
+"last_commit": "2026-12-10T15:33:57Z"
+},
+{
+"file": "codeql.yml",
+"last_commit": "2026-12-03T22:19:21Z"
+},
+{
+"file": "community-pr-contributor-role.yml",
+"last_commit": "2026-12-09T11:34:07Z"
+},
+{
+"file": "community-pr-discord-invite.yml",
+"last_commit": "2026-12-09T11:35:04Z"
+},
+{
+"file": "docs-gitbook-sync.yml",
+"last_commit": "2026-11-27T03:34:16Z"
+},
+{
+"file": "platform-feature-flags-ci.yml",
+"last_commit": "2026-12-08T16:27:20Z"
+},
+{
+"file": "platform-feature-flags-snapshot.yml",
+"last_commit": "2026-12-08T16:27:20Z"
+},
+{
+"file": "platform-fullstack-ci.yml",
+"last_commit": "2026-12-18T23:12:48Z"
+},
+{
+"file": "platform-preview-seed-fixture.yml",
+"last_commit": "2026-11-29T21:25:12Z"
+},
+{
+"file": "refresh-anthropic-rates.yml",
+"last_commit": "2026-11-19T07:54:34Z"
+},
+{
+"file": "repo-close-stale-issues.yml",
+"last_commit": "2026-10-22T11:52:44Z"
+},
+{
+"file": "repo-pr-enforce-base-branch.yml",
+"last_commit": "2026-12-18T18:02:00Z"
+},
+{
+"file": "security-advisory-sync.yml",
+"last_commit": "2026-11-27T03:34:16Z"
+}
+]
+},
+{
+"full": "jackfrued/Python-100-Days",
+"stars": 188229,
+"branch": "master",
+"rank": 46,
+"files": []
+},
+{
+"full": "CyC2018/CS-Notes",
+"stars": 186721,
+"branch": "master",
+"rank": 47,
+"files": [
+{
+"file": "website.yml",
+"last_commit": "2026-11-27T19:43:09Z"
+}
+]
+},
+{
+"full": "getify/You-Dont-Know-JS",
+"stars": 184821,
+"branch": "2nd-ed",
+"rank": 48,
+"files": []
+},
+{
+"full": "flutter/flutter",
+"stars": 181738,
+"branch": "master",
+"rank": 49,
+"files": [
+{
+"file": "lock.yaml",
+"last_commit": "2026-07-13T22:00:07Z"
+},
+{
+"file": "no-response.yaml",
+"last_commit": "2026-07-08T19:06:38Z"
+},
+{
+"file": "quarterly-scheduled-tasks.yml",
+"last_commit": "2026-12-14T16:59:56Z"
+}
+]
+},
+{
+"full": "f/prompts.chat",
+"stars": 180433,
+"branch": "main",
+"rank": 50,
+"files": [
+{
+"file": "reset-credits.yml",
+"last_commit": "2025-12-25T01:04:01Z"
+},
+{
+"file": "update-contributors.yml",
+"last_commit": "2026-11-23T18:28:31Z"
+}
+]
+},
+{
+"full": "msitarzewski/agency-agents",
+"stars": 177051,
+"branch": "main",
+"rank": 51,
+"files": []
+},
+{
+"full": "github/gitignore",
+"stars": 176544,
+"branch": "main",
+"rank": 52,
+"files": [
+{
+"file": "stale.yml",
+"last_commit": "2026-11-20T21:11:04Z"
+}
+]
+},
+{
+"full": "twbs/bootstrap",
+"stars": 175220,
+"branch": "main",
+"rank": 53,
+"files": [
+{
+"file": "codeql.yml",
+"last_commit": "2026-12-08T13:03:00Z"
+},
+{
+"file": "issue-close-require.yml",
+"last_commit": "2026-08-24T15:56:51Z"
+},
+{
+"file": "linkinator.yml",
+"last_commit": "2026-12-15T13:03:34Z"
+},
+{
+"file": "scorecard.yml",
+"last_commit": "2026-12-08T13:03:00Z"
+}
+]
+},
+{
+"full": "huggingface/transformers",
+"stars": 170059,
+"branch": "main",
+"rank": 54,
+"files": [
+{
+"file": "build-ci-docker-images.yml",
+"last_commit": "2026-12-07T14:57:32Z"
+},
+{
+"file": "build-docker-images.yml",
+"last_commit": "2026-12-07T14:57:32Z"
+},
+{
+"file": "check_failed_tests.yml",
+"last_commit": "2026-09-23T19:00:08Z"
+},
+{
+"file": "check_tiny_models.yml",
+"last_commit": "2026-10-06T09:50:38Z"
+},
+{
+"file": "doctests.yml",
+"last_commit": "2026-09-23T12:56:01Z"
+},
+{
+"file": "extras-smoke-test.yml",
+"last_commit": "2026-11-17T14:49:50Z"
+},
+{
+"file": "nightly-integration-failure-triage-caller.yml",
+"last_commit": "2026-07-27T11:43:36Z"
+},
+{
+"file": "self-comment-ci-amd.yml",
+"last_commit": "2026-10-29T15:31:46Z"
+},
+{
+"file": "self-nightly-caller.yml",
+"last_commit": "2026-09-23T12:56:01Z"
+},
+{
+"file": "self-nightly-past-ci-caller.yml",
+"last_commit": "2026-09-23T12:56:01Z"
+},
+{
+"file": "self-scheduled-amd-caller.yml",
+"last_commit": "2026-10-08T14:34:02Z"
+},
+{
+"file": "self-scheduled-amd-mi250-caller.yml",
+"last_commit": "2026-10-13T15:11:48Z"
+},
+{
+"file": "self-scheduled-amd-mi300-caller.yml",
+"last_commit": "2026-10-13T15:11:48Z"
+},
+{
+"file": "self-scheduled-amd-mi355-caller.yml",
+"last_commit": "2026-10-13T15:11:48Z"
+},
+{
+"file": "self-scheduled-amd-radeon-r9700-caller.yml",
+"last_commit": "2026-12-03T14:04:53Z"
+},
+{
+"file": "self-scheduled-amd-strix-halo-caller.yml",
+"last_commit": "2026-11-26T17:03:57Z"
+},
+{
+"file": "self-scheduled-caller.yml",
+"last_commit": "2026-10-13T15:11:48Z"
+},
+{
+"file": "self-scheduled-flash-attn-caller.yml",
+"last_commit": "2026-09-23T12:56:01Z"
+},
+{
+"file": "self-scheduled-gcp-tpu-caller.yml",
+"last_commit": "2026-12-01T16:15:52Z"
+},
+{
+"file": "self-scheduled-intel-caller.yml",
+"last_commit": "2026-10-22T07:46:05Z"
+},
+{
+"file": "self-scheduled-intel-gaudi.yml",
+"last_commit": "2026-10-13T15:11:48Z"
+},
+{
+"file": "self-scheduled-intel-gaudi3-caller.yml",
+"last_commit": "2026-10-13T15:11:48Z"
+},
+{
+"file": "self-scheduled-intel-xpu-caller.yml",
+"last_commit": "2026-10-22T07:46:05Z"
+},
+{
+"file": "sglang-ci-caller.yml",
+"last_commit": "2026-12-17T19:11:48Z"
+},
+{
+"file": "slack-report.yml",
+"last_commit": "2026-11-30T13:52:52Z"
+},
+{
+"file": "stale.yml",
+"last_commit": "2026-10-06T09:50:38Z"
+},
+{
+"file": "vllm-ci-caller.yml",
+"last_commit": "2026-12-19T10:38:58Z"
+},
+{
+"file": "vllm-ci-gpu-caller.yml",
+"last_commit": "2026-12-04T14:54:08Z"
+}
+]
+},
+{
+"full": "clash-verge-rev/clash-verge-rev",
+"stars": 166198,
+"branch": "dev",
+"rank": 55,
+"files": [
+{
+"file": "autobuild.yml",
+"last_commit": "2026-12-18T14:35:26Z"
+},
+{
+"file": "lint-clippy.yml",
+"last_commit": "2026-12-18T14:35:23Z"
+},
+{
+"file": "sync-mihomo-changelog.yml",
+"last_commit": "2026-12-18T14:35:25Z"
+}
+]
+},
+{
+"full": "nextlevelbuilder/ui-ux-pro-max-skill",
+"stars": 166024,
+"branch": "main",
+"rank": 56,
+"files": [
+{
+"file": "refresh-catalogs.yml",
+"last_commit": "2026-08-13T17:08:23Z"
+}
+]
+},
+{
+"full": "AUTOMATIC1111/stable-diffusion-webui",
+"stars": 165429,
+"branch": "master",
+"rank": 57,
+"files": []
+},
+{
+"full": "langgenius/dify",
+"stars": 163405,
+"branch": "main",
+"rank": 58,
+"files": [
+{
+"file": "db-compatibility-matrix.yml",
+"last_commit": "2026-12-07T08:07:41Z"
+},
+{
+"file": "post-merge.yml",
+"last_commit": "2026-12-13T12:55:03Z"
+},
+{
+"file": "stale.yml",
+"last_commit": "2026-08-06T06:37:06Z"
+},
+{
+"file": "vdb-tests-full.yml",
+"last_commit": "2026-12-02T10:27:47Z"
+}
+]
+},
+{
+"full": "Graphify-Labs/graphify",
+"stars": 163167,
+"branch": "v8",
+"rank": 59,
+"files": []
+},
+{
+"full": "jlevy/the-art-of-command-line",
+"stars": 162960,
+"branch": "master",
+"rank": 60,
+"files": []
+},
+{
+"full": "farion1231/cc-switch",
+"stars": 162760,
+"branch": "main",
+"rank": 61,
+"files": [
+{
+"file": "ci.yml",
+"last_commit": "2026-12-17T08:11:46Z"
+},
+{
+"file": "stale.yml",
+"last_commit": "2026-11-29T03:20:54Z"
+},
+{
+"file": "wsl2-nightly.yml",
+"last_commit": "2026-11-30T15:25:30Z"
+}
+]
+},
+{
+"full": "open-webui/open-webui",
+"stars": 161590,
+"branch": "main",
+"rank": 62,
+"files": []
+},
+{
+"full": "Snailclimb/JavaGuide",
+"stars": 159924,
+"branch": "main",
+"rank": 63,
+"files": []
+},
+{
+"full": "anthropics/claude-code",
+"stars": 159878,
+"branch": "main",
+"rank": 64,
+"files": [
+{
+"file": "auto-close-duplicates.yml",
+"last_commit": "2026-05-06T18:43:58Z"
+},
+{
+"file": "lock-closed-issues.yml",
+"last_commit": "2026-06-19T00:15:49Z"
+},
+{
+"file": "sweep.yml",
+"last_commit": "2026-05-06T18:43:58Z"
+}
+]
+},
+{
+"full": "Genymobile/scrcpy",
+"stars": 158678,
+"branch": "master",
+"rank": 65,
+"files": []
+},
+{
+"full": "langflow-ai/langflow",
+"stars": 157402,
+"branch": "main",
+"rank": 66,
+"files": [
+{
+"file": "a11y-scan.yml",
+"last_commit": "2026-11-04T19:51:14Z"
+},
+{
+"file": "codeql.yml",
+"last_commit": "2026-08-14T20:35:40Z"
+},
+{
+"file": "cross-bundle-test.yml",
+"last_commit": "2026-12-10T17:18:40Z"
+},
+{
+"file": "gp-download.yml",
+"last_commit": "2026-08-14T20:35:40Z"
+},
+{
+"file": "nightly_build.yml",
+"last_commit": "2026-12-18T02:54:30Z"
+},
+{
+"file": "release_bundles.yml",
+"last_commit": "2026-12-01T22:38:01Z"
+},
+{
+"file": "store_pytest_durations.yml",
+"last_commit": "2026-12-18T02:54:30Z"
+}
+]
+},
+{
+"full": "github/spec-kit",
+"stars": 156379,
+"branch": "main",
+"rank": 67,
+"files": [
+{
+"file": "docs.yml",
+"last_commit": "2026-12-01T21:55:47Z"
+},
+{
+"file": "lint.yml",
+"last_commit": "2026-12-11T20:09:15Z"
+},
+{
+"file": "stale.yml",
+"last_commit": "2026-11-16T21:56:48Z"
+},
+{
+"file": "test.yml",
+"last_commit": "2026-12-11T20:09:15Z"
+}
+]
+},
+{
+"full": "Comfy-Org/ComfyUI",
+"stars": 152199,
+"branch": "master",
+"rank": 68,
+"files": [
+{
+"file": "stale-issues.yml",
+"last_commit": "2024-09-01T21:44:49Z"
+},
+{
+"file": "update-api-stubs.yml",
+"last_commit": "2025-05-06T08:23:00Z"
+}
+]
+},
+{
+"full": "langchain-ai/langchain",
+"stars": 150993,
+"branch": "master",
+"rank": 69,
+"files": [
+{
+"file": "bump_uv_pin.yml",
+"last_commit": "2026-08-03T13:53:27Z"
+},
+{
+"file": "integration_tests.yml",
+"last_commit": "2026-12-03T17:32:33Z"
+},
+{
+"file": "refresh_model_profiles.yml",
+"last_commit": "2026-07-27T17:18:15Z"
+}
+]
+},
+{
+"full": "harry0703/MoneyPrinterTurbo",
+"stars": 149991,
+"branch": "main",
+"rank": 70,
+"files": [
+{
+"file": "security.yml",
+"last_commit": "2026-10-30T02:15:18Z"
+}
+]
+},
+{
+"full": "Shubhamsaboo/awesome-llm-apps",
+"stars": 148688,
+"branch": "main",
+"rank": 71,
+"files": []
+},
+{
+"full": "airbnb/javascript",
+"stars": 148002,
+"branch": "master",
+"rank": 72,
+"files": []
+},
+{
+"full": "iptv-org/iptv",
+"stars": 147245,
+"branch": "master",
+"rank": 73,
+"files": [
+{
+"file": "format.yml",
+"last_commit": "2026-10-19T17:55:45Z"
+},
+{
+"file": "update.yml",
+"last_commit": "2026-11-28T17:14:39Z"
+}
+]
+},
+{
+"full": "ripienaar/free-for-dev",
+"stars": 146156,
+"branch": "master",
+"rank": 74,
+"files": []
+},
+{
+"full": "x1xhlol/system-prompts-and-models-of-ai-tools",
+"stars": 145243,
+"branch": "main",
+"rank": 75,
+"files": []
+},
+{
+"full": "garrytan/gstack",
+"stars": 145126,
+"branch": "main",
+"rank": 76,
+"files": [
+{
+"file": "ci-audit-weekly.yml",
+"last_commit": "2026-12-07T20:27:27Z"
+},
+{
+"file": "eval-sweep.yml",
+"last_commit": "2026-11-28T11:55:48Z"
+},
+{
+"file": "evals-main-backstop.yml",
+"last_commit": "2026-12-03T03:50:57Z"
+},
+{
+"file": "evals-marathon.yml",
+"last_commit": "2026-12-04T03:14:34Z"
+},
+{
+"file": "evals-periodic.yml",
+"last_commit": "2026-12-04T03:14:34Z"
+},
+{
+"file": "evals.yml",
+"last_commit": "2026-12-17T03:31:17Z"
+},
+{
+"file": "free-durations-record.yml",
+"last_commit": "2026-12-04T03:14:34Z"
+},
+{
+"file": "model-policy-freshness.yml",
+"last_commit": "2026-10-16T22:00:32Z"
+},
+{
+"file": "mutation-report.yml",
+"last_commit": "2026-11-28T08:09:25Z"
+},
+{
+"file": "osv-scanner.yml",
+"last_commit": "2026-10-05T01:29:54Z"
+},
+{
+"file": "platform-qualification.yml",
+"last_commit": "2026-10-06T18:07:50Z"
+},
+{
+"file": "receipt-count.yml",
+"last_commit": "2026-12-01T08:40:56Z"
+},
+{
+"file": "release-gate.yml",
+"last_commit": "2026-12-14T19:47:01Z"
+},
+{
+"file": "scorecard.yml",
+"last_commit": "2026-12-17T02:35:39Z"
+},
+{
+"file": "test-health.yml",
+"last_commit": "2026-10-06T18:07:50Z"
+},
+{
+"file": "weekly-release.yml",
+"last_commit": "2026-12-14T00:12:37Z"
+},
+{
+"file": "windows-free-tests.yml",
+"last_commit": "2026-12-09T17:27:07Z"
+}
+]
+},
+{
+"full": "vercel/next.js",
+"stars": 144085,
+"branch": "canary",
+"rank": 77,
+"files": [
+{
+"file": "issue_lock.yml",
+"last_commit": "2026-09-01T18:06:18Z"
+},
+{
+"file": "next-maintainer-auto-close.yml",
+"last_commit": "2026-10-28T10:36:20Z"
+},
+{
+"file": "rspack-nextjs-build-integration-tests.yml",
+"last_commit": "2026-09-11T08:40:31Z"
+},
+{
+"file": "rspack-nextjs-dev-integration-tests.yml",
+"last_commit": "2026-09-11T08:40:31Z"
+},
+{
+"file": "rspack-update-tests-manifest.yml",
+"last_commit": "2026-10-20T17:33:24Z"
+},
+{
+"file": "storm-snapshots.yml",
+"last_commit": "2026-12-09T09:59:44Z"
+},
+{
+"file": "test_e2e_project_reset_cron.yml",
+"last_commit": "2026-09-10T11:50:35Z"
+},
+{
+"file": "trigger_release.yml",
+"last_commit": "2026-12-07T12:54:44Z"
+},
+{
+"file": "update_fonts_data.yml",
+"last_commit": "2026-10-20T17:33:24Z"
+},
+{
+"file": "update_react.yml",
+"last_commit": "2026-10-20T17:33:24Z"
+},
+{
+"file": "update_react_poller.yml",
+"last_commit": "2026-05-28T16:26:57Z"
+}
+]
+},
+{
+"full": "yangshun/tech-interview-handbook",
+"stars": 144050,
+"branch": "main",
+"rank": 78,
+"files": []
+},
+{
+"full": "VoltAgent/awesome-design-md",
+"stars": 143257,
+"branch": "main",
+"rank": 79,
+"files": []
+},
+{
+"full": "microsoft/PowerToys",
+"stars": 142611,
+"branch": "main",
+"rank": 80,
+"files": [
+{
+"file": "dedupe-digest.yml",
+"last_commit": "2026-10-28T12:09:06Z"
+}
+]
+},
+{
+"full": "ytdl-org/youtube-dl",
+"stars": 141820,
+"branch": "master",
+"rank": 81,
+"files": []
+},
+{
+"full": "ggml-org/llama.cpp",
+"stars": 139987,
+"branch": "master",
+"rank": 82,
+"files": [
+{
+"file": "build-apple-daily.yml",
+"last_commit": "2026-10-30T09:01:28Z"
+},
+{
+"file": "build-cache.yml",
+"last_commit": "2026-12-11T17:03:41Z"
+},
+{
+"file": "build-cross.yml",
+"last_commit": "2026-12-15T16:35:09Z"
+},
+{
+"file": "build-msys.yml",
+"last_commit": "2026-12-13T17:00:56Z"
+},
+{
+"file": "close-issue.yml",
+"last_commit": "2026-12-14T17:37:42Z"
+},
+{
+"file": "docker.yml",
+"last_commit": "2026-12-14T17:37:42Z"
+},
+{
+"file": "server-sanitize.yml",
+"last_commit": "2026-12-13T17:00:56Z"
+},
+{
+"file": "server.yml",
+"last_commit": "2026-12-17T23:34:08Z"
+},
+{
+"file": "winget.yml",
+"last_commit": "2026-11-08T09:47:29Z"
+}
+]
+},
+{
+"full": "openai/codex",
+"stars": 139340,
+"branch": "main",
+"rank": 83,
+"files": [
+{
+"file": "close-stale-contributor-prs.yml",
+"last_commit": "2026-05-07T21:31:20Z"
+}
+]
+},
+{
+"full": "golang/go",
+"stars": 138391,
+"branch": "master",
+"rank": 84,
+"files": []
+},
+{
+"full": "excalidraw/excalidraw",
+"stars": 137727,
+"branch": "master",
+"rank": 85,
+"files": []
+},
+{
+"full": "rustdesk/rustdesk",
+"stars": 136574,
+"branch": "master",
+"rank": 86,
+"files": [
+{
+"file": "flutter-build.yml",
+"last_commit": "2026-12-20T15:35:47Z"
+},
+{
+"file": "flutter-nightly.yml",
+"last_commit": "2026-11-08T16:51:46Z"
+},
+{
+"file": "update-webpki-roots.yml",
+"last_commit": "2026-08-31T09:31:57Z"
+}
+]
+},
+{
+"full": "labuladong/fucking-algorithm",
+"stars": 136157,
+"branch": "master",
+"rank": 87,
+"files": []
+},
+{
+"full": "krahets/hello-algo",
+"stars": 133425,
+"branch": "main",
+"rank": 88,
+"files": []
+},
+{
+"full": "Leonxlnx/taste-skill",
+"stars": 131646,
+"branch": "main",
+"rank": 89,
+"files": []
+},
+{
+"full": "debpalash/VoiceStudio",
+"stars": 131286,
+"branch": "main",
+"rank": 90,
+"files": [
+{
+"file": "action-pin-verify.yml",
+"last_commit": "2026-11-20T09:39:15Z"
+},
+{
+"file": "cancel-closed-pr-runs.yml",
+"last_commit": "2026-12-06T14:54:51Z"
+},
+{
+"file": "cla-backfill.yml",
+"last_commit": "2026-12-06T14:54:51Z"
+},
+{
+"file": "cla-reminders.yml",
+"last_commit": "2026-11-01T20:44:37Z"
+},
+{
+"file": "commit-identity.yml",
+"last_commit": "2026-12-06T14:54:51Z"
+},
+{
+"file": "contributors-refresh.yml",
+"last_commit": "2026-12-06T18:54:32Z"
+},
+{
+"file": "docs-drift.yml",
+"last_commit": "2026-11-22T19:43:41Z"
+},
+{
+"file": "electron-build.yml",
+"last_commit": "2026-12-11T04:12:07Z"
+},
+{
+"file": "pr-limit.yml",
+"last_commit": "2026-12-06T14:54:51Z"
+},
+{
+"file": "security.yml",
+"last_commit": "2026-12-08T19:12:33Z"
+}
+]
+},
+{
+"full": "shadcn-ui/ui",
+"stars": 131119,
+"branch": "main",
+"rank": 91,
+"files": [
+{
+"file": "issue-stale.yml",
+"last_commit": "2026-08-19T02:51:50Z"
+},
+{
+"file": "monitor-registries.yml",
+"last_commit": "2026-08-30T06:51:55Z"
+},
+{
+"file": "signed-commits-close.yml",
+"last_commit": "2026-09-21T08:58:49Z"
+}
+]
+},
+{
+"full": "Chalarangelo/30-seconds-of-code",
+"stars": 129790,
+"branch": "master",
+"rank": 92,
+"files": [
+{
+"file": "deploy-production.yml",
+"last_commit": "2025-06-29T15:25:23Z"
+},
+{
+"file": "stale.yml",
+"last_commit": "2023-10-23T13:28:09Z"
+}
+]
+},
+{
+"full": "pbakaus/impeccable",
+"stars": 128861,
+"branch": "main",
+"rank": 93,
+"files": [
+{
+"file": "ci.yml",
+"last_commit": "2026-12-14T22:02:46Z"
+},
+{
+"file": "sheriff.yml",
+"last_commit": "2026-12-07T18:16:12Z"
+}
+]
+},
+{
+"full": "Hack-with-Github/Awesome-Hacking",
+"stars": 128738,
+"branch": "master",
+"rank": 94,
+"files": [
+{
+"file": "lock-threads.yml",
+"last_commit": "2026-07-26T03:12:30Z"
+}
+]
+},
+{
+"full": "earendil-works/pi",
+"stars": 127873,
+"branch": "main",
+"rank": 95,
+"files": [
+{
+"file": "nix.yml",
+"last_commit": "2026-10-15T18:16:03Z"
+},
+{
+"file": "npm-audit.yml",
+"last_commit": "2026-10-02T16:49:34Z"
+},
+{
+"file": "p2-mac-nightly.yml",
+"last_commit": "2026-12-17T13:47:01Z"
+},
+{
+"file": "pi-roam-mac-release.yml",
+"last_commit": "2026-12-20T18:23:39Z"
+},
+{
+"file": "pi-roam-windows-release.yml",
+"last_commit": "2026-12-20T01:01:01Z"
+},
+{
+"file": "publish-model-catalog.yml",
+"last_commit": "2026-10-15T19:21:57Z"
+}
+]
+},
+{
+"full": "JuliusBrussee/caveman",
+"stars": 127845,
+"branch": "main",
+"rank": 96,
+"files": [
+{
+"file": "agent-conformance.yml",
+"last_commit": "2026-11-23T05:09:04Z"
+},
+{
+"file": "codeql.yml",
+"last_commit": "2026-11-06T11:25:42Z"
+},
+{
+"file": "docs-links.yml",
+"last_commit": "2026-10-14T18:54:13Z"
+},
+{
+"file": "middleware-canary.yml",
+"last_commit": "2026-11-06T11:25:42Z"
+},
+{
+"file": "middleware-python.yml",
+"last_commit": "2026-11-06T11:25:42Z"
+},
+{
+"file": "scorecard.yml",
+"last_commit": "2026-11-06T11:25:42Z"
+},
+{
+"file": "supply-chain.yml",
+"last_commit": "2026-11-06T11:25:42Z"
+}
+]
+},
+{
+"full": "kubernetes/kubernetes",
+"stars": 127843,
+"branch": "master",
+"rank": 97,
+"files": []
+},
+{
+"full": "react/react-native",
+"stars": 127172,
+"branch": "main",
+"rank": 98,
+"files": [
+{
+"file": "cache-reaper.yml",
+"last_commit": "2026-06-19T14:03:32Z"
+},
+{
+"file": "prebuild-ios-core.yml",
+"last_commit": "2026-12-17T09:12:32Z"
+},
+{
+"file": "prebuild-ios-dependencies.yml",
+"last_commit": "2026-12-16T22:35:00Z"
+},
+{
+"file": "publish-npm.yml",
+"last_commit": "2026-12-17T09:12:32Z"
+},
+{
+"file": "stale-bot.yml",
+"last_commit": "2026-06-19T14:03:32Z"
+},
+{
+"file": "validate-dotslash-artifacts.yml",
+"last_commit": "2026-06-19T14:03:32Z"
+}
+]
+},
+{
+"full": "TauricResearch/TradingAgents",
+"stars": 126878,
+"branch": "main",
+"rank": 99,
+"files": []
+},
+{
+"full": "addyosmani/agent-skills",
+"stars": 125912,
+"branch": "main",
+"rank": 100,
+"files": []
+},
+{
+"full": "microsoft/generative-ai-for-beginners",
+"stars": 125721,
+"branch": "main",
+"rank": 101,
+"files": [
+{
+"file": "security.yml",
+"last_commit": "2026-12-18T09:48:59Z"
+},
+{
+"file": "stale.yml",
+"last_commit": "2026-09-10T00:27:35Z"
+}
+]
+},
+{
+"full": "electron/electron",
+"stars": 124435,
+"branch": "main",
+"rank": 102,
+"files": [
+{
+"file": "audit-branch-ci.yml",
+"last_commit": "2026-12-16T15:37:26Z"
+},
+{
+"file": "benchmarks.yml",
+"last_commit": "2026-11-16T19:09:29Z"
+},
+{
+"file": "branch-created.yml",
+"last_commit": "2026-10-28T17:11:42Z"
+},
+{
+"file": "build-git-cache.yml",
+"last_commit": "2026-10-31T17:04:17Z"
+},
+{
+"file": "clean-orphaned-cache-uploads.yml",
+"last_commit": "2026-10-31T17:04:17Z"
+},
+{
+"file": "clean-src-cache.yml",
+"last_commit": "2026-10-31T17:04:17Z"
+},
+{
+"file": "coverage.yml",
+"last_commit": "2026-11-20T20:35:58Z"
+},
+{
+"file": "github-metrics.yml",
+"last_commit": "2026-12-16T15:37:26Z"
+},
+{
+"file": "macos-disk-cleanup.yml",
+"last_commit": "2026-10-13T06:28:40Z"
+},
+{
+"file": "macos-ubsan-schedule.yml",
+"last_commit": "2026-10-31T17:04:17Z"
+},
+{
+"file": "pgo-generation-on-chromium-roll.yml",
+"last_commit": "2026-07-30T17:47:27Z"
+},
+{
+"file": "pgo-generation-schedule.yml",
+"last_commit": "2026-12-16T15:37:26Z"
+},
+{
+"file": "pipeline-segment-benchmarks.yml",
+"last_commit": "2026-11-16T19:09:29Z"
+},
+{
+"file": "pipeline-segment-electron-test.yml",
+"last_commit": "2026-12-16T15:37:26Z"
+},
+{
+"file": "remove-pr-need-issue.yml",
+"last_commit": "2026-08-07T15:44:39Z"
+},
+{
+"file": "scorecards.yml",
+"last_commit": "2026-12-02T07:03:27Z"
+},
+{
+"file": "stable-prep-items.yml",
+"last_commit": "2026-10-27T00:14:49Z"
+},
+{
+"file": "stale.yml",
+"last_commit": "2026-12-09T17:16:08Z"
+}
+]
+},
+{
+"full": "browser-use/browser-use",
+"stars": 123985,
+"branch": "main",
+"rank": 103,
+"files": [
+{
+"file": "publish.yml",
+"last_commit": "2026-11-10T05:18:44Z"
+},
+{
+"file": "stale-bot.yml",
+"last_commit": "2026-04-11T07:13:48Z"
+}
+]
+},
+{
+"full": "sherlock-project/sherlock",
+"stars": 123651,
+"branch": "master",
+"rank": 104,
+"files": [
+{
+"file": "exclusions.yml",
+"last_commit": "2025-09-17T21:17:49Z"
+}
+]
+},
+{
+"full": "thedotmack/claude-mem",
+"stars": 123585,
+"branch": "main",
+"rank": 105,
+"files": []
+},
+{
+"full": "2dust/v2rayN",
+"stars": 123306,
+"branch": "master",
+"rank": 106,
+"files": [
+{
+"file": "update-cert.yml",
+"last_commit": "2026-12-02T01:36:35Z"
+}
+]
+},
+{
+"full": "paperclipai/paperclip",
+"stars": 123299,
+"branch": "master",
+"rank": 107,
+"files": [
+{
+"file": "ci-runner-loss-rerun.yml",
+"last_commit": "2026-12-15T14:17:28Z"
+},
+{
+"file": "ci-test-durations.yml",
+"last_commit": "2026-11-12T11:29:27Z"
+},
+{
+"file": "merge-queue-maintenance.yml",
+"last_commit": "2026-12-11T00:19:03Z"
+},
+{
+"file": "pr-merge-review.yml",
+"last_commit": "2026-12-15T14:54:17Z"
+},
+{
+"file": "pr-trusted.yml",
+"last_commit": "2026-12-15T22:58:12Z"
+},
+{
+"file": "refresh-lockfile.yml",
+"last_commit": "2026-12-20T05:16:43Z"
+},
+{
+"file": "release.yml",
+"last_commit": "2026-12-16T21:22:01Z"
+},
+{
+"file": "runner-chaos-evals.yml",
+"last_commit": "2026-11-25T18:08:54Z"
+},
+{
+"file": "runner-full-stack-e2e.yml",
+"last_commit": "2026-12-16T21:17:27Z"
+},
+{
+"file": "runner-image.yml",
+"last_commit": "2026-12-16T21:22:01Z"
+},
+{
+"file": "runner-live-evals.yml",
+"last_commit": "2026-10-06T22:36:53Z"
+},
+{
+"file": "runner-protocol-live-evals.yml",
+"last_commit": "2026-12-16T21:17:27Z"
+}
+]
+},
+{
+"full": "immich-app/immich",
+"stars": 122881,
+"branch": "main",
+"rank": 108,
+"files": [
+{
+"file": "codeql-analysis.yml",
+"last_commit": "2026-12-15T17:12:02Z"
+}
+]
+},
+{
+"full": "nodejs/node",
+"stars": 122639,
+"branch": "main",
+"rank": 109,
+"files": [
+{
+"file": "author-ready-conflicts.yml",
+"last_commit": "2026-09-09T07:34:30Z"
+},
+{
+"file": "auto-start-ci.yml",
+"last_commit": "2026-10-28T15:34:52Z"
+},
+{
+"file": "close-stalled.yml",
+"last_commit": "2026-08-03T19:00:40Z"
+},
+{
+"file": "codeql.yml",
+"last_commit": "2026-12-12T09:13:53Z"
+},
+{
+"file": "commit-queue.yml",
+"last_commit": "2026-10-28T15:34:52Z"
+},
+{
+"file": "daily-wpt-fyi.yml",
+"last_commit": "2026-11-19T16:29:10Z"
+},
+{
+"file": "daily.yml",
+"last_commit": "2026-11-18T17:37:18Z"
+},
+{
+"file": "find-inactive-collaborators.yml",
+"last_commit": "2026-10-28T15:34:52Z"
+},
+{
+"file": "find-inactive-tsc.yml",
+"last_commit": "2026-10-28T15:34:52Z"
+},
+{
+"file": "license-builder.yml",
+"last_commit": "2026-09-03T18:56:03Z"
+},
+{
+"file": "major-release.yml",
+"last_commit": "2026-10-26T16:32:08Z"
+},
+{
+"file": "scorecard.yml",
+"last_commit": "2026-12-03T19:04:59Z"
+},
+{
+"file": "stale.yml",
+"last_commit": "2026-12-16T15:26:00Z"
+},
+{
+"file": "test-internet.yml",
+"last_commit": "2026-11-24T02:21:31Z"
+},
+{
+"file": "timezone-update.yml",
+"last_commit": "2026-09-15T10:28:28Z"
+},
+{
+"file": "tools.yml",
+"last_commit": "2026-12-13T18:38:59Z"
+},
+{
+"file": "update-openssl.yml",
+"last_commit": "2026-11-29T09:29:45Z"
+},
+{
+"file": "update-v8.yml",
+"last_commit": "2026-11-29T09:29:45Z"
+},
+{
+"file": "update-wpt.yml",
+"last_commit": "2026-10-28T15:34:52Z"
+}
+]
+},
+{
+"full": "godotengine/godot",
+"stars": 122553,
+"branch": "master",
+"rank": 110,
+"files": []
+},
+{
+"full": "Panniantong/Agent-Reach",
+"stars": 122460,
+"branch": "main",
+"rank": 111,
+"files": []
+},
+{
+"full": "rust-lang/rust",
+"stars": 121865,
+"branch": "main",
+"rank": 112,
+"files": [
+{
+"file": "ghcr.yml",
+"last_commit": "2026-11-24T03:09:02Z"
+}
+]
+},
+{
+"full": "mrdoob/three.js",
+"stars": 121816,
+"branch": "dev",
+"rank": 113,
+"files": [
+{
+"file": "codeql-code-scanning.yml",
+"last_commit": "2026-12-20T17:00:01Z"
+}
+]
+},
+{
+"full": "jaywcjlove/awesome-mac",
+"stars": 121377,
+"branch": "master",
+"rank": 114,
+"files": []
+},
+{
+"full": "justjavac/free-programming-books-zh_CN",
+"stars": 119855,
+"branch": "main",
+"rank": 115,
+"files": []
+},
+{
+"full": "supabase/supabase",
+"stars": 116237,
+"branch": "master",
+"rank": 116,
+"files": [
+{
+"file": "ai-tests.yml",
+"last_commit": "2026-11-05T14:32:28Z"
+},
+{
+"file": "docs-a11y-scan.yml",
+"last_commit": "2026-12-04T00:03:53Z"
+},
+{
+"file": "docs-last-changed.yml",
+"last_commit": "2026-07-15T17:50:09Z"
+},
+{
+"file": "docs-mgmt-api-update.yml",
+"last_commit": "2026-09-01T12:30:56Z"
+},
+{
+"file": "docs-pr-tracker.yml",
+"last_commit": "2026-12-10T21:47:24Z"
+},
+{
+"file": "docs-search-v2-ingest.yml",
+"last_commit": "2026-12-15T16:21:48Z"
+},
+{
+"file": "docs-tests-smoke.yml",
+"last_commit": "2026-12-03T02:38:39Z"
+},
+{
+"file": "kb-e2e.yml",
+"last_commit": "2026-10-22T15:14:16Z"
+},
+{
+"file": "kb-search-ingest.yml",
+"last_commit": "2026-10-21T09:24:52Z"
+},
+{
+"file": "label_prs.yml",
+"last_commit": "2026-12-17T14:13:46Z"
+},
+{
+"file": "lint-ratchet-decrease.yml",
+"last_commit": "2026-12-15T08:39:07Z"
+},
+{
+"file": "publish_image.yml",
+"last_commit": "2026-07-31T15:49:23Z"
+},
+{
+"file": "studio-lint-ratchet-decrease.yml",
+"last_commit": "2026-11-23T12:18:53Z"
+},
+{
+"file": "www-partner-form-sync-check.yml",
+"last_commit": "2026-09-25T13:53:32Z"
+},
+{
+"file": "www-partner-form-sync.yml",
+"last_commit": "2026-09-25T13:53:32Z"
+}
+]
+},
+{
+"full": "openai/whisper",
+"stars": 115209,
+"branch": "main",
+"rank": 117,
+"files": []
+},
+{
+"full": "d3/d3",
+"stars": 114170,
+"branch": "main",
+"rank": 118,
+"files": []
+},
+{
+"full": "tauri-apps/tauri",
+"stars": 113909,
+"branch": "dev",
+"rank": 119,
+"files": [
+{
+"file": "audit.yml",
+"last_commit": "2026-11-10T14:34:10Z"
+},
+{
+"file": "supply-chain.yml",
+"last_commit": "2026-09-03T09:19:39Z"
+},
+{
+"file": "test-cli-xcode-script.yml",
+"last_commit": "2026-11-25T13:35:49Z"
+}
+]
+},
+{
+"full": "nexu-io/open-design",
+"stars": 112903,
+"branch": "main",
+"rank": 120,
+"files": [
+{
+"file": "bake-plugin-previews-gc.yml",
+"last_commit": "2026-06-23T15:39:16Z"
+},
+{
+"file": "bake-plugin-previews.yml",
+"last_commit": "2026-07-09T09:56:03Z"
+},
+{
+"file": "cache-maintenance.yml",
+"last_commit": "2026-10-22T03:58:10Z"
+},
+{
+"file": "critique-conformance.yml",
+"last_commit": "2026-05-14T03:05:57Z"
+},
+{
+"file": "cut-patch-release.yml",
+"last_commit": "2026-09-10T08:03:53Z"
+},
+{
+"file": "cut-release.yml",
+"last_commit": "2026-10-14T07:53:13Z"
+},
+{
+"file": "e2e-coverage-reminder.yml",
+"last_commit": "2026-08-18T07:09:45Z"
+},
+{
+"file": "finalize-release.yml",
+"last_commit": "2026-11-12T12:01:24Z"
+},
+{
+"file": "main-prerelease-win-smoke.yml",
+"last_commit": "2026-09-14T08:13:45Z"
+},
+{
+"file": "metrics.yml",
+"last_commit": "2026-08-18T07:09:45Z"
+},
+{
+"file": "notify-daily-feishu.yml",
+"last_commit": "2026-08-11T06:06:53Z"
+},
+{
+"file": "pr-author-inactivity.yml",
+"last_commit": "2026-08-11T13:26:28Z"
+},
+{
+"file": "refresh-contributors-wall.yml",
+"last_commit": "2026-08-18T07:09:45Z"
+},
+{
+"file": "refresh-plugin-popularity.yml",
+"last_commit": "2026-08-18T07:09:45Z"
+},
+{
+"file": "release-prerelease-tests.yml",
+"last_commit": "2026-10-22T08:21:36Z"
+},
+{
+"file": "release-stable.yml",
+"last_commit": "2026-11-06T06:29:23Z"
+},
+{
+"file": "stale-issues.yml",
+"last_commit": "2026-05-18T08:45:37Z"
+}
+]
+},
+{
+"full": "tt-a1i/archify",
+"stars": 112697,
+"branch": "main",
+"rank": 121,
+"files": [
+{
+"file": "contributors.yml",
+"last_commit": "2026-11-22T04:03:17Z"
+},
+{
+"file": "dsh.yml",
+"last_commit": "2026-12-18T18:31:02Z"
+},
+{
+"file": "nightly.yml",
+"last_commit": "2026-12-12T04:20:43Z"
+},
+{
+"file": "star-history.yml",
+"last_commit": "2026-09-01T06:50:41Z"
+}
+]
+},
+{
+"full": "papers-we-love/papers-we-love",
+"stars": 112574,
+"branch": "main",
+"rank": 122,
+"files": [
+{
+"file": "lychee.yml",
+"last_commit": "2026-12-20T16:13:26Z"
+}
+]
+},
+{
+"full": "microsoft/TypeScript",
+"stars": 112110,
+"branch": "main",
+"rank": 123,
+"files": [
+{
+"file": "close-issues.yml",
+"last_commit": "2026-11-20T16:48:18Z"
+},
+{
+"file": "codeql.yml",
+"last_commit": "2026-11-09T19:00:06Z"
+},
+{
+"file": "scorecard.yml",
+"last_commit": "2026-11-09T19:00:06Z"
+}
+]
+},
+{
+"full": "fatedier/frp",
+"stars": 111211,
+"branch": "dev",
+"rank": 124,
+"files": [
+{
+"file": "stale.yml",
+"last_commit": "2026-03-20T06:39:00Z"
+}
+]
+},
+{
+"full": "heygen-com/hyperframes",
+"stars": 110967,
+"branch": "main",
+"rank": 125,
+"files": [
+{
+"file": "canary-sunset.yml",
+"last_commit": "2026-10-02T10:41:24Z"
+},
+{
+"file": "codeql.yml",
+"last_commit": "2026-10-02T10:41:24Z"
+},
+{
+"file": "mcp-registry-watch.yml",
+"last_commit": "2026-11-17T21:47:09Z"
+},
+{
+"file": "motion-blur-nightly.yml",
+"last_commit": "2026-11-18T07:17:16Z"
+},
+{
+"file": "player-safari.yml",
+"last_commit": "2026-12-15T05:26:54Z"
+},
+{
+"file": "regression.yml",
+"last_commit": "2026-12-16T17:58:00Z"
+},
+{
+"file": "stale.yml",
+"last_commit": "2026-11-06T00:42:34Z"
+}
+]
+},
+{
+"full": "ruanyf/weekly",
+"stars": 110702,
+"branch": "master",
+"rank": 126,
+"files": []
+},
+{
+"full": "rasbt/LLMs-from-scratch",
+"stars": 110265,
+"branch": "main",
+"rank": 127,
+"files": []
+},
+{
+"full": "google-gemini/gemini-cli",
+"stars": 110139,
+"branch": "main",
+"rank": 128,
+"files": [
+{
+"file": "community-report.yml",
+"last_commit": "2026-06-16T21:34:08Z"
+},
+{
+"file": "docs-audit.yml",
+"last_commit": "2026-06-11T21:38:56Z"
+},
+{
+"file": "evals-nightly.yml",
+"last_commit": "2026-05-12T16:58:37Z"
+},
+{
+"file": "gemini-cli-bot-brain.yml",
+"last_commit": "2026-05-12T20:37:09Z"
+},
+{
+"file": "gemini-cli-bot-pulse.yml",
+"last_commit": "2026-05-12T16:58:37Z"
+},
+{
+"file": "gemini-lifecycle-manager.yml",
+"last_commit": "2026-05-12T16:58:37Z"
+},
+{
+"file": "gemini-scheduled-issue-dedup.yml",
+"last_commit": "2026-11-18T00:38:51Z"
+},
+{
+"file": "gemini-scheduled-issue-triage.yml",
+"last_commit": "2026-09-25T22:50:05Z"
+},
+{
+"file": "gemini-scheduled-pr-triage.yml",
+"last_commit": "2026-05-12T16:58:37Z"
+},
+{
+"file": "label-backlog-child-issues.yml",
+"last_commit": "2026-05-12T16:58:37Z"
+},
+{
+"file": "label-workstream-rollup.yml",
+"last_commit": "2026-03-25T21:43:12Z"
+},
+{
+"file": "links.yml",
+"last_commit": "2026-05-12T16:58:37Z"
+},
+{
+"file": "memory-nightly.yml",
+"last_commit": "2026-05-12T16:58:37Z"
+},
+{
+"file": "perf-nightly.yml",
+"last_commit": "2026-05-12T16:58:37Z"
+},
+{
+"file": "release-nightly.yml",
+"last_commit": "2026-06-23T14:16:46Z"
+},
+{
+"file": "unassign-inactive-assignees.yml",
+"last_commit": "2026-10-16T16:05:18Z"
+}
+]
+},
+{
+"full": "D4Vinci/Scrapling",
+"stars": 110065,
+"branch": "main",
+"rank": 129,
+"files": [
+{
+"file": "stale.yml",
+"last_commit": "2026-11-11T17:04:10Z"
+}
+]
+},
+{
+"full": "axios/axios",
+"stars": 109530,
+"branch": "v1.x",
+"rank": 130,
+"files": []
+},
+{
+"full": "denoland/deno",
+"stars": 109143,
+"branch": "main",
+"rank": 131,
+"files": [
+{
+"file": "node_compat_test.generated.yml",
+"last_commit": "2026-10-20T21:31:17Z"
+}
+]
+},
+{
+"full": "ruvnet/RuView",
+"stars": 107859,
+"branch": "main",
+"rank": 132,
+"files": [
+{
+"file": "clone-tracking.yml",
+"last_commit": "2026-11-11T20:04:34Z"
+},
+{
+"file": "nightly-sota-agent.yml",
+"last_commit": "2026-07-29T20:33:52Z"
+},
+{
+"file": "pip-release.yml",
+"last_commit": "2026-11-11T04:22:22Z"
+},
+{
+"file": "security-scan.yml",
+"last_commit": "2026-10-21T11:54:36Z"
+},
+{
+"file": "update-submodules.yml",
+"last_commit": "2026-08-02T19:22:13Z"
+}
+]
+},
+{
+"full": "pingdotgg/t3code",
+"stars": 106549,
+"branch": "main",
+"rank": 133,
+"files": [
+{
+"file": "mobile-android-apk.yml",
+"last_commit": "2026-11-24T05:20:02Z"
+},
+{
+"file": "pr-limits.yml",
+"last_commit": "2026-11-24T05:20:02Z"
+},
+{
+"file": "relay-preview-cleanup.yml",
+"last_commit": "2026-12-17T08:55:38Z"
+},
+{
+"file": "release.yml",
+"last_commit": "2026-12-17T08:55:38Z"
+},
+{
+"file": "stale-needs-more-info.yml",
+"last_commit": "2026-11-24T05:20:02Z"
+}
+]
+},
+{
+"full": "pytorch/pytorch",
+"stars": 106201,
+"branch": "main",
+"rank": 134,
+"files": [
+{
+"file": "_binary-build-flash-attention-wheel-linux.yml",
+"last_commit": "2026-10-26T23:50:31Z"
+},
+{
+"file": "_binary-build-flash-attention-wheel-windows.yml",
+"last_commit": "2026-10-26T23:50:31Z"
+},
+{
+"file": "_binary-upload-flash-attention-wheel.yml",
+"last_commit": "2026-11-19T14:18:22Z"
+},
+{
+"file": "_linux-test.yml",
+"last_commit": "2026-12-02T01:40:55Z"
+},
+{
+"file": "attention_op_microbenchmark.yml",
+"last_commit": "2026-12-11T03:39:05Z"
+},
+{
+"file": "b200-distributed.yml",
+"last_commit": "2026-12-11T03:39:05Z"
+},
+{
+"file": "b200-symm-mem.yml",
+"last_commit": "2026-12-11T03:39:05Z"
+},
+{
+"file": "better-benchmark-b200.yml",
+"last_commit": "2026-12-11T03:39:05Z"
+},
+{
+"file": "build-vllm-wheel.yml",
+"last_commit": "2026-11-08T17:59:44Z"
+},
+{
+"file": "close-nonexistent-disable-issues.yml",
+"last_commit": "2026-07-03T21:02:35Z"
+},
+{
+"file": "cpp-faketensor-weekly.yml",
+"last_commit": "2026-12-11T03:39:05Z"
+},
+{
+"file": "delete_old_branches.yml",
+"last_commit": "2026-07-03T21:02:35Z"
+},
+{
+"file": "distributed-rdma.yml",
+"last_commit": "2026-12-17T00:32:17Z"
+},
+{
+"file": "docker-builds-experimental.yml",
+"last_commit": "2026-12-11T21:14:09Z"
+},
+{
+"file": "docker-builds.yml",
+"last_commit": "2026-12-11T21:14:09Z"
+},
+{
+"file": "dynamo-unittest.yml",
+"last_commit": "2026-12-11T03:39:05Z"
+},
+{
+"file": "generated-windows-binary-wheel-nightly.yml",
+"last_commit": "2026-12-16T17:10:23Z"
+},
+{
+"file": "h100-cutlass-backend.yml",
+"last_commit": "2026-12-11T03:39:05Z"
+},
+{
+"file": "h100-distributed.yml",
+"last_commit": "2026-12-11T03:39:05Z"
+},
+{
+"file": "h100-symm-mem.yml",
+"last_commit": "2026-12-11T03:39:05Z"
+},
+{
+"file": "inductor-micro-benchmark-x86.yml",
+"last_commit": "2026-12-11T03:39:05Z"
+},
+{
+"file": "inductor-micro-benchmark.yml",
+"last_commit": "2026-12-11T03:39:05Z"
+},
+{
+"file": "inductor-nightly.yml",
+"last_commit": "2026-12-11T03:39:05Z"
+},
+{
+"file": "inductor-pallas.yml",
+"last_commit": "2026-12-11T03:39:05Z"
+},
+{
+"file": "inductor-perf-test-b200.yml",
+"last_commit": "2026-12-11T03:39:05Z"
+},
+{
+"file": "inductor-perf-test-nightly-aarch64.yml",
+"last_commit": "2026-12-11T03:39:05Z"
+},
+{
+"file": "inductor-perf-test-nightly-h100.yml",
+"last_commit": "2026-12-11T03:39:05Z"
+},
+{
+"file": "inductor-perf-test-nightly-macos.yml",
+"last_commit": "2026-10-20T21:34:20Z"
+},
+{
+"file": "inductor-perf-test-nightly-rocm-mi300.yml",
+"last_commit": "2026-12-11T03:39:05Z"
+},
+{
+"file": "inductor-perf-test-nightly-rocm-mi350.yml",
+"last_commit": "2026-12-11T03:39:05Z"
+},
+{
+"file": "inductor-perf-test-nightly-x86-zen.yml",
+"last_commit": "2026-12-11T03:39:05Z"
+},
+{
+"file": "inductor-perf-test-nightly-x86.yml",
+"last_commit": "2026-12-11T03:39:05Z"
+},
+{
+"file": "inductor-perf-test-nightly-xpu.yml",
+"last_commit": "2026-12-11T03:39:05Z"
+},
+{
+"file": "inductor-perf-test-nightly.yml",
+"last_commit": "2026-12-11T03:39:05Z"
+},
+{
+"file": "inductor-periodic.yml",
+"last_commit": "2026-12-11T03:39:05Z"
+},
+{
+"file": "inductor-rocm-mi200.yml",
+"last_commit": "2026-12-11T03:39:05Z"
+},
+{
+"file": "inductor-rocm-mi300.yml",
+"last_commit": "2026-12-11T03:39:05Z"
+},
+{
+"file": "inductor-rocm-mi350.yml",
+"last_commit": "2026-12-11T03:39:05Z"
+},
+{
+"file": "inductor-unittest.yml",
+"last_commit": "2026-12-11T03:39:05Z"
+},
+{
+"file": "inductor.yml",
+"last_commit": "2026-12-11T03:39:05Z"
+},
+{
+"file": "native-aot.yml",
+"last_commit": "2026-12-11T03:39:05Z"
+},
+{
+"file": "nightly-s3-uploads.yml",
+"last_commit": "2026-09-15T13:34:08Z"
+},
+{
+"file": "nightly.yml",
+"last_commit": "2026-12-11T03:39:05Z"
+},
+{
+"file": "operator_benchmark.yml",
+"last_commit": "2026-12-11T03:39:05Z"
+},
+{
+"file": "operator_microbenchmark.yml",
+"last_commit": "2026-12-11T03:39:05Z"
+},
+{
+"file": "periodic-rocm-mi200.yml",
+"last_commit": "2026-12-11T03:39:05Z"
+},
+{
+"file": "periodic-rocm-mi300.yml",
+"last_commit": "2026-12-11T03:39:05Z"
+},
+{
+"file": "periodic-rocm-mi350.yml",
+"last_commit": "2026-12-11T03:39:05Z"
+},
+{
+"file": "periodic-strict.yml",
+"last_commit": "2026-12-11T03:39:05Z"
+},
+{
+"file": "periodic.yml",
+"last_commit": "2026-12-11T03:39:05Z"
+},
+{
+"file": "populate-clickhouse-owners.yml",
+"last_commit": "2026-12-08T18:13:18Z"
+},
+{
+"file": "pull.yml",
+"last_commit": "2026-12-11T03:39:05Z"
+},
+{
+"file": "riscv64.yml",
+"last_commit": "2026-12-11T03:39:05Z"
+},
+{
+"file": "rocm-mi200.yml",
+"last_commit": "2026-12-11T03:39:05Z"
+},
+{
+"file": "rocm-mi300.yml",
+"last_commit": "2026-12-11T03:39:05Z"
+},
+{
+"file": "rocm-mi350.yml",
+"last_commit": "2026-12-11T03:39:05Z"
+},
+{
+"file": "rocm-preview.yml",
+"last_commit": "2026-12-11T03:39:05Z"
+},
+{
+"file": "rocm-rx7900.yml",
+"last_commit": "2026-12-11T03:39:05Z"
+},
+{
+"file": "s390.yml",
+"last_commit": "2026-09-15T13:34:08Z"
+},
+{
+"file": "s390x-periodic.yml",
+"last_commit": "2026-09-15T13:34:08Z"
+},
+{
+"file": "scheduled-rocm-mi200.yml",
+"last_commit": "2026-12-10T14:28:15Z"
+},
+{
+"file": "scheduled-rocm-mi300.yml",
+"last_commit": "2026-12-02T18:31:56Z"
+},
+{
+"file": "scorecards.yml",
+"last_commit": "2026-07-03T21:02:35Z"
+},
+{
+"file": "slow-rocm-mi200.yml",
+"last_commit": "2026-12-11T03:39:05Z"
+},
+{
+"file": "slow.yml",
+"last_commit": "2026-12-11T03:39:05Z"
+},
+{
+"file": "stale.yml",
+"last_commit": "2026-07-03T21:02:35Z"
+},
+{
+"file": "target-determination-indexer.yml",
+"last_commit": "2026-11-07T02:03:22Z"
+},
+{
+"file": "test-b200.yml",
+"last_commit": "2026-12-11T03:39:05Z"
+},
+{
+"file": "test-gb300.yml",
+"last_commit": "2026-12-18T18:16:22Z"
+},
+{
+"file": "test-h100.yml",
+"last_commit": "2026-12-11T03:39:05Z"
+},
+{
+"file": "torchtitan.yml",
+"last_commit": "2026-12-15T02:25:32Z"
+},
+{
+"file": "trunk-rocm-sandbox.yml",
+"last_commit": "2026-12-11T03:39:05Z"
+},
+{
+"file": "trunk.yml",
+"last_commit": "2026-12-17T06:04:37Z"
+},
+{
+"file": "unstable-periodic.yml",
+"last_commit": "2026-07-03T21:02:35Z"
+},
+{
+"file": "unstable.yml",
+"last_commit": "2026-12-17T17:47:23Z"
+},
+{
+"file": "update-viablestrict.yml",
+"last_commit": "2026-06-16T18:03:57Z"
+},
+{
+"file": "upload-test-stats-while-running.yml",
+"last_commit": "2026-07-08T00:15:18Z"
+},
+{
+"file": "upload-test-stats.yml",
+"last_commit": "2026-12-02T18:31:56Z"
+},
+{
+"file": "weekly.yml",
+"last_commit": "2026-10-27T23:54:30Z"
+},
+{
+"file": "win-arm64-build-test.yml",
+"last_commit": "2026-12-02T05:45:36Z"
+},
+{
+"file": "xpu.yml",
+"last_commit": "2026-12-11T03:39:05Z"
+}
+]
+},
+{
+"full": "goldbergyoni/nodebestpractices",
+"stars": 105820,
+"branch": "master",
+"rank": 135,
+"files": []
+},
+{
+"full": "microsoft/terminal",
+"stars": 105700,
+"branch": "main",
+"rank": 136,
+"files": []
+},
+{
+"full": "fastapi/fastapi",
+"stars": 105592,
+"branch": "master",
+"rank": 137,
+"files": [
+{
+"file": "bump-pre-commit-hooks.yml",
+"last_commit": "2026-12-02T11:52:03Z"
+},
+{
+"file": "detect-conflicts.yml",
+"last_commit": "2026-12-19T13:31:58Z"
+},
+{
+"file": "guard-dependencies.yml",
+"last_commit": "2026-12-19T13:31:58Z"
+},
+{
+"file": "issue-manager.yml",
+"last_commit": "2026-12-19T13:31:58Z"
+},
+{
+"file": "sponsors.yml",
+"last_commit": "2026-12-02T11:52:03Z"
+},
+{
+"file": "test.yml",
+"last_commit": "2026-12-05T01:07:52Z"
+},
+{
+"file": "topic-repos.yml",
+"last_commit": "2026-12-02T11:52:03Z"
+},
+{
+"file": "translate.yml",
+"last_commit": "2026-12-02T11:52:03Z"
+}
+]
+},
+{
+"full": "localsend/localsend",
+"stars": 105129,
+"branch": "main",
+"rank": 138,
+"files": []
+},
+{
+"full": "deepseek-ai/DeepSeek-V3",
+"stars": 105054,
+"branch": "main",
+"rank": 139,
+"files": [
+{
+"file": "stale.yml",
+"last_commit": "2025-02-08T07:12:09Z"
+}
+]
+},
+{
+"full": "Anduin2017/HowToCook",
+"stars": 104953,
+"branch": "master",
+"rank": 140,
+"files": []
+},
+{
+"full": "neovim/neovim",
+"stars": 104498,
+"branch": "master",
+"rank": 141,
+"files": [
+{
+"file": "coverity.yml",
+"last_commit": "2026-12-16T23:17:21Z"
+},
+{
+"file": "labeler_pr.yml",
+"last_commit": "2026-12-11T15:29:56Z"
+},
+{
+"file": "lintdocurls.yml",
+"last_commit": "2026-12-16T23:17:21Z"
+},
+{
+"file": "release.yml",
+"last_commit": "2026-12-16T14:59:35Z"
+},
+{
+"file": "response.yml",
+"last_commit": "2026-07-24T12:41:37Z"
+},
+{
+"file": "vim_patches.yml",
+"last_commit": "2026-07-24T12:41:37Z"
+}
+]
+},
+{
+"full": "NationalSecurityAgency/ghidra",
+"stars": 103560,
+"branch": "master",
+"rank": 142,
+"files": []
+},
+{
+"full": "react/create-react-app",
+"stars": 103187,
+"branch": "main",
+"rank": 143,
+"files": []
+},
+{
+"full": "microsoft/playwright",
+"stars": 102985,
+"branch": "main",
+"rank": 144,
+"files": [
+{
+"file": "daily-roll-chromium-tip-of-tree.yml",
+"last_commit": "2026-12-14T16:15:50Z"
+},
+{
+"file": "daily-roll-chromium.yml",
+"last_commit": "2026-12-14T16:15:50Z"
+},
+{
+"file": "daily-roll-deps.yml",
+"last_commit": "2026-12-19T00:13:07Z"
+},
+{
+"file": "daily-roll-nodejs.yml",
+"last_commit": "2026-12-14T16:15:50Z"
+},
+{
+"file": "daily-roll-stable-test-runner.yml",
+"last_commit": "2026-12-14T16:15:50Z"
+},
+{
+"file": "daily-update-test-results-db.yml",
+"last_commit": "2026-12-14T16:15:50Z"
+},
+{
+"file": "publish_release.yml",
+"last_commit": "2026-12-18T21:22:35Z"
+}
+]
+},
+{
+"full": "karpathy/autoresearch",
+"stars": 102650,
+"branch": "master",
+"rank": 145,
+"files": []
+},
+{
+"full": "angular/angular",
+"stars": 101613,
+"branch": "main",
+"rank": 146,
+"files": []
+},
+{
+"full": "OpenCut-app/OpenCut",
+"stars": 100766,
+"branch": "main",
+"rank": 147,
+"files": []
+},
+{
+"full": "mtdvio/every-programmer-should-know",
+"stars": 100710,
+"branch": "master",
+"rank": 148,
+"files": []
+},
+{
+"full": "ant-design/ant-design",
+"stars": 100675,
+"branch": "master",
+"rank": 149,
+"files": [
+{
+"file": "issue-check-inactive.yml",
+"last_commit": "2026-06-27T15:38:38Z"
+},
+{
+"file": "issue-close-require.yml",
+"last_commit": "2026-06-27T15:38:38Z"
+},
+{
+"file": "issue-inactivity-reminder.yml",
+"last_commit": "2026-06-27T15:38:38Z"
+},
+{
+"file": "issue-schedule.yml",
+"last_commit": "2026-06-27T15:38:38Z"
+},
+{
+"file": "mock-project-build.yml",
+"last_commit": "2026-12-06T10:34:30Z"
+},
+{
+"file": "pr-auto-merge.yml",
+"last_commit": "2026-09-09T06:12:43Z"
+},
+{
+"file": "upgrade-deps.yml",
+"last_commit": "2026-12-20T02:57:18Z"
+}
+]
+},
+{
+"full": "Ebony-Vinyl/dsh-our-free-model",
+"stars": 100253,
+"branch": "main",
+"rank": 150,
+"files": []
+},
+{
+"full": "hacksider/Deep-Live-Cam",
+"stars": 99759,
+"branch": "main",
+"rank": 151,
+"files": []
+},
+{
+"full": "mui/material-ui",
+"stars": 99514,
+"branch": "master",
+"rank": 152,
+"files": [
+{
+"file": "ahrefs-audit.yml",
+"last_commit": "2026-12-20T07:45:46Z"
+},
+{
+"file": "claude-flake-fix.yml",
+"last_commit": "2026-12-20T07:45:46Z"
+},
+{
+"file": "codeql.yml",
+"last_commit": "2026-12-20T07:45:46Z"
+},
+{
+"file": "no-response.yml",
+"last_commit": "2026-12-20T07:45:46Z"
+},
+{
+"file": "scorecards.yml",
+"last_commit": "2026-12-20T07:45:46Z"
+},
+{
+"file": "sync-careers.yml",
+"last_commit": "2026-12-15T05:29:26Z"
+},
+{
+"file": "sync-team-members.yml",
+"last_commit": "2026-12-15T05:29:26Z"
+}
+]
+},
+{
+"full": "punkpeye/awesome-mcp-servers",
+"stars": 99408,
+"branch": "main",
+"rank": 153,
+"files": []
+},
+{
+"full": "Stirling-Tools/Stirling-PDF",
+"stars": 99317,
+"branch": "main",
+"rank": 154,
+"files": [
+{
+"file": "PR-Demo-cleanup.yml",
+"last_commit": "2026-12-09T12:08:48Z"
+},
+{
+"file": "_runner-pick.yml",
+"last_commit": "2026-11-15T20:14:27Z"
+},
+{
+"file": "build-enterprise.yml",
+"last_commit": "2026-12-07T15:37:52Z"
+},
+{
+"file": "manage-label.yml",
+"last_commit": "2026-11-15T20:14:27Z"
+},
+{
+"file": "nightly.yml",
+"last_commit": "2026-11-26T10:11:20Z"
+},
+{
+"file": "pr-conflict-labeler.yml",
+"last_commit": "2026-12-09T12:08:48Z"
+},
+{
+"file": "scorecards.yml",
+"last_commit": "2026-12-08T11:23:28Z"
+},
+{
+"file": "stale-prs.yml",
+"last_commit": "2026-12-09T12:08:48Z"
+},
+{
+"file": "stale.yml",
+"last_commit": "2026-11-15T20:14:27Z"
+},
+{
+"file": "sync-portal-docs.yml",
+"last_commit": "2026-11-27T00:12:30Z"
+},
+{
+"file": "update-docker-tool-versions.yml",
+"last_commit": "2026-11-27T00:12:30Z"
+},
+{
+"file": "update-gradle.yml",
+"last_commit": "2026-11-27T00:12:30Z"
+}
+]
+},
+{
+"full": "tailwindlabs/tailwindcss",
+"stars": 99224,
+"branch": "main",
+"rank": 155,
+"files": []
+},
+{
+"full": "vllm-project/vllm",
+"stars": 99203,
+"branch": "main",
+"rank": 156,
+"files": [
+{
+"file": "issue_autolabel.yml",
+"last_commit": "2026-11-30T14:20:06Z"
+},
+{
+"file": "macos-smoke-test.yml",
+"last_commit": "2026-11-19T06:31:25Z"
+},
+{
+"file": "pip-compile-drift.yml",
+"last_commit": "2026-11-04T21:23:40Z"
+},
+{
+"file": "recipes-preview.yml",
+"last_commit": "2026-10-28T18:34:16Z"
+},
+{
+"file": "stale.yml",
+"last_commit": "2026-12-07T12:02:29Z"
+}
+]
+},
+{
+"full": "florinpop17/app-ideas",
+"stars": 98951,
+"branch": "master",
+"rank": 157,
+"files": []
+},
+{
+"full": "nvbn/thefuck",
+"stars": 98297,
+"branch": "master",
+"rank": 158,
+"files": []
+},
+{
+"full": "3b1b/manim",
+"stars": 97963,
+"branch": "master",
+"rank": 159,
+"files": []
+},
+{
+"full": "oven-sh/bun",
+"stars": 97465,
+"branch": "main",
+"rank": 160,
+"files": [
+{
+"file": "cancel-buildkite-on-pr-close.yml",
+"last_commit": "2026-11-13T00:04:01Z"
+},
+{
+"file": "close-stale-robobun-prs.yml",
+"last_commit": "2026-09-01T03:33:03Z"
+},
+{
+"file": "release.yml",
+"last_commit": "2026-12-10T23:41:54Z"
+},
+{
+"file": "stale.yaml",
+"last_commit": "2026-08-03T22:02:12Z"
+},
+{
+"file": "update-highway.yml",
+"last_commit": "2026-12-09T01:08:25Z"
+},
+{
+"file": "update-lolhtml.yml",
+"last_commit": "2026-12-09T01:08:25Z"
+},
+{
+"file": "update-sqlite3.yml",
+"last_commit": "2026-09-12T23:24:54Z"
+},
+{
+"file": "update-vendor.yml",
+"last_commit": "2026-11-10T00:27:26Z"
+}
+]
+},
+{
+"full": "microsoft/Web-Dev-For-Beginners",
+"stars": 97346,
+"branch": "main",
+"rank": 161,
+"files": [
+{
+"file": "lesson-ci.yml",
+"last_commit": "2026-12-09T15:12:03Z"
+},
+{
+"file": "links.yml",
+"last_commit": "2026-12-09T15:12:03Z"
+},
+{
+"file": "stale.yml",
+"last_commit": "2026-12-09T11:59:13Z"
+}
+]
+},
+{
+"full": "zed-industries/zed",
+"stars": 97314,
+"branch": "main",
+"rank": 162,
+"files": [
+{
+"file": "bump_collab_staging.yml",
+"last_commit": "2026-07-06T16:02:54Z"
+},
+{
+"file": "bump_zed_version.yml",
+"last_commit": "2026-12-09T22:00:41Z"
+},
+{
+"file": "community_close_stale_issues.yml",
+"last_commit": "2026-07-06T16:02:54Z"
+},
+{
+"file": "community_pr_board_refresh.yml",
+"last_commit": "2026-11-16T12:54:14Z"
+},
+{
+"file": "community_pr_cleanup.yml",
+"last_commit": "2026-10-21T16:33:41Z"
+},
+{
+"file": "community_update_all_top_ranking_issues.yml",
+"last_commit": "2026-07-06T16:02:54Z"
+},
+{
+"file": "community_update_weekly_top_ranking_issues.yml",
+"last_commit": "2026-07-06T16:02:54Z"
+},
+{
+"file": "compliance_check.yml",
+"last_commit": "2026-07-06T16:02:54Z"
+},
+{
+"file": "guild_stale_assignments.yml",
+"last_commit": "2026-09-04T11:40:05Z"
+},
+{
+"file": "guild_weekly_shipped.yml",
+"last_commit": "2026-09-04T11:40:05Z"
+},
+{
+"file": "release_nightly.yml",
+"last_commit": "2026-12-17T11:08:41Z"
+},
+{
+"file": "slack_notify_community_automation_failure.yml",
+"last_commit": "2026-11-06T14:32:34Z"
+},
+{
+"file": "track_duplicate_bot_effectiveness.yml",
+"last_commit": "2026-09-04T11:40:05Z"
+},
+{
+"file": "triage_queue_board.yml",
+"last_commit": "2026-11-10T12:52:57Z"
+},
+{
+"file": "update_duplicate_magnets.yml",
+"last_commit": "2026-07-06T16:02:54Z"
+}
+]
+},
+{
+"full": "KnowifyLab/Understand-Anything",
+"stars": 97162,
+"branch": "main",
+"rank": 163,
+"files": []
+},
+{
+"full": "odysseus-dev/odysseus",
+"stars": 96492,
+"branch": "dev",
+"rank": 164,
+"files": [
+{
+"file": "codeql.yml",
+"last_commit": "2026-08-25T12:06:31Z"
+}
+]
+},
+{
+"full": "nvm-sh/nvm",
+"stars": 96489,
+"branch": "master",
+"rank": 165,
+"files": [
+{
+"file": "codeql-analysis.yml",
+"last_commit": "2025-12-03T20:05:43Z"
+},
+{
+"file": "windows-nvm.yml",
+"last_commit": "2026-11-23T22:47:07Z"
+}
+]
+},
+{
+"full": "puppeteer/puppeteer",
+"stars": 95978,
+"branch": "main",
+"rank": 166,
+"files": [
+{
+"file": "daily.yml",
+"last_commit": "2026-12-14T12:23:38Z"
+},
+{
+"file": "scorecards-analysis.yml",
+"last_commit": "2026-12-07T11:06:08Z"
+},
+{
+"file": "stale.yml",
+"last_commit": "2026-08-05T15:23:27Z"
+},
+{
+"file": "update-browser-pins.yml",
+"last_commit": "2026-12-14T12:23:38Z"
+}
+]
+},
+{
+"full": "OpenHands/OpenHands",
+"stars": 95953,
+"branch": "main",
+"rank": 167,
+"files": [
+{
+"file": "bump-pins.yml",
+"last_commit": "2026-12-07T01:21:39Z"
+},
+{
+"file": "issue-duplicate-checker.yml",
+"last_commit": "2026-06-02T18:54:27Z"
+},
+{
+"file": "sdk-version-sync.yml",
+"last_commit": "2026-11-04T12:14:13Z"
+},
+{
+"file": "update-debian-snapshot.yml",
+"last_commit": "2026-10-21T17:17:29Z"
+}
+]
+},
+{
+"full": "koala73/worldmonitor",
+"stars": 95862,
+"branch": "main",
+"rank": 168,
+"files": [
+{
+"file": "alert-preclassifier-audit.yml",
+"last_commit": "2026-12-09T02:31:04Z"
+},
+{
+"file": "alert-reference-capture.yml",
+"last_commit": "2026-12-11T07:13:36Z"
+},
+{
+"file": "analytics-collector-monitor.yml",
+"last_commit": "2026-12-09T02:31:04Z"
+},
+{
+"file": "china-decision-parity-live.yml",
+"last_commit": "2026-12-09T02:31:04Z"
+},
+{
+"file": "ci-health-scan.yml",
+"last_commit": "2026-12-09T02:31:04Z"
+},
+{
+"file": "codeql.yml",
+"last_commit": "2026-12-18T17:32:33Z"
+},
+{
+"file": "crawlable-pulse-refresh.yml",
+"last_commit": "2026-12-19T14:24:00Z"
+},
+{
+"file": "deploy-error-canary.yml",
+"last_commit": "2026-12-09T02:31:04Z"
+},
+{
+"file": "deploy-gate.yml",
+"last_commit": "2026-11-04T14:13:12Z"
+},
+{
+"file": "deploy-railway-reconcile-control.yml",
+"last_commit": "2026-12-09T02:31:04Z"
+},
+{
+"file": "desktop-release-train.yml",
+"last_commit": "2026-12-19T14:24:00Z"
+},
+{
+"file": "docker-publish-self-hosted.yml",
+"last_commit": "2026-12-13T20:22:50Z"
+},
+{
+"file": "docker-publish.yml",
+"last_commit": "2026-12-09T02:31:04Z"
+},
+{
+"file": "dodo-catalog-audit.yml",
+"last_commit": "2026-12-09T02:31:04Z"
+},
+{
+"file": "dogfood-weekly.yml",
+"last_commit": "2026-12-09T02:31:04Z"
+},
+{
+"file": "e2e-visual.yml",
+"last_commit": "2026-12-09T02:31:04Z"
+},
+{
+"file": "feed-validation.yml",
+"last_commit": "2026-12-11T09:34:44Z"
+},
+{
+"file": "github-stars-refresh.yml",
+"last_commit": "2026-12-19T14:24:00Z"
+},
+{
+"file": "go-tools-cache.yml",
+"last_commit": "2026-12-14T10:50:47Z"
+},
+{
+"file": "indexnow-submit.yml",
+"last_commit": "2026-12-18T17:19:05Z"
+},
+{
+"file": "lint-code.yml",
+"last_commit": "2026-12-09T02:31:04Z"
+},
+{
+"file": "live-api-cache-auth.yml",
+"last_commit": "2026-12-11T05:51:41Z"
+},
+{
+"file": "live-video-source-audit.yml",
+"last_commit": "2026-12-09T02:31:04Z"
+},
+{
+"file": "llm-error-monitor.yml",
+"last_commit": "2026-12-09T02:31:04Z"
+},
+{
+"file": "mcp-live-smoke.yml",
+"last_commit": "2026-12-09T02:31:04Z"
+},
+{
+"file": "mcp-preset-liveness.yml",
+"last_commit": "2026-12-09T02:31:04Z"
+},
+{
+"file": "mcp-tool-canary.yml",
+"last_commit": "2026-12-09T02:31:04Z"
+},
+{
+"file": "oil-calendar-horizon.yml",
+"last_commit": "2026-12-09T02:31:04Z"
+},
+{
+"file": "open-data-chokepoints.yml",
+"last_commit": "2026-12-09T02:31:04Z"
+},
+{
+"file": "openrouter-free-models-live.yml",
+"last_commit": "2026-12-20T05:28:17Z"
+},
+{
+"file": "perf-style-layout-budget.yml",
+"last_commit": "2026-12-09T02:31:04Z"
+},
+{
+"file": "postmerge-deploy-monitor.yml",
+"last_commit": "2026-12-09T02:31:04Z"
+},
+{
+"file": "publish-e2e-screenshots.yml",
+"last_commit": "2026-12-09T02:31:04Z"
+},
+{
+"file": "publish-mcp-registry.yml",
+"last_commit": "2026-12-09T02:31:04Z"
+},
+{
+"file": "pulse-freshness-monitor.yml",
+"last_commit": "2026-12-09T02:31:04Z"
+},
+{
+"file": "railway-deploy-drift.yml",
+"last_commit": "2026-12-09T02:31:04Z"
+},
+{
+"file": "railway-deploy-trigger-watchdog.yml",
+"last_commit": "2026-09-03T09:28:54Z"
+},
+{
+"file": "railway-deploy-trigger.yml",
+"last_commit": "2026-12-09T02:31:04Z"
+},
+{
+"file": "resilience-snapshot-refresh.yml",
+"last_commit": "2026-12-19T14:24:00Z"
+},
+{
+"file": "review-pr-token-check.yml",
+"last_commit": "2026-12-09T02:31:04Z"
+},
+{
+"file": "security-audit.yml",
+"last_commit": "2026-12-09T02:31:04Z"
+},
+{
+"file": "sentry-autofix.yml",
+"last_commit": "2026-12-09T02:31:04Z"
+},
+{
+"file": "sentry-resolve-pin-audit.yml",
+"last_commit": "2026-12-09T02:31:04Z"
+},
+{
+"file": "seo-gsc-weekly.yml",
+"last_commit": "2026-12-19T14:24:00Z"
+},
+{
+"file": "status-page-monitor.yml",
+"last_commit": "2026-12-09T02:31:04Z"
+},
+{
+"file": "test-linux-app.yml",
+"last_commit": "2026-12-14T05:38:47Z"
+},
+{
+"file": "tps-open-data-live.yml",
+"last_commit": "2026-12-09T02:31:04Z"
+},
+{
+"file": "umami-storage-monitor.yml",
+"last_commit": "2026-12-09T02:31:04Z"
+}
+]
+},
+{
+"full": "louislam/uptime-kuma",
+"stars": 95757,
+"branch": "master",
+"rank": 169,
+"files": [
+{
+"file": "auto-test.yml",
+"last_commit": "2026-11-19T08:12:30Z"
+},
+{
+"file": "build-docker-pr-test.yml",
+"last_commit": "2026-11-28T11:56:46Z"
+},
+{
+"file": "build-docker-push.yml",
+"last_commit": "2026-11-16T02:17:18Z"
+},
+{
+"file": "codeql-analysis.yml",
+"last_commit": "2026-11-16T02:17:18Z"
+},
+{
+"file": "npm-update.yml",
+"last_commit": "2026-11-16T02:17:18Z"
+},
+{
+"file": "release-nightly.yml",
+"last_commit": "2026-11-16T02:17:18Z"
+},
+{
+"file": "stale-bot.yml",
+"last_commit": "2026-09-14T14:40:23Z"
+}
+]
+},
+{
+"full": "infiniflow/ragflow",
+"stars": 95729,
+"branch": "main",
+"rank": 170,
+"files": [
+{
+"file": "release.yml",
+"last_commit": "2026-11-06T12:08:30Z"
+},
+{
+"file": "sep-tests.yml",
+"last_commit": "2026-12-18T10:50:04Z"
+}
+]
+},
+{
+"full": "cheaper-inference/OmniRoute",
+"stars": 95263,
+"branch": "release/v3.8.56",
+"rank": 171,
+"files": [
+{
+"file": "catalog-drift.yml",
+"last_commit": "2026-11-25T17:03:41Z"
+},
+{
+"file": "codeql.yml",
+"last_commit": "2026-11-10T20:03:34Z"
+},
+{
+"file": "docker-publish.yml",
+"last_commit": "2026-12-06T17:09:44Z"
+},
+{
+"file": "i18n-mirror-refresh.yml",
+"last_commit": "2026-12-19T20:32:07Z"
+},
+{
+"file": "nightly-basepath-build.yml",
+"last_commit": "2026-11-11T12:42:30Z"
+},
+{
+"file": "nightly-compat.yml",
+"last_commit": "2026-12-01T16:38:43Z"
+},
+{
+"file": "nightly-derived-refresh.yml",
+"last_commit": "2026-11-30T12:07:53Z"
+},
+{
+"file": "nightly-llm-security.yml",
+"last_commit": "2026-11-29T08:21:21Z"
+},
+{
+"file": "nightly-mutation.yml",
+"last_commit": "2026-11-28T10:23:09Z"
+},
+{
+"file": "nightly-property.yml",
+"last_commit": "2026-11-28T10:23:09Z"
+},
+{
+"file": "nightly-release-green.yml",
+"last_commit": "2026-12-19T21:13:25Z"
+},
+{
+"file": "nightly-resilience.yml",
+"last_commit": "2026-11-28T10:23:09Z"
+},
+{
+"file": "nightly-schemathesis.yml",
+"last_commit": "2026-11-29T08:21:21Z"
+},
+{
+"file": "nightly-v4-build.yml",
+"last_commit": "2026-11-20T22:02:59Z"
+},
+{
+"file": "omni-queue-watchdog.yml",
+"last_commit": "2026-11-17T00:07:18Z"
+},
+{
+"file": "omni-queue.yml",
+"last_commit": "2026-11-28T11:27:47Z"
+},
+{
+"file": "radar-export.yml",
+"last_commit": "2026-11-29T08:21:21Z"
+},
+{
+"file": "radar-monitor.yml",
+"last_commit": "2026-11-25T13:01:09Z"
+},
+{
+"file": "scorecard.yml",
+"last_commit": "2026-11-08T19:04:24Z"
+},
+{
+"file": "test-quarantine.yml",
+"last_commit": "2026-11-08T19:04:24Z"
+},
+{
+"file": "ui-kit-upstream-watch.yml",
+"last_commit": "2026-11-03T13:17:23Z"
+}
+]
+},
+{
+"full": "iluwatar/java-design-patterns",
+"stars": 94989,
+"branch": "master",
+"rank": 172,
+"files": [
+{
+"file": "stale.yml",
+"last_commit": "2025-01-12T09:39:49Z"
+}
+]
+},
+{
+"full": "PaddlePaddle/PaddleOCR",
+"stars": 94737,
+"branch": "main",
+"rank": 173,
+"files": [
+{
+"file": "close_inactive_issues.yml",
+"last_commit": "2026-04-23T03:11:54Z"
+},
+{
+"file": "link_check.yml",
+"last_commit": "2026-06-16T08:12:20Z"
+}
+]
+},
+{
+"full": "ryanmcdermott/clean-code-javascript",
+"stars": 94666,
+"branch": "master",
+"rank": 174,
+"files": []
+},
+{
+"full": "astral-sh/uv",
+"stars": 93543,
+"branch": "main",
+"rank": 175,
+"files": [
+{
+"file": "codex-diagnose-workflow-failure.yml",
+"last_commit": "2026-12-14T21:21:35Z"
+},
+{
+"file": "sync-python-releases.yml",
+"last_commit": "2026-12-02T17:46:45Z"
+}
+]
+},
+{
+"full": "home-assistant/core",
+"stars": 93042,
+"branch": "dev",
+"rank": 176,
+"files": [
+{
+"file": "builder.yml",
+"last_commit": "2026-12-03T12:01:31Z"
+},
+{
+"file": "codeql.yml",
+"last_commit": "2026-12-17T15:48:08Z"
+},
+{
+"file": "lock.yml",
+"last_commit": "2026-11-19T13:48:24Z"
+},
+{
+"file": "stale.yml",
+"last_commit": "2026-12-04T15:03:04Z"
+},
+{
+"file": "wheels.yml",
+"last_commit": "2026-11-19T13:48:24Z"
+},
+{
+"file": "zizmor.yml",
+"last_commit": "2026-12-17T15:48:08Z"
+}
+]
+},
+{
+"full": "modelcontextprotocol/servers",
+"stars": 93035,
+"branch": "main",
+"rank": 177,
+"files": [
+{
+"file": "dependabot-alerts.yml",
+"last_commit": "2026-12-13T06:38:26Z"
+},
+{
+"file": "dependency-refresh.yml",
+"last_commit": "2026-12-13T06:38:26Z"
+},
+{
+"file": "sdk-watch.yml",
+"last_commit": "2026-12-13T06:38:26Z"
+}
+]
+},
+{
+"full": "microsoft/ML-For-Beginners",
+"stars": 92929,
+"branch": "main",
+"rank": 178,
+"files": [
+{
+"file": "stale.yml",
+"last_commit": "2026-12-12T20:49:59Z"
+},
+{
+"file": "validate-content.yml",
+"last_commit": "2026-12-18T19:38:52Z"
+}
+]
+},
+{
+"full": "MunGell/awesome-for-beginners",
+"stars": 92671,
+"branch": "main",
+"rank": 179,
+"files": [
+{
+"file": "link-check.yml",
+"last_commit": "2026-04-04T01:28:39Z"
+}
+]
+},
+{
+"full": "bitcoin/bitcoin",
+"stars": 92507,
+"branch": "master",
+"rank": 180,
+"files": []
+},
+{
+"full": "opencv/opencv",
+"stars": 92115,
+"branch": "5.x",
+"rank": 181,
+"files": [
+{
+"file": "5.x.yml",
+"last_commit": "2026-02-14T12:37:33Z"
+}
+]
+},
+{
+"full": "deepseek-ai/DeepSeek-R1",
+"stars": 92100,
+"branch": "main",
+"rank": 182,
+"files": [
+{
+"file": "stale.yml",
+"last_commit": "2025-02-08T06:46:34Z"
+}
+]
+},
+{
+"full": "storybookjs/storybook",
+"stars": 92010,
+"branch": "next",
+"rank": 183,
+"files": [
+{
+"file": "agent-eval.yml",
+"last_commit": "2026-12-01T21:37:58Z"
+},
+{
+"file": "generate-sandboxes.yml",
+"last_commit": "2026-12-02T12:19:38Z"
+},
+{
+"file": "nx.yml",
+"last_commit": "2026-10-23T11:39:22Z"
+},
+{
+"file": "stale.yml",
+"last_commit": "2026-05-28T10:06:11Z"
+}
+]
+},
+{
+"full": "syncthing/syncthing",
+"stars": 91911,
+"branch": "main",
+"rank": 184,
+"files": [
+{
+"file": "org-members.yaml",
+"last_commit": "2026-05-01T05:09:14Z"
+},
+{
+"file": "trigger-nightly.yaml",
+"last_commit": "2026-11-25T09:57:01Z"
+},
+{
+"file": "update-docs-translations.yaml",
+"last_commit": "2026-12-08T09:51:24Z"
+}
+]
+},
+{
+"full": "ByteByteGoHq/system-design-101",
+"stars": 91844,
+"branch": "main",
+"rank": 185,
+"files": []
+},
+{
+"full": "mermaid-js/mermaid",
+"stars": 91599,
+"branch": "develop",
+"rank": 186,
+"files": [
+{
+"file": "bench-nightly.yml",
+"last_commit": "2026-12-12T00:09:12Z"
+},
+{
+"file": "fallow-nightly.yml",
+"last_commit": "2026-12-18T12:33:40Z"
+},
+{
+"file": "fuzz-nightly.yml",
+"last_commit": "2026-12-18T13:03:42Z"
+},
+{
+"file": "labels-needs.yml",
+"last_commit": "2026-12-18T13:13:53Z"
+},
+{
+"file": "labels-nightly.yml",
+"last_commit": "2026-12-18T10:53:30Z"
+},
+{
+"file": "scorecard.yml",
+"last_commit": "2026-08-03T02:34:15Z"
+},
+{
+"file": "visual-nightly.yml",
+"last_commit": "2026-12-16T10:28:24Z"
+}
+]
+},
+{
+"full": "gohugoio/hugo",
+"stars": 90789,
+"branch": "master",
+"rank": 187,
+"files": [
+{
+"file": "stale.yml",
+"last_commit": "2026-09-01T07:45:52Z"
+}
+]
+},
+{
+"full": "rtk-ai/rtk",
+"stars": 90496,
+"branch": "develop",
+"rank": 188,
+"files": [
+{
+"file": "stale.yml",
+"last_commit": "2026-11-25T06:33:45Z"
+}
+]
+},
+{
+"full": "sveltejs/svelte",
+"stars": 90286,
+"branch": "main",
+"rank": 189,
+"files": []
+},
+{
+"full": "datawhalechina/hello-agents",
+"stars": 90265,
+"branch": "main",
+"rank": 190,
+"files": []
+},
+{
+"full": "django/django",
+"stars": 90261,
+"branch": "main",
+"rank": 191,
+"files": [
+{
+"file": "check_pr_quality.yml",
+"last_commit": "2026-10-20T05:55:24Z"
+},
+{
+"file": "schedules.yml",
+"last_commit": "2026-05-26T18:21:15Z"
+}
+]
+},
+{
+"full": "PanJiaChen/vue-element-admin",
+"stars": 90036,
+"branch": "master",
+"rank": 192,
+"files": []
+},
+{
+"full": "OpenMontageInc/OpenMontage",
+"stars": 89989,
+"branch": "main",
+"rank": 193,
+"files": []
+},
+{
+"full": "gin-gonic/gin",
+"stars": 89765,
+"branch": "master",
+"rank": 194,
+"files": [
+{
+"file": "codeql.yml",
+"last_commit": "2026-08-15T05:42:11Z"
+},
+{
+"file": "trivy-scan.yml",
+"last_commit": "2026-08-15T05:42:11Z"
+}
+]
+},
+{
+"full": "career-ops-hq/career-ops",
+"stars": 89684,
+"branch": "main",
+"rank": 195,
+"files": [
+{
+"file": "auto-triage-scan-output.yml",
+"last_commit": "2026-11-04T10:06:33Z"
+},
+{
+"file": "ci-approve.yml",
+"last_commit": "2026-12-16T09:10:38Z"
+},
+{
+"file": "codeql.yml",
+"last_commit": "2026-11-29T12:18:48Z"
+},
+{
+"file": "gfi-claims.yml",
+"last_commit": "2026-12-01T15:51:39Z"
+},
+{
+"file": "gfi-handoff.yml",
+"last_commit": "2026-12-10T18:19:31Z"
+},
+{
+"file": "plugin-registry-freshness.yml",
+"last_commit": "2026-12-10T18:19:31Z"
+},
+{
+"file": "pr-adoption.yml",
+"last_commit": "2026-12-01T15:51:39Z"
+},
+{
+"file": "pr-triage.yml",
+"last_commit": "2026-12-10T18:19:31Z"
+},
+{
+"file": "readme-badges.yml",
+"last_commit": "2026-12-10T18:19:31Z"
+},
+{
+"file": "stale.yml",
+"last_commit": "2026-12-01T15:51:39Z"
+}
+]
+},
+{
+"full": "unclecode/crawl4ai",
+"stars": 89238,
+"branch": "main",
+"rank": 196,
+"files": []
+},
+{
+"full": "cloudflare/security-audit-skill",
+"stars": 89188,
+"branch": "main",
+"rank": 197,
+"files": []
+},
+{
+"full": "ChatGPTNextWeb/NextChat",
+"stars": 88980,
+"branch": "main",
+"rank": 198,
+"files": [
+{
+"file": "sync.yml",
+"last_commit": "2023-12-15T13:24:37Z"
+}
+]
+},
+{
+"full": "666ghj/MiroFish",
+"stars": 88509,
+"branch": "main",
+"rank": 199,
+"files": [
+{
+"file": "update-star-history.yml",
+"last_commit": "2026-08-03T10:12:17Z"
+}
+]
+},
+{
+"full": "bregman-arie/devops-exercises",
+"stars": 87197,
+"branch": "master",
+"rank": 200,
+"files": []
+},
+{
+"full": "lobehub/lobehub",
+"stars": 86796,
+"branch": "canary",
+"rank": 201,
+"files": [
+{
+"file": "auto-i18n.yml",
+"last_commit": "2026-09-21T10:48:12Z"
+},
+{
+"file": "codeql.yml",
+"last_commit": "2026-10-11T09:38:14Z"
+},
+{
+"file": "pr-stale.yml",
+"last_commit": "2026-10-12T10:10:38Z"
+},
+{
+"file": "sync.yml",
+"last_commit": "2026-09-18T05:56:18Z"
+}
+]
+},
+{
+"full": "bytedance/deer-flow",
+"stars": 86650,
+"branch": "main",
+"rank": 202,
+"files": [
+{
+"file": "backend-test-durations.yml",
+"last_commit": "2026-12-14T10:25:08Z"
+},
+{
+"file": "backend-windows-live-policy.yml",
+"last_commit": "2026-12-14T14:43:48Z"
+},
+{
+"file": "nightly.yaml",
+"last_commit": "2026-12-05T12:59:40Z"
+},
+{
+"file": "stale.yml",
+"last_commit": "2026-12-08T08:19:01Z"
+},
+{
+"file": "triage.yml",
+"last_commit": "2026-12-02T06:20:23Z"
+}
+]
+},
+{
+"full": "mvanhorn/last30days-skill",
+"stars": 86145,
+"branch": "main",
+"rank": 203,
+"files": [
+{
+"file": "osv-scanner.yml",
+"last_commit": "2026-11-24T17:28:37Z"
+},
+{
+"file": "reddit-canary.yml",
+"last_commit": "2026-12-19T19:39:01Z"
+},
+{
+"file": "scorecard.yml",
+"last_commit": "2026-12-11T02:27:41Z"
+},
+{
+"file": "star-history.yml",
+"last_commit": "2026-11-24T19:37:45Z"
+}
+]
+},
+{
+"full": "DopplerHQ/awesome-interview-questions",
+"stars": 86108,
+"branch": "master",
+"rank": 204,
+"files": []
+},
+{
+"full": "TapXWorld/ChinaTextbook",
+"stars": 86032,
+"branch": "master",
+"rank": 205,
+"files": []
+},
+{
+"full": "mlabonne/llm-course",
+"stars": 85873,
+"branch": "main",
+"rank": 206,
+"files": []
+},
+{
+"full": "hugohe3/ppt-master",
+"stars": 85813,
+"branch": "main",
+"rank": 207,
+"files": []
+},
+{
+"full": "laravel/laravel",
+"stars": 85552,
+"branch": "13.x",
+"rank": 208,
+"files": [
+{
+"file": "tests.yml",
+"last_commit": "2026-10-14T17:42:56Z"
+}
+]
+},
+{
+"full": "opendatalab/MinerU",
+"stars": 85468,
+"branch": "master",
+"rank": 209,
+"files": [
+{
+"file": "mkdocs.yml",
+"last_commit": "2026-12-02T05:02:02Z"
+}
+]
+},
+{
+"full": "storytold/photocraft",
+"stars": 85287,
+"branch": "main",
+"rank": 210,
+"files": [
+{
+"file": "ci.yml",
+"last_commit": "2026-12-18T05:30:34Z"
+},
+{
+"file": "freebsd.yml",
+"last_commit": "2026-11-18T15:00:51Z"
+},
+{
+"file": "nightly-dispatch.yml",
+"last_commit": "2026-11-30T01:26:21Z"
+},
+{
+"file": "nightly.yml",
+"last_commit": "2026-12-16T18:35:25Z"
+},
+{
+"file": "perf-nightly.yml",
+"last_commit": "2026-12-02T22:19:56Z"
+},
+{
+"file": "release.yml",
+"last_commit": "2026-12-16T09:51:45Z"
+},
+{
+"file": "windows-arm64.yml",
+"last_commit": "2026-10-30T02:22:28Z"
+}
+]
+},
+{
+"full": "Developer-Y/cs-video-courses",
+"stars": 85215,
+"branch": "master",
+"rank": 211,
+"files": []
+},
+{
+"full": "fighting41love/funNLP",
+"stars": 85144,
+"branch": "master",
+"rank": 212,
+"files": []
+},
+{
+"full": "macrozheng/mall",
+"stars": 85118,
+"branch": "master",
+"rank": 213,
+"files": []
+},
+{
+"full": "junegunn/fzf",
+"stars": 84992,
+"branch": "master",
+"rank": 214,
+"files": []
+},
+{
+"full": "ruvnet/ruflo",
+"stars": 84818,
+"branch": "main",
+"rank": 215,
+"files": [
+{
+"file": "ci.yml",
+"last_commit": "2026-09-26T15:07:43Z"
+},
+{
+"file": "clone-tracker.yml",
+"last_commit": "2026-11-06T16:05:25Z"
+},
+{
+"file": "codeql.yml",
+"last_commit": "2026-06-17T02:56:21Z"
+},
+{
+"file": "cost-tracker-smoke.yml",
+"last_commit": "2026-11-09T07:21:15Z"
+},
+{
+"file": "cve-audit.yml",
+"last_commit": "2026-06-30T02:41:24Z"
+},
+{
+"file": "e2e-host-matrix.yml",
+"last_commit": "2026-10-11T21:04:46Z"
+},
+{
+"file": "integration-tests.yml",
+"last_commit": "2026-08-12T20:14:40Z"
+},
+{
+"file": "metaharness-pin-drift.yml",
+"last_commit": "2026-09-20T15:55:51Z"
+},
+{
+"file": "neural-trader-smoke.yml",
+"last_commit": "2026-05-14T18:11:19Z"
+},
+{
+"file": "oia-audit-weekly.yml",
+"last_commit": "2026-06-17T05:19:38Z"
+},
+{
+"file": "status-badges.yml",
+"last_commit": "2025-08-12T02:44:33Z"
+},
+{
+"file": "v3-ci.yml",
+"last_commit": "2026-11-20T13:34:42Z"
+}
+]
+},
+{
+"full": "unslothai/unsloth",
+"stars": 84780,
+"branch": "main",
+"rank": 216,
+"files": [
+{
+"file": "cache-janitor.yml",
+"last_commit": "2026-11-27T15:32:02Z"
+},
+{
+"file": "cancel-closed-pr-runs.yml",
+"last_commit": "2026-11-27T15:32:02Z"
+},
+{
+"file": "ci-capacity.yml",
+"last_commit": "2026-11-27T15:32:02Z"
+},
+{
+"file": "clean-machine-install-ci.yml",
+"last_commit": "2026-11-27T15:32:02Z"
+},
+{
+"file": "codeql.yml",
+"last_commit": "2026-11-27T15:32:02Z"
+},
+{
+"file": "desktop-app-clean-machine-ci.yml",
+"last_commit": "2026-12-16T10:32:09Z"
+},
+{
+"file": "distributed-cpu-ci.yml",
+"last_commit": "2026-12-16T18:10:05Z"
+},
+{
+"file": "docker-publish-rocm.yml",
+"last_commit": "2026-11-27T15:32:02Z"
+},
+{
+"file": "docker-publish.yml",
+"last_commit": "2026-11-27T15:32:02Z"
+},
+{
+"file": "docker-uv-pin-check.yml",
+"last_commit": "2026-12-20T04:32:48Z"
+},
+{
+"file": "interrupted-install-ci.yml",
+"last_commit": "2026-11-27T15:32:02Z"
+},
+{
+"file": "kaggle-collect.yml",
+"last_commit": "2026-12-10T11:51:23Z"
+},
+{
+"file": "kaggle-t4-notebook-ci.yml",
+"last_commit": "2026-12-10T11:51:23Z"
+},
+{
+"file": "lemonade-pins-update.yml",
+"last_commit": "2026-12-10T11:51:23Z"
+},
+{
+"file": "local-agent-guides-ci.yml",
+"last_commit": "2026-12-10T12:14:26Z"
+},
+{
+"file": "lockfile-audit.yml",
+"last_commit": "2026-11-27T15:32:02Z"
+},
+{
+"file": "model-catalog-network-check.yml",
+"last_commit": "2026-12-10T12:14:26Z"
+},
+{
+"file": "mxc-pin-network-check.yml",
+"last_commit": "2026-12-10T11:51:23Z"
+},
+{
+"file": "node-pins-update.yml",
+"last_commit": "2026-12-10T11:51:23Z"
+},
+{
+"file": "notebooks-ci.yml",
+"last_commit": "2026-12-16T03:57:46Z"
+},
+{
+"file": "security-audit.yml",
+"last_commit": "2026-12-10T12:14:26Z"
+},
+{
+"file": "stale.yml",
+"last_commit": "2026-10-26T09:55:18Z"
+},
+{
+"file": "startup-profile-ci.yml",
+"last_commit": "2026-11-27T15:32:02Z"
+},
+{
+"file": "studio-diffusion-mini.yml",
+"last_commit": "2026-12-08T00:13:29Z"
+},
+{
+"file": "studiobench-ci.yml",
+"last_commit": "2026-12-10T12:14:26Z"
+},
+{
+"file": "version-compat-ci.yml",
+"last_commit": "2026-12-16T03:57:46Z"
+},
+{
+"file": "windows-amsi-defender-differential-ci.yml",
+"last_commit": "2026-11-27T16:22:07Z"
+},
+{
+"file": "windows-installer-differential-ci.yml",
+"last_commit": "2026-11-27T15:32:02Z"
+},
+{
+"file": "windows-llama-signature-audit.yml",
+"last_commit": "2026-10-26T09:55:18Z"
+}
+]
+},
+{
+"full": "vitejs/vite",
+"stars": 84583,
+"branch": "main",
+"rank": 217,
+"files": [
+{
+"file": "issue-close-require.yml",
+"last_commit": "2026-08-19T10:18:29Z"
+},
+{
+"file": "lock-closed-issues.yml",
+"last_commit": "2026-08-19T10:18:29Z"
+},
+{
+"file": "semgrep.yml",
+"last_commit": "2026-12-14T08:08:54Z"
+}
+]
+},
+{
+"full": "jesseduffield/lazygit",
+"stars": 84572,
+"branch": "master",
+"rank": 218,
+"files": [
+{
+"file": "release.yml",
+"last_commit": "2026-12-02T08:26:13Z"
+}
+]
+},
+{
+"full": "realworld-apps/realworld",
+"stars": 84460,
+"branch": "main",
+"rank": 219,
+"files": [
+{
+"file": "codeql.yml",
+"last_commit": "2026-10-29T23:11:26Z"
+}
+]
+},
+{
+"full": "rohitg00/ai-engineering-from-scratch",
+"stars": 83749,
+"branch": "main",
+"rank": 220,
+"files": [
+{
+"file": "cheatsheets-generate.yml",
+"last_commit": "2026-10-22T14:33:06Z"
+},
+{
+"file": "curriculum.yml",
+"last_commit": "2026-12-18T10:03:48Z"
+}
+]
+},
+{
+"full": "swisskyrepo/PayloadsAllTheThings",
+"stars": 83714,
+"branch": "master",
+"rank": 221,
+"files": []
+},
+{
+"full": "microsoft/ai-agents-for-beginners",
+"stars": 83636,
+"branch": "main",
+"rank": 222,
+"files": []
+},
+{
+"full": "cathrynlavery/diagram-design",
+"stars": 83202,
+"branch": "main",
+"rank": 223,
+"files": [
+{
+"file": "ci.yml",
+"last_commit": "2026-12-11T22:46:31Z"
+}
+]
+},
+{
+"full": "animate-css/animate.css",
+"stars": 83153,
+"branch": "main",
+"rank": 224,
+"files": [
+{
+"file": "codeql-analysis.yml",
+"last_commit": "2021-08-29T11:24:54Z"
+}
+]
+},
+{
+"full": "toeverything/AFFiNE",
+"stars": 83123,
+"branch": "canary",
+"rank": 225,
+"files": [
+{
+"file": "copilot-test-automatically.yml",
+"last_commit": "2024-11-01T07:05:12Z"
+},
+{
+"file": "release-submit.yml",
+"last_commit": "2026-10-26T08:49:45Z"
+},
+{
+"file": "release.yml",
+"last_commit": "2026-11-17T05:41:13Z"
+}
+]
+},
+{
+"full": "d2l-ai/d2l-zh",
+"stars": 83067,
+"branch": "master",
+"rank": 226,
+"files": []
+},
+{
+"full": "blader/humanizer",
+"stars": 82842,
+"branch": "main",
+"rank": 227,
+"files": []
+},
+{
+"full": "Z4nzu/hackingtool",
+"stars": 82826,
+"branch": "master",
+"rank": 228,
+"files": []
+},
+{
+"full": "headroomlabs-ai/headroom",
+"stars": 82382,
+"branch": "main",
+"rank": 229,
+"files": [
+{
+"file": "codeql-triage.yml",
+"last_commit": "2026-11-22T00:37:27Z"
+},
+{
+"file": "eval.yml",
+"last_commit": "2026-11-06T15:23:03Z"
+},
+{
+"file": "pr-health.yml",
+"last_commit": "2026-11-14T18:50:16Z"
+},
+{
+"file": "rust.yml",
+"last_commit": "2026-11-06T15:16:15Z"
+},
+{
+"file": "security.yml",
+"last_commit": "2026-12-15T02:58:54Z"
+},
+{
+"file": "stale.yml",
+"last_commit": "2026-12-02T01:41:39Z"
+},
+{
+"file": "tools-hash-refresh.yml",
+"last_commit": "2026-11-06T15:16:15Z"
+}
+]
+},
+{
+"full": "tonsky/FiraCode",
+"stars": 82247,
+"branch": "master",
+"rank": 230,
+"files": []
+},
+{
+"full": "ventoy/Ventoy",
+"stars": 82162,
+"branch": "master",
+"rank": 231,
+"files": []
+},
+{
+"full": "spring-projects/spring-boot",
+"stars": 82022,
+"branch": "main",
+"rank": 232,
+"files": []
+},
+{
+"full": "ComposioHQ/awesome-claude-skills",
+"stars": 81972,
+"branch": "master",
+"rank": 233,
+"files": []
+},
+{
+"full": "netdata/netdata",
+"stars": 81970,
+"branch": "master",
+"rank": 234,
+"files": [
+{
+"file": "codeql.yml",
+"last_commit": "2026-12-17T07:18:59Z"
+},
+{
+"file": "coverity.yml",
+"last_commit": "2026-11-05T08:19:28Z"
+},
+{
+"file": "dem-runtime-companion-check.yml",
+"last_commit": "2026-12-04T06:32:37Z"
+},
+{
+"file": "packagecloud.yml",
+"last_commit": "2026-10-08T11:53:51Z"
+},
+{
+"file": "platform-eol-check.yml",
+"last_commit": "2026-11-05T08:19:28Z"
+},
+{
+"file": "release.yml",
+"last_commit": "2026-11-17T13:28:46Z"
+},
+{
+"file": "rust-advisories.yml",
+"last_commit": "2026-11-11T08:33:46Z"
+},
+{
+"file": "update-otelcol.yml",
+"last_commit": "2026-12-08T16:01:04Z"
+}
+]
+},
+{
+"full": "abi/screenshot-to-code",
+"stars": 81865,
+"branch": "main",
+"rank": 235,
+"files": []
+},
+{
+"full": "shareAI-lab/learn-claude-code",
+"stars": 81849,
+"branch": "main",
+"rank": 236,
+"files": []
+},
+{
+"full": "usestrix/strix",
+"stars": 81341,
+"branch": "main",
+"rank": 237,
+"files": []
+},
+{
+"full": "obsproject/obs-studio",
+"stars": 81338,
+"branch": "master",
+"rank": 238,
+"files": [
+{
+"file": "build-project.yaml",
+"last_commit": "2026-09-24T17:23:28Z"
+},
+{
+"file": "scheduled.yaml",
+"last_commit": "2026-08-07T18:12:38Z"
+}
+]
+},
+{
+"full": "Alishahryar1/free-claude-code",
+"stars": 81284,
+"branch": "main",
+"rank": 239,
+"files": []
+},
+{
+"full": "hoppscotch/hoppscotch",
+"stars": 81183,
+"branch": "main",
+"rank": 240,
+"files": []
+},
+{
+"full": "awesomedata/awesome-public-datasets",
+"stars": 81103,
+"branch": "master",
+"rank": 241,
+"files": []
+},
+{
+"full": "Asabeneh/30-Days-Of-Python",
+"stars": 81055,
+"branch": "master",
+"rank": 242,
+"files": []
+},
+{
+"full": "dair-ai/Prompt-Engineering-Guide",
+"stars": 80942,
+"branch": "main",
+"rank": 243,
+"files": []
+},
+{
+"full": "AppFlowy-IO/AppFlowy",
+"stars": 80711,
+"branch": "main",
+"rank": 244,
+"files": []
+},
+{
+"full": "remotion-dev/remotion",
+"stars": 80546,
+"branch": "main",
+"rank": 245,
+"files": []
+},
+{
+"full": "colbymchenry/codegraph",
+"stars": 80545,
+"branch": "main",
+"rank": 246,
+"files": []
+},
+{
+"full": "caddyserver/caddy",
+"stars": 80275,
+"branch": "master",
+"rank": 247,
+"files": [
+{
+"file": "scorecard.yml",
+"last_commit": "2026-11-04T06:42:18Z"
+}
+]
+},
+{
+"full": "coder/code-server",
+"stars": 80127,
+"branch": "main",
+"rank": 248,
+"files": [
+{
+"file": "security.yaml",
+"last_commit": "2026-12-04T00:38:49Z"
+},
+{
+"file": "trivy-docker.yaml",
+"last_commit": "2026-12-04T00:38:49Z"
+},
+{
+"file": "update.yaml",
+"last_commit": "2026-11-22T16:01:04Z"
+}
+]
+},
+{
+"full": "anuraghazra/github-readme-stats",
+"stars": 79842,
+"branch": "master",
+"rank": 249,
+"files": [
+{
+"file": "stale-theme-pr-closer.yml",
+"last_commit": "2025-12-19T19:11:16Z"
+},
+{
+"file": "top-issues-dashboard.yml",
+"last_commit": "2024-05-17T18:17:14Z"
+},
+{
+"file": "update-langs.yml",
+"last_commit": "2025-12-19T19:15:47Z"
+}
+]
+},
+{
+"full": "eternity4719/HowToLiveBetter",
+"stars": 79736,
+"branch": "main",
+"rank": 250,
+"files": [
+{
+"file": "links.yml",
+"last_commit": "2026-10-01T00:09:38Z"
+}
+]
+},
+{
+"full": "elastic/elasticsearch",
+"stars": 79625,
+"branch": "main",
+"rank": 251,
+"files": [
+{
+"file": "updatecli-compose.yml",
+"last_commit": "2026-01-19T13:20:17Z"
+}
+]
+},
+{
+"full": "doocs/advanced-java",
+"stars": 79196,
+"branch": "main",
+"rank": 252,
+"files": [
+{
+"file": "compress.yml",
+"last_commit": "2026-06-25T01:06:50Z"
+},
+{
+"file": "starcharts.yml",
+"last_commit": "2022-06-22T01:48:00Z"
+}
+]
+},
+{
+"full": "grafana/grafana",
+"stars": 78639,
+"branch": "main",
+"rank": 253,
+"files": [
+{
+"file": "alerting-swagger-gen.yml",
+"last_commit": "2026-11-18T18:28:54Z"
+},
+{
+"file": "cleanup-branches.yml",
+"last_commit": "2026-05-26T16:50:22Z"
+},
+{
+"file": "external-fr-weekly-digest.yml",
+"last_commit": "2026-12-18T12:29:42Z"
+},
+{
+"file": "external-issue-weekly-digest.yml",
+"last_commit": "2026-12-18T12:29:42Z"
+},
+{
+"file": "external-pr-notify-sweep.yml",
+"last_commit": "2026-12-18T12:29:42Z"
+},
+{
+"file": "external-pr-weekly-digest.yml",
+"last_commit": "2026-12-18T12:29:42Z"
+},
+{
+"file": "frontend-perf-tests.yaml",
+"last_commit": "2026-12-14T13:43:08Z"
+},
+{
+"file": "i18n-crowdin-create-tasks.yml",
+"last_commit": "2026-12-14T13:43:08Z"
+},
+{
+"file": "i18n-crowdin-download.yml",
+"last_commit": "2026-12-14T13:43:08Z"
+},
+{
+"file": "release-build.yml",
+"last_commit": "2026-12-14T09:04:53Z"
+},
+{
+"file": "relyance-scan.yml",
+"last_commit": "2026-12-15T13:53:10Z"
+},
+{
+"file": "renovate-approve.yml",
+"last_commit": "2026-11-11T14:55:31Z"
+},
+{
+"file": "report-frontend-coverage-to-bench.yaml",
+"last_commit": "2026-11-20T18:32:04Z"
+},
+{
+"file": "stale.yml",
+"last_commit": "2026-08-21T03:30:18Z"
+}
+]
+},
+{
+"full": "tw93/Mole",
+"stars": 78581,
+"branch": "main",
+"rank": 254,
+"files": [
+{
+"file": "bundle_audit.yml",
+"last_commit": "2026-12-16T08:12:28Z"
+},
+{
+"file": "codeql.yml",
+"last_commit": "2026-12-14T21:07:39Z"
+},
+{
+"file": "update-contributors.yml",
+"last_commit": "2026-12-14T21:07:39Z"
+}
+]
+},
+{
+"full": "openai/openai-cookbook",
+"stars": 78557,
+"branch": "main",
+"rank": 255,
+"files": [
+{
+"file": "stale.yaml",
+"last_commit": "2026-04-08T05:13:41Z"
+}
+]
+},
+{
+"full": "redis/redis",
+"stars": 78097,
+"branch": "unstable",
+"rank": 256,
+"files": [
+{
+"file": "codeql-analysis.yml",
+"last_commit": "2026-12-08T15:34:58Z"
+},
+{
+"file": "coverity.yml",
+"last_commit": "2026-12-08T15:34:58Z"
+},
+{
+"file": "daily.yml",
+"last_commit": "2026-12-15T07:41:30Z"
+},
+{
+"file": "external.yml",
+"last_commit": "2026-12-08T15:34:58Z"
+}
+]
+},
+{
+"full": "tesseract-ocr/tesseract",
+"stars": 78006,
+"branch": "main",
+"rank": 257,
+"files": [
+{
+"file": "autotools-macos.yml",
+"last_commit": "2026-11-26T16:35:40Z"
+},
+{
+"file": "autotools-openmp.yml",
+"last_commit": "2026-06-22T05:30:31Z"
+},
+{
+"file": "autotools.yml",
+"last_commit": "2026-11-26T16:35:40Z"
+},
+{
+"file": "cmake-win64.yml",
+"last_commit": "2026-07-29T17:21:57Z"
+},
+{
+"file": "cmake.yml",
+"last_commit": "2026-11-15T14:02:43Z"
+},
+{
+"file": "codeql-analysis.yml",
+"last_commit": "2026-06-22T05:30:31Z"
+},
+{
+"file": "msys2.yml",
+"last_commit": "2026-06-22T05:30:31Z"
+},
+{
+"file": "sw.yml",
+"last_commit": "2026-07-26T21:42:12Z"
+},
+{
+"file": "unittest-disablelegacy.yml",
+"last_commit": "2026-11-26T16:35:40Z"
+},
+{
+"file": "unittest-macos.yml",
+"last_commit": "2026-11-26T16:35:40Z"
+},
+{
+"file": "unittest.yml",
+"last_commit": "2026-11-26T16:35:40Z"
+},
+{
+"file": "vcpkg.yml",
+"last_commit": "2026-06-22T05:30:31Z"
+}
+]
+},
+{
+"full": "ZhuLinsen/daily_stock_analysis",
+"stars": 77735,
+"branch": "main",
+"rank": 258,
+"files": [
+{
+"file": "00-daily-analysis.yml",
+"last_commit": "2026-12-20T11:51:48Z"
+},
+{
+"file": "network-smoke.yml",
+"last_commit": "2026-11-23T15:05:29Z"
+},
+{
+"file": "stale.yml",
+"last_commit": "2026-12-20T13:05:16Z"
+}
+]
+},
+{
+"full": "tensorflow/models",
+"stars": 77619,
+"branch": "master",
+"rank": 259,
+"files": [
+{
+"file": "stale.yaml",
+"last_commit": "2023-03-23T06:59:36Z"
+}
+]
+},
+{
+"full": "chrislgarry/Apollo-11",
+"stars": 77616,
+"branch": "master",
+"rank": 260,
+"files": [
+{
+"file": "label.yml",
+"last_commit": "2020-07-09T17:37:00Z"
+}
+]
+},
+{
+"full": "jingyaogong/minimind",
+"stars": 77600,
+"branch": "master",
+"rank": 261,
+"files": []
+},
+{
+"full": "ocornut/imgui",
+"stars": 77559,
+"branch": "master",
+"rank": 262,
+"files": [
+{
+"file": "build.yml",
+"last_commit": "2026-11-09T10:55:53Z"
+},
+{
+"file": "scheduled.yml",
+"last_commit": "2021-02-16T13:39:16Z"
+}
+]
+},
+{
+"full": "Fission-AI/OpenSpec",
+"stars": 77475,
+"branch": "main",
+"rank": 263,
+"files": [
+{
+"file": "ci.yml",
+"last_commit": "2026-12-14T04:07:13Z"
+},
+{
+"file": "security.yml",
+"last_commit": "2026-12-14T04:07:13Z"
+}
+]
+},
+{
+"full": "nomic-ai/gpt4all",
+"stars": 77334,
+"branch": "main",
+"rank": 264,
+"files": []
+},
+{
+"full": "nestjs/nest",
+"stars": 77298,
+"branch": "master",
+"rank": 265,
+"files": [
+{
+"file": "codeql-analysis.yml",
+"last_commit": "2026-12-16T07:48:55Z"
+},
+{
+"file": "pr-content-guard-scan.yml",
+"last_commit": "2026-12-14T07:35:56Z"
+},
+{
+"file": "pr-content-guard-sweep.yml",
+"last_commit": "2026-12-14T07:35:56Z"
+}
+]
+},
+{
+"full": "PKUFlyingPig/cs-self-learning",
+"stars": 77113,
+"branch": "master",
+"rank": 266,
+"files": []
+},
+{
+"full": "FortAwesome/Font-Awesome",
+"stars": 77098,
+"branch": "7.x",
+"rank": 267,
+"files": []
+},
+{
+"full": "python/cpython",
+"stars": 76880,
+"branch": "main",
+"rank": 268,
+"files": [
+{
+"file": "stale.yml",
+"last_commit": "2026-11-12T16:23:20Z"
+}
+]
+},
+{
+"full": "MisterBooo/LeetCodeAnimation",
+"stars": 76718,
+"branch": "master",
+"rank": 269,
+"files": []
+},
+{
+"full": "ai-job-search-dev/ai-job-search",
+"stars": 76675,
+"branch": "master",
+"rank": 270,
+"files": [
+{
+"file": "release.yml",
+"last_commit": "2026-12-18T17:17:07Z"
+},
+{
+"file": "upstream-watch.yml",
+"last_commit": "2026-12-18T17:17:07Z"
+}
+]
+},
+{
+"full": "binhnguyennus/awesome-scalability",
+"stars": 76663,
+"branch": "master",
+"rank": 271,
+"files": []
+},
+{
+"full": "openbq-org/OpenBB",
+"stars": 76657,
+"branch": "develop",
+"rank": 272,
+"files": [
+{
+"file": "codeql.yml",
+"last_commit": "2026-10-01T16:08:53Z"
+}
+]
+},
+{
+"full": "hiyouga/LlamaFactory",
+"stars": 76636,
+"branch": "main",
+"rank": 273,
+"files": [
+{
+"file": "docker_npu.yml",
+"last_commit": "2026-11-09T02:35:16Z"
+}
+]
+},
+{
+"full": "juliangarnier/anime",
+"stars": 76212,
+"branch": "master",
+"rank": 274,
+"files": []
+},
+{
+"full": "sdmg15/Best-websites-a-programmer-should-visit",
+"stars": 76083,
+"branch": "master",
+"rank": 275,
+"files": []
+},
+{
+"full": "apache/superset",
+"stars": 76038,
+"branch": "master",
+"rank": 276,
+"files": [
+{
+"file": "asf-allowlist-check.yml",
+"last_commit": "2026-12-19T23:32:25Z"
+},
+{
+"file": "backfill-translations.yml",
+"last_commit": "2026-12-20T15:39:29Z"
+},
+{
+"file": "carbon.yml",
+"last_commit": "2026-12-20T15:37:40Z"
+},
+{
+"file": "chromatic.yml",
+"last_commit": "2026-12-19T03:13:10Z"
+},
+{
+"file": "codeql-analysis.yml",
+"last_commit": "2026-12-19T03:01:24Z"
+},
+{
+"file": "frontend-bundle-size-nightly.yml",
+"last_commit": "2026-12-09T04:56:44Z"
+},
+{
+"file": "label-merge-conflicts.yml",
+"last_commit": "2026-12-05T11:31:36Z"
+},
+{
+"file": "mirror-service-images.yml",
+"last_commit": "2026-12-19T02:50:18Z"
+},
+{
+"file": "pre-commit.yml",
+"last_commit": "2026-12-20T15:39:29Z"
+},
+{
+"file": "python-nightly-canary.yml",
+"last_commit": "2026-12-19T03:03:38Z"
+},
+{
+"file": "showtime-cleanup.yml",
+"last_commit": "2026-12-12T07:18:52Z"
+},
+{
+"file": "showtime.yml",
+"last_commit": "2026-12-12T23:36:57Z"
+},
+{
+"file": "sip-steward.yml",
+"last_commit": "2026-12-20T13:58:17Z"
+},
+{
+"file": "superset-docs-deploy.yml",
+"last_commit": "2026-12-20T15:39:29Z"
+},
+{
+"file": "sync-translation-catalogs.yml",
+"last_commit": "2026-12-15T16:19:22Z"
+},
+{
+"file": "tech-debt.yml",
+"last_commit": "2026-12-20T15:39:29Z"
+},
+{
+"file": "testcontainers.yml",
+"last_commit": "2026-12-12T07:18:52Z"
+},
+{
+"file": "update-country-maps.yml",
+"last_commit": "2026-12-12T07:18:52Z"
+},
+{
+"file": "versioning-testcontainers.yml",
+"last_commit": "2026-11-23T19:45:13Z"
+}
+]
+},
+{
+"full": "Eugeny/tabby",
+"stars": 75930,
+"branch": "master",
+"rank": 277,
+"files": [
+{
+"file": "codeql-analysis.yml",
+"last_commit": "2025-05-11T13:58:01Z"
+}
+]
+},
+{
+"full": "typicode/json-server",
+"stars": 75753,
+"branch": "main",
+"rank": 278,
+"files": []
+},
+{
+"full": "enaqx/awesome-react",
+"stars": 75641,
+"branch": "master",
+"rank": 279,
+"files": []
+},
+{
+"full": "danielmiessler/SecLists",
+"stars": 75431,
+"branch": "master",
+"rank": 280,
+"files": [
+{
+"file": "remote-wordlists-updater.yml",
+"last_commit": "2026-10-27T08:24:33Z"
+},
+{
+"file": "wordlist-updater_awesome-list-of-secrets-in-environment-variables.yml",
+"last_commit": "2026-04-14T01:43:43Z"
+},
+{
+"file": "wordlist-updater_fuzzing_etc_files.yml",
+"last_commit": "2026-04-14T01:43:43Z"
+}
+]
+},
+{
+"full": "hindsightai/hindsight",
+"stars": 75355,
+"branch": "main",
+"rank": 281,
+"files": [
+{
+"file": "perf-test.yml",
+"last_commit": "2026-12-17T13:51:31Z"
+},
+{
+"file": "security-scan.yml",
+"last_commit": "2026-12-17T13:51:31Z"
+},
+{
+"file": "test.yml",
+"last_commit": "2026-12-18T10:22:55Z"
+},
+{
+"file": "windows-smoke.yml",
+"last_commit": "2026-12-17T13:51:31Z"
+}
+]
+},
+{
+"full": "thedaviddias/Front-End-Checklist",
+"stars": 75062,
+"branch": "main",
+"rank": 282,
+"files": []
+},
+{
+"full": "josephmisiti/awesome-machine-learning",
+"stars": 75035,
+"branch": "master",
+"rank": 283,
+"files": []
+},
+{
+"full": "fffaraz/awesome-cpp",
+"stars": 75013,
+"branch": "master",
+"rank": 284,
+"files": []
+},
+{
+"full": "HKUDS/CLI-Anything",
+"stars": 74961,
+"branch": "main",
+"rank": 285,
+"files": []
+},
+{
+"full": "asgeirtj/system_prompts_leaks",
+"stars": 74949,
+"branch": "main",
+"rank": 286,
+"files": []
+},
+{
+"full": "shanraisshan/claude-code-best-practice",
+"stars": 74391,
+"branch": "main",
+"rank": 287,
+"files": []
+},
+{
+"full": "twitter/the-algorithm",
+"stars": 74144,
+"branch": "main",
+"rank": 288,
+"files": []
+},
+{
+"full": "prakhar1989/awesome-courses",
+"stars": 73794,
+"branch": "master",
+"rank": 289,
+"files": []
+},
+{
+"full": "pallets/flask",
+"stars": 73692,
+"branch": "main",
+"rank": 290,
+"files": [
+{
+"file": "lock.yaml",
+"last_commit": "2026-07-30T17:25:54Z"
+}
+]
+},
+{
+"full": "unionlabs/union",
+"stars": 73679,
+"branch": "main",
+"rank": 291,
+"files": [
+{
+"file": "nightly-e2e-lst.yml",
+"last_commit": "2025-10-08T14:43:13Z"
+},
+{
+"file": "nightly.yml",
+"last_commit": "2024-08-24T18:39:48Z"
+}
+]
+},
+{
+"full": "strapi/strapi",
+"stars": 73627,
+"branch": "develop",
+"rank": 292,
+"files": [
+{
+"file": "caniuse.yml",
+"last_commit": "2026-09-03T14:04:48Z"
+},
+{
+"file": "community-label.yml",
+"last_commit": "2026-12-15T08:28:34Z"
+},
+{
+"file": "community-pr-cla.yml",
+"last_commit": "2026-11-25T15:03:10Z"
+},
+{
+"file": "community-pr-lifecycle.yml",
+"last_commit": "2026-12-15T08:28:34Z"
+},
+{
+"file": "community-pr-report.yml",
+"last_commit": "2026-09-03T14:04:48Z"
+},
+{
+"file": "issues_dailyCron.yml",
+"last_commit": "2026-09-03T14:04:48Z"
+},
+{
+"file": "needs-qa-checklist.yml",
+"last_commit": "2026-12-16T13:14:44Z"
+},
+{
+"file": "nightly.yml",
+"last_commit": "2026-09-03T14:04:48Z"
+},
+{
+"file": "pr-event.yml",
+"last_commit": "2026-12-15T08:28:34Z"
+},
+{
+"file": "watch_stale_issues.yml",
+"last_commit": "2026-09-03T14:04:48Z"
+}
+]
+},
+{
+"full": "CompVis/stable-diffusion",
+"stars": 73626,
+"branch": "main",
+"rank": 293,
+"files": []
+},
+{
+"full": "vuejs/awesome-vue",
+"stars": 73419,
+"branch": "master",
+"rank": 294,
+"files": []
+},
+{
+"full": "nektos/act",
+"stars": 72972,
+"branch": "main",
+"rank": 295,
+"files": [
+{
+"file": "codeql.yml",
+"last_commit": "2026-10-28T14:38:33Z"
+},
+{
+"file": "govulncheck.yml",
+"last_commit": "2026-10-28T14:38:33Z"
+},
+{
+"file": "label-merge-conflicts.yml",
+"last_commit": "2026-10-28T14:38:33Z"
+},
+{
+"file": "promote.yml",
+"last_commit": "2026-10-28T16:49:57Z"
+},
+{
+"file": "scorecard.yml",
+"last_commit": "2026-10-28T14:38:33Z"
+},
+{
+"file": "stale.yml",
+"last_commit": "2026-10-28T16:49:57Z"
+}
+]
+},
+{
+"full": "dani-garcia/vaultwarden",
+"stars": 72938,
+"branch": "main",
+"rank": 296,
+"files": [
+{
+"file": "releasecache-cleanup.yml",
+"last_commit": "2026-01-22T22:40:39Z"
+},
+{
+"file": "sdk-live-tests.yml",
+"last_commit": "2026-11-24T09:01:35Z"
+},
+{
+"file": "trivy.yml",
+"last_commit": "2026-11-30T12:10:39Z"
+}
+]
+},
+{
+"full": "hakimel/reveal.js",
+"stars": 72804,
+"branch": "master",
+"rank": 297,
+"files": []
+},
+{
+"full": "LadybirdBrowser/ladybird",
+"stars": 72462,
+"branch": "master",
+"rank": 298,
+"files": [
+{
+"file": "build-and-test.yml",
+"last_commit": "2026-12-14T21:11:22Z"
+},
+{
+"file": "ci-image.yml",
+"last_commit": "2026-11-26T01:02:25Z"
+},
+{
+"file": "dev-container.yml",
+"last_commit": "2026-11-26T01:02:25Z"
+},
+{
+"file": "nightly-lagom.yml",
+"last_commit": "2026-12-19T16:43:38Z"
+}
+]
+},
+{
+"full": "moby/moby",
+"stars": 72422,
+"branch": "master",
+"rank": 299,
+"files": [
+{
+"file": "bin-image.yml",
+"last_commit": "2026-12-18T16:10:57Z"
+},
+{
+"file": "buildkit.yml",
+"last_commit": "2026-12-10T11:02:31Z"
+},
+{
+"file": "ci.yml",
+"last_commit": "2026-11-27T16:18:29Z"
+},
+{
+"file": "codeql.yml",
+"last_commit": "2026-12-08T18:32:12Z"
+},
+{
+"file": "test.yml",
+"last_commit": "2026-12-08T18:32:12Z"
+},
+{
+"file": "vm.yml",
+"last_commit": "2026-09-19T04:05:00Z"
+},
+{
+"file": "windows-2022.yml",
+"last_commit": "2026-11-05T14:09:36Z"
+},
+{
+"file": "windows-2025.yml",
+"last_commit": "2026-11-05T14:09:36Z"
+},
+{
+"file": "zizmor.yml",
+"last_commit": "2026-11-25T21:26:43Z"
+}
+]
+},
+{
+"full": "cline/cline",
+"stars": 72260,
+"branch": "main",
+"rank": 300,
+"files": [
+{
+"file": "ext-vscode-publish-nightly.yml",
+"last_commit": "2026-11-25T22:26:24Z"
+},
+{
+"file": "repo-stale-issues.yml",
+"last_commit": "2026-05-15T18:58:45Z"
+}
+]
+},
+{
+"full": "protocolbuffers/protobuf",
+"stars": 72250,
+"branch": "main",
+"rank": 301,
+"files": [
+{
+"file": "clear_caches.yml",
+"last_commit": "2026-11-05T16:35:57Z"
+},
+{
+"file": "janitor.yml",
+"last_commit": "2026-11-05T16:35:57Z"
+},
+{
+"file": "scorecard.yml",
+"last_commit": "2026-11-05T16:35:57Z"
+},
+{
+"file": "staleness_check.yml",
+"last_commit": "2026-11-25T17:16:56Z"
+},
+{
+"file": "test_release_branches.yml",
+"last_commit": "2026-12-12T02:29:00Z"
+},
+{
+"file": "test_runner.yml",
+"last_commit": "2026-12-16T22:21:51Z"
+}
+]
+},
+{
+"full": "docling-project/docling",
+"stars": 72221,
+"branch": "main",
+"rank": 302,
+"files": [
+{
+"file": "ci-main.yml",
+"last_commit": "2026-04-30T12:15:35Z"
+},
+{
+"file": "pr-reminders.yml",
+"last_commit": "2026-10-14T08:27:58Z"
+},
+{
+"file": "update-deps.yml",
+"last_commit": "2026-10-22T17:24:43Z"
+}
+]
+},
+{
+"full": "microsoft/AI-For-Beginners",
+"stars": 72084,
+"branch": "main",
+"rank": 303,
+"files": [
+{
+"file": "codeql.yml",
+"last_commit": "2026-12-16T20:14:01Z"
+},
+{
+"file": "notebook-security.yml",
+"last_commit": "2026-12-16T20:14:01Z"
+},
+{
+"file": "quiz-security.yml",
+"last_commit": "2026-12-11T14:29:17Z"
+},
+{
+"file": "scorecard.yml",
+"last_commit": "2026-12-16T20:14:01Z"
+}
+]
+},
+{
+"full": "ansible/ansible",
+"stars": 71859,
+"branch": "devel",
+"rank": 304,
+"files": []
+},
+{
+"full": "NanmiCoder/MediaCrawler",
+"stars": 71853,
+"branch": "deprecated",
+"rank": 305,
+"files": []
+},
+{
+"full": "FoundationAgents/MetaGPT",
+"stars": 71825,
+"branch": "main",
+"rank": 306,
+"files": [
+{
+"file": "stale.yaml",
+"last_commit": "2024-11-27T09:04:56Z"
+}
+]
+},
+{
+"full": "binary-husky/gpt_academic",
+"stars": 71791,
+"branch": "master",
+"rank": 307,
+"files": [
+{
+"file": "stale.yml",
+"last_commit": "2024-12-22T06:16:18Z"
+}
+]
+},
+{
+"full": "concord-net/FlClash",
+"stars": 71678,
+"branch": "main",
+"rank": 308,
+"files": [
+{
+"file": "issue-gate.yaml",
+"last_commit": "2026-11-19T02:44:48Z"
+}
+]
+},
+{
+"full": "Nutlope/hallmark",
+"stars": 71658,
+"branch": "main",
+"rank": 309,
+"files": []
+},
+{
+"full": "code-yeongyu/oh-my-openagent",
+"stars": 71605,
+"branch": "dev",
+"rank": 310,
+"files": [
+{
+"file": "ci.yml",
+"last_commit": "2026-12-20T17:33:09Z"
+},
+{
+"file": "desktop-bench.yml",
+"last_commit": "2026-12-19T08:02:16Z"
+},
+{
+"file": "publish.yml",
+"last_commit": "2026-12-20T04:40:06Z"
+},
+{
+"file": "refresh-model-capabilities.yml",
+"last_commit": "2026-12-19T08:02:16Z"
+},
+{
+"file": "stats.yml",
+"last_commit": "2026-12-19T08:02:16Z"
+},
+{
+"file": "windows-flake-soak.yml",
+"last_commit": "2026-12-19T08:02:16Z"
+}
+]
+},
+{
+"full": "byoungd/up",
+"stars": 71591,
+"branch": "main",
+"rank": 311,
+"files": [
+{
+"file": "links.yml",
+"last_commit": "2026-11-24T02:50:24Z"
+}
+]
+},
+{
+"full": "BurntSushi/ripgrep",
+"stars": 71192,
+"branch": "master",
+"rank": 312,
+"files": [
+{
+"file": "ci.yml",
+"last_commit": "2026-11-18T21:46:44Z"
+}
+]
+},
+{
+"full": "daytonaio/daytona",
+"stars": 71095,
+"branch": "main",
+"rank": 313,
+"files": []
+},
+{
+"full": "mem0ai/mem0",
+"stars": 70758,
+"branch": "main",
+"rank": 314,
+"files": [
+{
+"file": "stale.yml",
+"last_commit": "2026-03-23T11:04:51Z"
+}
+]
+},
+{
+"full": "swiftlang/swift",
+"stars": 70732,
+"branch": "main",
+"rank": 315,
+"files": []
+},
+{
+"full": "gorhill/uBlock",
+"stars": 70394,
+"branch": "master",
+"rank": 316,
+"files": []
+},
+{
+"full": "FFmpeg/FFmpeg",
+"stars": 69998,
+"branch": "master",
+"rank": 317,
+"files": []
+},
+{
+"full": "bilawalsidhu/gods-eye-view",
+"stars": 69828,
+"branch": "main",
+"rank": 318,
+"files": []
+},
+{
+"full": "expressjs/express",
+"stars": 69804,
+"branch": "master",
+"rank": 319,
+"files": [
+{
+"file": "ci.yml",
+"last_commit": "2026-11-02T20:08:18Z"
+},
+{
+"file": "codeql.yml",
+"last_commit": "2026-11-02T20:08:18Z"
+},
+{
+"file": "legacy.yml",
+"last_commit": "2026-11-02T20:08:18Z"
+},
+{
+"file": "scorecard.yml",
+"last_commit": "2026-11-02T20:08:18Z"
+}
+]
+},
+{
+"full": "Mintplex-Labs/anything-llm",
+"stars": 69452,
+"branch": "master",
+"rank": 320,
+"files": [
+{
+"file": "sponsors.yaml",
+"last_commit": "2025-05-13T17:04:55Z"
+}
+]
+},
+{
+"full": "openinterpreter/openinterpreter",
+"stars": 69102,
+"branch": "main",
+"rank": 321,
+"files": [
+{
+"file": "close-stale-contributor-prs.yml",
+"last_commit": "2026-05-07T21:31:20Z"
+}
+]
+},
+{
+"full": "scikit-learn/scikit-learn",
+"stars": 68631,
+"branch": "main",
+"rank": 322,
+"files": [
+{
+"file": "autoclose-comment.yml",
+"last_commit": "2025-12-22T15:04:08Z"
+},
+{
+"file": "autoclose-schedule.yml",
+"last_commit": "2026-11-19T05:40:07Z"
+},
+{
+"file": "check-sdist.yml",
+"last_commit": "2026-11-19T05:40:07Z"
+},
+{
+"file": "codeql.yml",
+"last_commit": "2026-12-02T10:19:05Z"
+},
+{
+"file": "emscripten.yml",
+"last_commit": "2026-11-19T15:06:04Z"
+},
+{
+"file": "unit-tests.yml",
+"last_commit": "2026-11-30T14:52:20Z"
+},
+{
+"file": "update-lock-files.yml",
+"last_commit": "2026-11-19T07:27:10Z"
+},
+{
+"file": "update_tracking_issue.yml",
+"last_commit": "2026-11-19T05:40:07Z"
+},
+{
+"file": "wheels.yml",
+"last_commit": "2026-11-19T05:40:07Z"
+}
+]
+},
+{
+"full": "coollabsio/coolify",
+"stars": 68499,
+"branch": "main",
+"rank": 323,
+"files": [
+{
+"file": "build.yaml",
+"last_commit": "2026-11-12T23:05:30Z"
+},
+{
+"file": "clean-manifests.yaml",
+"last_commit": "2026-11-04T20:15:00Z"
+},
+{
+"file": "lock-threads.yaml",
+"last_commit": "2026-11-01T23:06:15Z"
+},
+{
+"file": "main.yaml",
+"last_commit": "2026-11-12T23:05:30Z"
+},
+{
+"file": "nightly.yaml",
+"last_commit": "2026-11-12T23:05:30Z"
+},
+{
+"file": "stale.yaml",
+"last_commit": "2026-11-01T23:06:15Z"
+}
+]
+},
+{
+"full": "prometheus/prometheus",
+"stars": 68470,
+"branch": "main",
+"rank": 324,
+"files": [
+{
+"file": "codeql-analysis.yml",
+"last_commit": "2026-11-25T09:47:08Z"
+},
+{
+"file": "govulncheck.yml",
+"last_commit": "2026-12-02T16:51:49Z"
+},
+{
+"file": "lock.yml",
+"last_commit": "2026-06-07T15:40:35Z"
+},
+{
+"file": "repo_sync.yml",
+"last_commit": "2026-12-03T19:01:03Z"
+},
+{
+"file": "stale.yml",
+"last_commit": "2026-09-07T07:29:15Z"
+}
+]
+},
+{
+"full": "HKUDS/DeepTutor",
+"stars": 68409,
+"branch": "main",
+"rank": 325,
+"files": [
+{
+"file": "check-codex-catalog.yml",
+"last_commit": "2026-11-23T12:15:28Z"
+},
+{
+"file": "tests.yml",
+"last_commit": "2026-12-20T11:23:33Z"
+}
+]
+},
+{
+"full": "ChrisTitusTech/winutil",
+"stars": 68379,
+"branch": "main",
+"rank": 326,
+"files": [
+{
+"file": "close-old-issues.yaml",
+"last_commit": "2026-06-22T19:14:10Z"
+},
+{
+"file": "sponsors.yaml",
+"last_commit": "2026-07-16T18:39:33Z"
+}
+]
+},
+{
+"full": "base/node",
+"stars": 68212,
+"branch": "main",
+"rank": 327,
+"files": [
+{
+"file": "stale.yml",
+"last_commit": "2026-02-11T16:01:22Z"
+}
+]
+},
+{
+"full": "2dust/v2rayNG",
+"stars": 68120,
+"branch": "master",
+"rank": 328,
+"files": []
+},
+{
+"full": "apache/echarts",
+"stars": 67996,
+"branch": "master",
+"rank": 329,
+"files": [
+{
+"file": "nightly-next.yml",
+"last_commit": "2026-03-07T02:54:27Z"
+},
+{
+"file": "nightly.yml",
+"last_commit": "2026-03-07T02:54:27Z"
+},
+{
+"file": "stale.yml",
+"last_commit": "2026-01-21T11:02:30Z"
+},
+{
+"file": "update-notice-year.yml",
+"last_commit": "2026-01-21T11:02:30Z"
+}
+]
+},
+{
+"full": "sindresorhus/awesome-nodejs",
+"stars": 67874,
+"branch": "main",
+"rank": 330,
+"files": []
+},
+{
+"full": "chartjs/Chart.js",
+"stars": 67871,
+"branch": "master",
+"rank": 331,
+"files": []
+},
+{
+"full": "labmlai/annotated_deep_learning_paper_implementations",
+"stars": 67868,
+"branch": "master",
+"rank": 332,
+"files": []
+},
+{
+"full": "bradtraversy/design-resources-for-developers",
+"stars": 67625,
+"branch": "master",
+"rank": 333,
+"files": []
+},
+{
+"full": "TheAlgorithms/Java",
+"stars": 67617,
+"branch": "master",
+"rank": 334,
+"files": [
+{
+"file": "close-failed-prs.yml",
+"last_commit": "2026-04-11T07:34:54Z"
+},
+{
+"file": "codeql.yml",
+"last_commit": "2026-12-17T09:40:09Z"
+},
+{
+"file": "stale.yml",
+"last_commit": "2026-08-03T22:00:34Z"
+}
+]
+},
+{
+"full": "termux/termux-app",
+"stars": 67518,
+"branch": "master",
+"rank": 335,
+"files": []
+},
+{
+"full": "tashfeenahmed/freellmapi",
+"stars": 67487,
+"branch": "main",
+"rank": 336,
+"files": [
+{
+"file": "msstore-catchup.yml",
+"last_commit": "2026-11-26T10:59:18Z"
+}
+]
+},
+{
+"full": "coreyhaines31/marketingskills",
+"stars": 67424,
+"branch": "main",
+"rank": 337,
+"files": []
+},
+{
+"full": "xtekky/gpt4free",
+"stars": 67237,
+"branch": "main",
+"rank": 338,
+"files": [
+{
+"file": "close-inactive-issues.yml",
+"last_commit": "2026-01-21T10:55:55Z"
+},
+{
+"file": "codeql.yml",
+"last_commit": "2026-10-30T11:07:11Z"
+},
+{
+"file": "release-cache.yml",
+"last_commit": "2026-12-15T17:54:38Z"
+}
+]
+},
+{
+"full": "ayghri/i-have-adhd",
+"stars": 67234,
+"branch": "main",
+"rank": 339,
+"files": []
+},
+{
+"full": "ccch1mneyyy/dsh-Go",
+"stars": 67176,
+"branch": "main",
+"rank": 340,
+"files": [
+{
+"file": "pr-gate.yml",
+"last_commit": "2026-12-04T19:54:56Z"
+}
+]
+},
+{
+"full": "emilkowalski/skills",
+"stars": 66993,
+"branch": "main",
+"rank": 341,
+"files": []
+},
+{
+"full": "meta/docusaurus",
+"stars": 66963,
+"branch": "main",
+"rank": 342,
+"files": [
+{
+"file": "codeql-analysis.yml",
+"last_commit": "2026-12-10T08:34:44Z"
+},
+{
+"file": "publish.yml",
+"last_commit": "2026-12-10T20:11:08Z"
+},
+{
+"file": "security-supply-chain.yml",
+"last_commit": "2026-11-13T15:45:05Z"
+},
+{
+"file": "zizmor.yml",
+"last_commit": "2026-12-10T08:35:09Z"
+}
+]
+},
+{
+"full": "Niko1221/Strata",
+"stars": 66820,
+"branch": "main",
+"rank": 343,
+"files": [
+{
+"file": "intake.yml",
+"last_commit": "2026-11-17T12:19:21Z"
+}
+]
+},
+{
+"full": "upstash/context7",
+"stars": 66734,
+"branch": "master",
+"rank": 344,
+"files": []
+},
+{
+"full": "alacritty/alacritty",
+"stars": 66554,
+"branch": "master",
+"rank": 345,
+"files": []
+},
+{
+"full": "leonardomso/33-js-concepts",
+"stars": 66532,
+"branch": "master",
+"rank": 346,
+"files": []
+},
+{
+"full": "warpdotdev/warp",
+"stars": 66372,
+"branch": "master",
+"rank": 347,
+"files": [
+{
+"file": "cut_new_releases.yml",
+"last_commit": "2026-10-28T21:57:55Z"
+},
+{
+"file": "feature_flag_cleanup.yml",
+"last_commit": "2026-10-13T17:37:48Z"
+},
+{
+"file": "populate_build_cache.yml",
+"last_commit": "2026-10-27T14:52:43Z"
+},
+{
+"file": "publish-agent-dev-image.yml",
+"last_commit": "2026-12-11T19:24:06Z"
+},
+{
+"file": "stale_requested_changes_prs.yml",
+"last_commit": "2026-07-08T17:31:46Z"
+},
+{
+"file": "update-dedupe-local.yml",
+"last_commit": "2026-07-08T17:31:46Z"
+},
+{
+"file": "update-pr-review-local.yml",
+"last_commit": "2026-07-08T17:31:46Z"
+},
+{
+"file": "update-triage-local.yml",
+"last_commit": "2026-07-08T17:31:46Z"
+}
+]
+},
+{
+"full": "commaai/openpilot",
+"stars": 66365,
+"branch": "master",
+"rank": 348,
+"files": [
+{
+"file": "release.yaml",
+"last_commit": "2026-11-05T02:40:27Z"
+},
+{
+"file": "repo-maintenance.yaml",
+"last_commit": "2026-09-16T15:13:45Z"
+},
+{
+"file": "stale.yaml",
+"last_commit": "2026-02-01T02:37:00Z"
+}
+]
+},
+{
+"full": "Raphire/Win11Debloat",
+"stars": 66340,
+"branch": "master",
+"rank": 349,
+"files": []
+},
+{
+"full": "kelseyhightower/nocode",
+"stars": 66292,
+"branch": "master",
+"rank": 350,
+"files": []
+},
+{
+"full": "traefik/traefik",
+"stars": 66052,
+"branch": "master",
+"rank": 351,
+"files": [
+{
+"file": "codeql.yml",
+"last_commit": "2026-07-09T15:25:47Z"
+},
+{
+"file": "sync-docker-images.yaml",
+"last_commit": "2026-07-10T08:04:36Z"
+}
+]
+},
+{
+"full": "webpack/webpack",
+"stars": 66014,
+"branch": "main",
+"rank": 352,
+"files": [
+{
+"file": "benchmarks.yml",
+"last_commit": "2026-12-09T15:41:28Z"
+},
+{
+"file": "codeql.yml",
+"last_commit": "2026-12-16T02:24:02Z"
+},
+{
+"file": "docs-links.yml",
+"last_commit": "2026-12-12T09:25:36Z"
+},
+{
+"file": "examples.yml",
+"last_commit": "2026-12-09T15:41:28Z"
+},
+{
+"file": "fuzz.yml",
+"last_commit": "2026-12-14T11:18:45Z"
+},
+{
+"file": "scorecard.yml",
+"last_commit": "2026-11-28T20:03:00Z"
+}
+]
+},
+{
+"full": "scrapy/scrapy",
+"stars": 65958,
+"branch": "master",
+"rank": 353,
+"files": [
+{
+"file": "close-spam-prs.yml",
+"last_commit": "2026-10-26T14:09:29Z"
+},
+{
+"file": "tests-vcs-deps.yml",
+"last_commit": "2026-12-03T06:00:45Z"
+}
+]
+},
+{
+"full": "nocodb/nocodb",
+"stars": 65769,
+"branch": "develop",
+"rank": 354,
+"files": []
+},
+{
+"full": "karpathy/nanoGPT",
+"stars": 65756,
+"branch": "master",
+"rank": 355,
+"files": []
+},
+{
+"full": "Gathin23/cleanyourtv",
+"stars": 65664,
+"branch": "main",
+"rank": 356,
+"files": [
+{
+"file": "maintainer-bot.yml",
+"last_commit": "2026-10-28T04:43:25Z"
+}
+]
+},
+{
+"full": "kdn251/interviews",
+"stars": 65567,
+"branch": "master",
+"rank": 357,
+"files": []
+},
+{
+"full": "ryanoasis/nerd-fonts",
+"stars": 65503,
+"branch": "master",
+"rank": 358,
+"files": [
+{
+"file": "lock.yml",
+"last_commit": "2026-01-23T09:13:00Z"
+}
+]
+},
+{
+"full": "BerriAI/litellm",
+"stars": 65392,
+"branch": "main",
+"rank": 359,
+"files": [
+{
+"file": "auto-close-duplicates.yml",
+"last_commit": "2026-11-12T04:19:57Z"
+},
+{
+"file": "codeql.yml",
+"last_commit": "2026-11-18T22:41:04Z"
+},
+{
+"file": "create-rc-branch.yml",
+"last_commit": "2026-10-31T19:32:23Z"
+},
+{
+"file": "e2e_record_replay.yml",
+"last_commit": "2026-12-03T18:06:25Z"
+},
+{
+"file": "image-scan.yml",
+"last_commit": "2026-11-18T22:41:04Z"
+},
+{
+"file": "interactions-spec-canary.yml",
+"last_commit": "2026-11-05T23:38:44Z"
+},
+{
+"file": "osv-scan.yml",
+"last_commit": "2026-11-12T04:19:57Z"
+},
+{
+"file": "scorecard.yml",
+"last_commit": "2026-04-03T18:36:02Z"
+},
+{
+"file": "stale.yml",
+"last_commit": "2026-03-27T04:09:01Z"
+},
+{
+"file": "test-integration.yml",
+"last_commit": "2026-12-14T19:15:38Z"
+},
+{
+"file": "test-mcp-dependency-resolution.yml",
+"last_commit": "2026-11-26T23:16:22Z"
+},
+{
+"file": "test-rust.yml",
+"last_commit": "2026-12-09T19:07:48Z"
+}
+]
+},
+{
+"full": "ghostty-org/ghostty",
+"stars": 65337,
+"branch": "main",
+"rank": 360,
+"files": [
+{
+"file": "clean-artifacts.yml",
+"last_commit": "2026-09-07T00:18:38Z"
+},
+{
+"file": "update-colorschemes.yml",
+"last_commit": "2026-12-18T04:09:02Z"
+},
+{
+"file": "vouch-sync-codeowners.yml",
+"last_commit": "2026-11-23T00:27:12Z"
+}
+]
+},
+{
+"full": "lydiahallie/javascript-questions",
+"stars": 65236,
+"branch": "master",
+"rank": 361,
+"files": []
+},
+{
+"full": "usememos/memos",
+"stars": 65219,
+"branch": "main",
+"rank": 362,
+"files": [
+{
+"file": "stale.yml",
+"last_commit": "2026-08-28T14:02:13Z"
+}
+]
+},
+{
+"full": "virattt/ai-hedge-fund",
+"stars": 65195,
+"branch": "main",
+"rank": 363,
+"files": []
+},
+{
+"full": "marktext/marktext",
+"stars": 65136,
+"branch": "develop",
+"rank": 364,
+"files": [
+{
+"file": "current-sponsors.yml",
+"last_commit": "2026-10-14T07:46:24Z"
+}
+]
+},
+{
+"full": "rust-lang/rustlings",
+"stars": 65103,
+"branch": "main",
+"rank": 365,
+"files": []
+},
+{
+"full": "localstack/localstack",
+"stars": 65077,
+"branch": "main",
+"rank": 366,
+"files": [
+{
+"file": "asf-updates.yml",
+"last_commit": "2026-02-02T11:18:47Z"
+},
+{
+"file": "aws-main.yml",
+"last_commit": "2026-03-03T07:44:53Z"
+},
+{
+"file": "aws-tests-mamr.yml",
+"last_commit": "2025-07-16T06:40:41Z"
+},
+{
+"file": "create_artifact_with_features_files.yml",
+"last_commit": "2025-04-08T12:31:34Z"
+},
+{
+"file": "rebase-release-prs.yml",
+"last_commit": "2025-12-16T06:28:27Z"
+},
+{
+"file": "stale-bot.yml",
+"last_commit": "2023-10-02T12:38:04Z"
+},
+{
+"file": "sync-labels.yml",
+"last_commit": "2025-09-24T15:41:49Z"
+},
+{
+"file": "tests-pro-integration.yml",
+"last_commit": "2026-03-05T07:06:35Z"
+},
+{
+"file": "update-cfn-resources.yml",
+"last_commit": "2026-02-11T10:30:20Z"
+},
+{
+"file": "update-test-durations.yml",
+"last_commit": "2025-10-09T10:56:33Z"
+},
+{
+"file": "upgrade-python-dependencies.yml",
+"last_commit": "2025-09-24T15:41:49Z"
+}
+]
+},
+{
+"full": "topjohnwu/Magisk",
+"stars": 64966,
+"branch": "master",
+"rank": 367,
+"files": []
+},
+{
+"full": "git/git",
+"stars": 64855,
+"branch": "master",
+"rank": 368,
+"files": []
+},
+{
+"full": "bilibili/GPT-SoVITS",
+"stars": 64807,
+"branch": "main",
+"rank": 369,
+"files": []
+},
+{
+"full": "withastro/astro",
+"stars": 64761,
+"branch": "main",
+"rank": 370,
+"files": [
+{
+"file": "cleanup-cache.yml",
+"last_commit": "2026-12-07T14:09:09Z"
+},
+{
+"file": "close-duplicate-prs.yml",
+"last_commit": "2026-12-07T14:09:09Z"
+},
+{
+"file": "issue-state-issue.yml",
+"last_commit": "2026-12-14T11:18:50Z"
+},
+{
+"file": "semgrep.yml",
+"last_commit": "2026-12-14T13:51:30Z"
+}
+]
+},
+{
+"full": "tw93/Pake",
+"stars": 64614,
+"branch": "main",
+"rank": 371,
+"files": [
+{
+"file": "update-contributors.yml",
+"last_commit": "2026-11-01T04:53:58Z"
+}
+]
+},
+{
+"full": "sansan0/TrendRadar",
+"stars": 64553,
+"branch": "master",
+"rank": 372,
+"files": [
+{
+"file": "crawler.yml",
+"last_commit": "2026-06-26T12:07:06Z"
+}
+]
+},
+{
+"full": "jgraph/drawio-desktop",
+"stars": 64535,
+"branch": "dev",
+"rank": 373,
+"files": [
+{
+"file": "flathub-release.yml",
+"last_commit": "2026-09-06T15:30:25Z"
+},
+{
+"file": "hash-gen.yml",
+"last_commit": "2026-09-01T18:22:48Z"
+},
+{
+"file": "stale.yml",
+"last_commit": "2026-08-26T19:56:32Z"
+}
+]
+},
+{
+"full": "keras-team/keras",
+"stars": 64500,
+"branch": "master",
+"rank": 374,
+"files": [
+{
+"file": "nightly.yml",
+"last_commit": "2026-12-08T01:22:24Z"
+},
+{
+"file": "scorecard.yml",
+"last_commit": "2026-12-08T19:16:41Z"
+},
+{
+"file": "stale-issue-pr.yaml",
+"last_commit": "2026-12-15T17:29:27Z"
+}
+]
+},
+{
+"full": "makeplane/plane",
+"stars": 64460,
+"branch": "preview",
+"rank": 375,
+"files": []
+},
+{
+"full": "tldr-pages/tldr",
+"stars": 64455,
+"branch": "main",
+"rank": 376,
+"files": [
+{
+"file": "sync.yml",
+"last_commit": "2026-11-16T07:03:37Z"
+}
+]
+},
+{
+"full": "ultralytics/ultralytics",
+"stars": 64398,
+"branch": "main",
+"rank": 377,
+"files": [
+{
+"file": "ci.yml",
+"last_commit": "2026-12-18T12:03:50Z"
+},
+{
+"file": "conda-check-prs.yml",
+"last_commit": "2026-11-28T19:04:41Z"
+},
+{
+"file": "format.yml",
+"last_commit": "2026-11-28T19:04:41Z"
+},
+{
+"file": "fuzz.yml",
+"last_commit": "2026-11-28T19:04:41Z"
+},
+{
+"file": "links.yml",
+"last_commit": "2026-12-02T07:17:49Z"
+},
+{
+"file": "mirror.yml",
+"last_commit": "2026-11-28T19:04:41Z"
+},
+{
+"file": "stale.yml",
+"last_commit": "2026-07-28T08:54:53Z"
+}
+]
+},
+{
+"full": "gsd-build/get-shit-done",
+"stars": 64030,
+"branch": "main",
+"rank": 378,
+"files": [
+{
+"file": "branch-cleanup.yml",
+"last_commit": "2026-04-11T20:28:18Z"
+},
+{
+"file": "dismiss-unauthorized-pr-approvals.yml",
+"last_commit": "2026-05-09T16:04:07Z"
+},
+{
+"file": "stale.yml",
+"last_commit": "2026-05-14T14:48:08Z"
+},
+{
+"file": "test.yml",
+"last_commit": "2026-05-21T00:37:07Z"
+}
+]
+},
+{
+"full": "ChromeDevTools/chrome-devtools-mcp",
+"stars": 64005,
+"branch": "main",
+"rank": 379,
+"files": []
+},
+{
+"full": "boykopovar/AnyPS5",
+"stars": 63982,
+"branch": "main",
+"rank": 380,
+"files": [
+{
+"file": "area-labels.yml",
+"last_commit": "2026-11-13T17:54:40Z"
+},
+{
+"file": "conflict-label.yml",
+"last_commit": "2026-11-13T15:14:58Z"
+},
+{
+"file": "fix-label.yml",
+"last_commit": "2026-11-07T03:24:53Z"
+},
+{
+"file": "pages.yml",
+"last_commit": "2026-12-09T07:25:36Z"
+},
+{
+"file": "pr-labels.yml",
+"last_commit": "2026-11-14T05:54:02Z"
+},
+{
+"file": "pr-overlap.yml",
+"last_commit": "2026-12-08T06:55:04Z"
+},
+{
+"file": "pr-ready.yml",
+"last_commit": "2026-10-31T13:09:02Z"
+},
+{
+"file": "pr-unchanged.yml",
+"last_commit": "2026-11-03T14:01:01Z"
+},
+{
+"file": "sanitizers.yml",
+"last_commit": "2026-12-12T01:49:05Z"
+},
+{
+"file": "stale-conflicts.yml",
+"last_commit": "2026-11-07T03:24:53Z"
+},
+{
+"file": "windows-msys2.yml",
+"last_commit": "2026-12-12T19:25:09Z"
+}
+]
+},
+{
+"full": "penpot/penpot",
+"stars": 63647,
+"branch": "develop",
+"rank": 381,
+"files": [
+{
+"file": "build-develop.yml",
+"last_commit": "2026-11-27T12:01:29Z"
+},
+{
+"file": "build-staging.yml",
+"last_commit": "2026-11-27T12:01:29Z"
+},
+{
+"file": "build-tmp-tokens.yml",
+"last_commit": "2026-10-02T07:50:58Z"
+},
+{
+"file": "preview-create.yml",
+"last_commit": "2026-12-16T12:08:15Z"
+}
+]
+},
+{
+"full": "jamiepine/voicebox",
+"stars": 63325,
+"branch": "main",
+"rank": 382,
+"files": []
+},
+{
+"full": "socketio/socket.io",
+"stars": 63281,
+"branch": "main",
+"rank": 383,
+"files": [
+{
+"file": "build-examples.yml",
+"last_commit": "2026-09-29T09:18:46Z"
+}
+]
+},
+{
+"full": "resume/resume.github.com",
+"stars": 62908,
+"branch": "master",
+"rank": 384,
+"files": []
+},
+{
+"full": "pi-hole/pi-hole",
+"stars": 62885,
+"branch": "master",
+"rank": 385,
+"files": [
+{
+"file": "stale.yml",
+"last_commit": "2026-11-12T09:59:18Z"
+},
+{
+"file": "stale_pr.yml",
+"last_commit": "2026-11-12T09:59:18Z"
+}
+]
+},
+{
+"full": "youngyangyang04/leetcode-master",
+"stars": 62885,
+"branch": "master",
+"rank": 386,
+"files": []
+},
+{
+"full": "1c7/chinese-independent-developer",
+"stars": 62850,
+"branch": "master",
+"rank": 387,
+"files": [
+{
+"file": "collect_traffic.yml",
+"last_commit": "2026-10-15T04:51:34Z"
+}
+]
+},
+{
+"full": "Lordog/dive-into-llms",
+"stars": 62488,
+"branch": "main",
+"rank": 388,
+"files": []
+},
+{
+"full": "twentyhq/twenty",
+"stars": 62477,
+"branch": "main",
+"rank": 389,
+"files": [
+{
+"file": "ci-ai-catalog-sync.yaml",
+"last_commit": "2026-11-13T13:22:49Z"
+},
+{
+"file": "ci-dpa-subprocessors-sync.yaml",
+"last_commit": "2026-12-03T15:57:31Z"
+},
+{
+"file": "ci-mcp-catalog-sync.yaml",
+"last_commit": "2026-11-20T14:42:45Z"
+},
+{
+"file": "ci-server-integration-test-timings.yaml",
+"last_commit": "2026-11-24T15:38:01Z"
+},
+{
+"file": "docs-i18n-pull.yaml",
+"last_commit": "2026-11-13T13:22:49Z"
+},
+{
+"file": "i18n-pull.yaml",
+"last_commit": "2026-11-13T13:22:49Z"
+},
+{
+"file": "website-i18n-pull.yaml",
+"last_commit": "2026-11-13T13:22:49Z"
+}
+]
+},
+{
+"full": "Solido/awesome-flutter",
+"stars": 62280,
+"branch": "master",
+"rank": 390,
+"files": []
+},
+{
+"full": "crewAIInc/crewAI",
+"stars": 62083,
+"branch": "main",
+"rank": 391,
+"files": [
+{
+"file": "build-uv-cache.yml",
+"last_commit": "2026-10-21T16:28:14Z"
+},
+{
+"file": "mcp-conformance.yml",
+"last_commit": "2026-12-20T08:50:13Z"
+},
+{
+"file": "nightly.yml",
+"last_commit": "2026-10-21T16:28:14Z"
+},
+{
+"file": "stale.yml",
+"last_commit": "2026-05-21T23:08:34Z"
+},
+{
+"file": "update-test-durations.yml",
+"last_commit": "2026-12-07T11:01:19Z"
+},
+{
+"file": "vulnerability-scan.yml",
+"last_commit": "2026-12-11T01:28:30Z"
+}
+]
+},
+{
+"full": "microsoft/autogen",
+"stars": 62008,
+"branch": "main",
+"rank": 392,
+"files": [
+{
+"file": "codeql.yml",
+"last_commit": "2025-06-26T06:28:08Z"
+}
+]
+},
+{
+"full": "sharkdp/bat",
+"stars": 61903,
+"branch": "master",
+"rank": 393,
+"files": []
+},
+{
+"full": "pathwaycom/pathway",
+"stars": 61853,
+"branch": "main",
+"rank": 394,
+"files": [
+{
+"file": "release.yml",
+"last_commit": "2026-12-11T14:23:20Z"
+}
+]
+},
+{
+"full": "bojieli/ai-agent-book",
+"stars": 61829,
+"branch": "main",
+"rank": 395,
+"files": [
+{
+"file": "star-history.yml",
+"last_commit": "2026-08-22T07:50:51Z"
+}
+]
+},
+{
+"full": "rclone/rclone",
+"stars": 61819,
+"branch": "master",
+"rank": 396,
+"files": []
+},
+{
+"full": "rust-unofficial/awesome-rust",
+"stars": 61702,
+"branch": "main",
+"rank": 397,
+"files": [
+{
+"file": "rust.yml",
+"last_commit": "2026-12-05T20:39:59Z"
+}
+]
+},
+{
+"full": "pocketbase/pocketbase",
+"stars": 61566,
+"branch": "master",
+"rank": 398,
+"files": []
+},
+{
+"full": "karpathy/nanochat",
+"stars": 61435,
+"branch": "master",
+"rank": 399,
+"files": []
+},
+{
+"full": "reduxjs/redux",
+"stars": 61395,
+"branch": "master",
+"rank": 400,
+"files": []
+},
+{
+"full": "lodash/lodash",
+"stars": 61386,
+"branch": "main",
+"rank": 401,
+"files": [
+{
+"file": "codeql.yml",
+"last_commit": "2026-09-11T18:02:53Z"
+},
+{
+"file": "renovate.yml",
+"last_commit": "2026-09-11T18:02:53Z"
+},
+{
+"file": "scorecards.yml",
+"last_commit": "2026-09-11T18:02:53Z"
+}
+]
+},
+{
+"full": "Imbad0202/academic-research-skills",
+"stars": 61296,
+"branch": "main",
+"rank": 402,
+"files": [
+{
+"file": "freshness-check.yml",
+"last_commit": "2026-04-20T09:51:55Z"
+},
+{
+"file": "harness-retirement-monthly.yml",
+"last_commit": "2026-12-01T10:01:35Z"
+}
+]
+},
+{
+"full": "FuelLabs/sway",
+"stars": 61290,
+"branch": "master",
+"rank": 403,
+"files": [
+{
+"file": "nightly-cargo-audit.yml",
+"last_commit": "2026-12-15T15:20:27Z"
+}
+]
+},
+{
+"full": "starship/starship",
+"stars": 61275,
+"branch": "main",
+"rank": 404,
+"files": [
+{
+"file": "crowdin.yml",
+"last_commit": "2026-12-06T17:53:19Z"
+}
+]
+},
+{
+"full": "minio/minio",
+"stars": 61228,
+"branch": "master",
+"rank": 405,
+"files": [
+{
+"file": "lock.yml",
+"last_commit": "2022-01-30T03:27:43Z"
+}
+]
+},
+{
+"full": "nuxt/nuxt",
+"stars": 61140,
+"branch": "main",
+"rank": 406,
+"files": [
+{
+"file": "canary-4x-sync.yml",
+"last_commit": "2026-12-20T15:45:25Z"
+},
+{
+"file": "docs-check-links.yml",
+"last_commit": "2026-12-12T00:32:37Z"
+},
+{
+"file": "scorecards.yml",
+"last_commit": "2026-12-15T00:53:31Z"
+},
+{
+"file": "stale.yml",
+"last_commit": "2026-08-03T11:20:13Z"
+}
+]
+},
+{
+"full": "K-Dense-AI/scientific-agent-skills",
+"stars": 61109,
+"branch": "main",
+"rank": 407,
+"files": [
+{
+"file": "security-scan.yml",
+"last_commit": "2026-07-26T16:29:16Z"
+},
+{
+"file": "skill-tests.yml",
+"last_commit": "2026-09-29T22:31:00Z"
+}
+]
+},
+{
+"full": "tiimgreen/github-cheat-sheet",
+"stars": 61105,
+"branch": "master",
+"rank": 408,
+"files": []
+},
+{
+"full": "multica-ai/multica",
+"stars": 61057,
+"branch": "main",
+"rank": 409,
+"files": [
+{
+"file": "ci.yml",
+"last_commit": "2026-12-17T03:13:46Z"
+},
+{
+"file": "composio-spec-drift.yml",
+"last_commit": "2026-12-17T03:13:46Z"
+},
+{
+"file": "openclaw-config-smoke.yml",
+"last_commit": "2026-12-17T03:13:46Z"
+}
+]
+},
+{
+"full": "MemPalace/mempalace",
+"stars": 61050,
+"branch": "develop",
+"rank": 410,
+"files": []
+},
+{
+"full": "router-for-me/CLIProxyAPI",
+"stars": 61034,
+"branch": "main",
+"rank": 411,
+"files": []
+},
+{
+"full": "h5bp/Front-end-Developer-Interview-Questions",
+"stars": 60815,
+"branch": "main",
+"rank": 412,
+"files": [
+{
+"file": "codeql-analysis.yml",
+"last_commit": "2026-03-12T08:43:23Z"
+}
+]
+},
+{
+"full": "xingshaocheng/architect-awesome",
+"stars": 60806,
+"branch": "master",
+"rank": 413,
+"files": []
+},
+{
+"full": "jellyfin/jellyfin",
+"stars": 60731,
+"branch": "master",
+"rank": 414,
+"files": [
+{
+"file": "ci-codeql-analysis.yml",
+"last_commit": "2026-10-28T04:05:26Z"
+},
+{
+"file": "issue-stale.yml",
+"last_commit": "2026-07-28T03:41:28Z"
+},
+{
+"file": "pull-request-stale.yaml",
+"last_commit": "2026-07-28T03:41:28Z"
+}
+]
+},
+{
+"full": "atom/atom",
+"stars": 60648,
+"branch": "master",
+"rank": 415,
+"files": []
+},
+{
+"full": "hesreallyhim/awesome-claude-code",
+"stars": 60427,
+"branch": "main",
+"rank": 416,
+"files": [
+{
+"file": "regenerate-readme.yml",
+"last_commit": "2026-07-21T05:55:44Z"
+},
+{
+"file": "update-repo-ticker.yml",
+"last_commit": "2026-07-03T00:29:49Z"
+}
+]
+},
+{
+"full": "spring-projects/spring-framework",
+"stars": 60366,
+"branch": "main",
+"rank": 417,
+"files": [
+{
+"file": "ci.yml",
+"last_commit": "2026-09-21T07:17:37Z"
+},
+{
+"file": "update-antora-ui-spring.yml",
+"last_commit": "2026-03-13T14:02:25Z"
+}
+]
+},
+{
+"full": "CorentinJ/Real-Time-Voice-Cloning",
+"stars": 60286,
+"branch": "master",
+"rank": 418,
+"files": []
+},
+{
+"full": "meilisearch/meilisearch",
+"stars": 60270,
+"branch": "main",
+"rank": 419,
+"files": [
+{
+"file": "check-openapi-file.yml",
+"last_commit": "2026-12-17T09:02:38Z"
+},
+{
+"file": "db-change-comments.yml",
+"last_commit": "2026-08-05T09:52:19Z"
+},
+{
+"file": "dependency-issue.yml",
+"last_commit": "2026-10-29T10:54:35Z"
+},
+{
+"file": "flaky-tests.yml",
+"last_commit": "2026-11-16T09:29:11Z"
+},
+{
+"file": "publish-docker-images.yml",
+"last_commit": "2026-12-01T17:55:47Z"
+},
+{
+"file": "publish-release-assets.yml",
+"last_commit": "2026-11-16T09:29:11Z"
+},
+{
+"file": "sdks-tests.yml",
+"last_commit": "2026-12-09T16:05:45Z"
+},
+{
+"file": "test-suite.yml",
+"last_commit": "2026-12-17T09:02:38Z"
+}
+]
+},
+{
+"full": "adam-p/markdown-here",
+"stars": 60232,
+"branch": "master",
+"rank": 420,
+"files": []
+},
+{
+"full": "jquery/jquery",
+"stars": 60136,
+"branch": "main",
+"rank": 421,
+"files": [
+{
+"file": "browser-tests-beta.yml",
+"last_commit": "2026-12-07T22:50:23Z"
+},
+{
+"file": "codeql-analysis.yml",
+"last_commit": "2026-12-02T14:49:39Z"
+},
+{
+"file": "lock-threads.yml",
+"last_commit": "2026-06-01T14:56:19Z"
+}
+]
+},
+{
+"full": "FiloSottile/mkcert",
+"stars": 60072,
+"branch": "master",
+"rank": 422,
+"files": []
+},
+{
+"full": "agalwood/Motrix",
+"stars": 59894,
+"branch": "main",
+"rank": 423,
+"files": [
+{
+"file": "ci.yml",
+"last_commit": "2026-12-19T02:29:20Z"
+}
+]
+},
+{
+"full": "go-gitea/gitea",
+"stars": 59723,
+"branch": "main",
+"rank": 424,
+"files": [
+{
+"file": "cache-prune.yml",
+"last_commit": "2026-08-18T18:26:03Z"
+},
+{
+"file": "cron-licenses.yml",
+"last_commit": "2026-11-23T22:07:54Z"
+},
+{
+"file": "cron-renovate.yml",
+"last_commit": "2026-12-17T09:59:51Z"
+},
+{
+"file": "cron-translations.yml",
+"last_commit": "2026-12-07T18:21:35Z"
+},
+{
+"file": "giteabot.yml",
+"last_commit": "2026-12-17T07:18:24Z"
+},
+{
+"file": "release-nightly.yml",
+"last_commit": "2026-12-15T00:34:25Z"
+}
+]
+},
+{
+"full": "alibaba/open-code-review",
+"stars": 59701,
+"branch": "main",
+"rank": 425,
+"files": [
+{
+"file": "codeql.yml",
+"last_commit": "2026-12-08T12:09:50Z"
+}
+]
+},
+{
+"full": "meta-llama/llama",
+"stars": 59677,
+"branch": "main",
+"rank": 426,
+"files": []
+},
+{
+"full": "shadowsocks/shadowsocks-windows",
+"stars": 59446,
+"branch": "v4",
+"rank": 427,
+"files": []
+},
+{
+"full": "obsidianmd/obsidian-skills",
+"stars": 59432,
+"branch": "main",
+"rank": 428,
+"files": []
+},
+{
+"full": "bannedbook/fanqiang",
+"stars": 59339,
+"branch": "master",
+"rank": 429,
+"files": []
+},
+{
+"full": "rails/rails",
+"stars": 59141,
+"branch": "main",
+"rank": 430,
+"files": [
+{
+"file": "more-info-needed.yml",
+"last_commit": "2026-12-14T03:19:59Z"
+},
+{
+"file": "stale.yml",
+"last_commit": "2026-12-14T03:19:59Z"
+}
+]
+},
+{
+"full": "pmndrs/zustand",
+"stars": 59137,
+"branch": "main",
+"rank": 431,
+"files": []
+},
+{
+"full": "FoundationAgents/OpenManus",
+"stars": 59120,
+"branch": "main",
+"rank": 432,
+"files": [
+{
+"file": "stale.yaml",
+"last_commit": "2025-03-16T05:02:06Z"
+},
+{
+"file": "top-issues.yaml",
+"last_commit": "2025-05-20T09:53:27Z"
+}
+]
+},
+{
+"full": "appwrite/appwrite",
+"stars": 59108,
+"branch": "main",
+"rank": 433,
+"files": [
+{
+"file": "ci.yml",
+"last_commit": "2026-12-20T21:05:21Z"
+},
+{
+"file": "codeql-analysis.yml",
+"last_commit": "2026-12-01T06:40:52Z"
+},
+{
+"file": "console-prune.yml",
+"last_commit": "2026-11-26T11:23:21Z"
+},
+{
+"file": "nightly.yml",
+"last_commit": "2026-12-20T17:32:10Z"
+},
+{
+"file": "release.yml",
+"last_commit": "2026-12-20T17:32:10Z"
+},
+{
+"file": "security-scan.yml",
+"last_commit": "2026-12-01T06:40:52Z"
+},
+{
+"file": "stale.yml",
+"last_commit": "2026-10-09T09:02:19Z"
+}
+]
+},
+{
+"full": "wasabeef/awesome-android-ui",
+"stars": 59053,
+"branch": "master",
+"rank": 434,
+"files": []
+},
+{
+"full": "pathwaycom/serviette",
+"stars": 58567,
+"branch": "main",
+"rank": 435,
+"files": []
+},
+{
+"full": "ultralytics/yolov5",
+"stars": 58391,
+"branch": "master",
+"rank": 436,
+"files": [
+{
+"file": "ci-testing.yml",
+"last_commit": "2026-12-17T01:34:52Z"
+},
+{
+"file": "links.yml",
+"last_commit": "2026-12-02T07:17:56Z"
+},
+{
+"file": "stale.yml",
+"last_commit": "2026-07-28T17:53:32Z"
+}
+]
+},
+{
+"full": "angular/angular.js",
+"stars": 58391,
+"branch": "master",
+"rank": 437,
+"files": []
+},
+{
+"full": "freqtrade/freqtrade",
+"stars": 58139,
+"branch": "develop",
+"rank": 438,
+"files": [
+{
+"file": "binance-lev-tier-update.yml",
+"last_commit": "2026-12-14T00:37:57Z"
+},
+{
+"file": "ci.yml",
+"last_commit": "2026-12-14T00:37:57Z"
+},
+{
+"file": "devcontainer-build.yml",
+"last_commit": "2026-11-16T01:45:07Z"
+},
+{
+"file": "docker-build.yml",
+"last_commit": "2026-11-30T01:42:22Z"
+}
+]
+},
+{
+"full": "Textualize/rich",
+"stars": 58119,
+"branch": "main",
+"rank": 439,
+"files": [
+{
+"file": "codeql.yml",
+"last_commit": "2023-12-14T13:58:25Z"
+}
+]
+},
+{
+"full": "typst/typst",
+"stars": 57983,
+"branch": "main",
+"rank": 440,
+"files": []
+},
+{
+"full": "aaif-goose/goose",
+"stars": 57934,
+"branch": "main",
+"rank": 441,
+"files": [
+{
+"file": "cargo-deny.yml",
+"last_commit": "2026-11-23T22:06:41Z"
+},
+{
+"file": "ci.yml",
+"last_commit": "2026-12-17T18:02:53Z"
+},
+{
+"file": "minor-release.yaml",
+"last_commit": "2026-06-17T15:43:23Z"
+},
+{
+"file": "model-toolcall-conformance.yml",
+"last_commit": "2026-11-23T22:06:41Z"
+},
+{
+"file": "new-model-check.yml",
+"last_commit": "2026-11-26T09:08:56Z"
+},
+{
+"file": "scorecard.yml",
+"last_commit": "2026-11-23T22:06:41Z"
+},
+{
+"file": "stale.yml",
+"last_commit": "2026-07-31T20:51:31Z"
+},
+{
+"file": "update-health-dashboard.yml",
+"last_commit": "2026-11-12T08:20:03Z"
+}
+]
+},
+{
+"full": "microsoft/VibeVoice",
+"stars": 57881,
+"branch": "main",
+"rank": 442,
+"files": []
+},
+{
+"full": "scutan90/DeepLearning-500-questions",
+"stars": 57747,
+"branch": "master",
+"rank": 443,
+"files": []
+},
+{
+"full": "Yuan1z0825/nature-skills",
+"stars": 57737,
+"branch": "main",
+"rank": 444,
+"files": [
+{
+"file": "update-star-history.yml",
+"last_commit": "2026-10-04T08:17:03Z"
+}
+]
+},
+{
+"full": "laurent22/joplin",
+"stars": 57728,
+"branch": "dev",
+"rank": 445,
+"files": [
+{
+"file": "automerge.yml",
+"last_commit": "2025-06-11T15:55:41Z"
+},
+{
+"file": "close-stale-issues.yml",
+"last_commit": "2024-04-07T13:42:50Z"
+}
+]
+},
+{
+"full": "h5bp/html5-boilerplate",
+"stars": 57720,
+"branch": "main",
+"rank": 446,
+"files": [
+{
+"file": "ossf-scorecard.yml",
+"last_commit": "2026-12-01T17:11:20Z"
+}
+]
+},
+{
+"full": "zylon-ai/private-gpt",
+"stars": 57690,
+"branch": "main",
+"rank": 447,
+"files": [
+{
+"file": "stale.yml",
+"last_commit": "2026-07-29T08:29:15Z"
+},
+{
+"file": "update-claude-specs.yml",
+"last_commit": "2026-11-11T07:40:20Z"
+}
+]
+},
+{
+"full": "Zie619/n8n-workflows",
+"stars": 57654,
+"branch": "main",
+"rank": 448,
+"files": [
+{
+"file": "update-readme.yml",
+"last_commit": "2026-01-26T12:18:43Z"
+}
+]
+},
+{
+"full": "deepfakes/faceswap",
+"stars": 57651,
+"branch": "master",
+"rank": 449,
+"files": []
+},
+{
+"full": "JustVugg/colibri",
+"stars": 57286,
+"branch": "main",
+"rank": 450,
+"files": [
+{
+"file": "ci.yml",
+"last_commit": "2026-12-04T23:56:33Z"
+}
+]
+},
+{
+"full": "firstcontributions/first-contributions",
+"stars": 57252,
+"branch": "main",
+"rank": 451,
+"files": []
+},
+{
+"full": "bmad-code-org/BMAD-METHOD",
+"stars": 57082,
+"branch": "main",
+"rank": 452,
+"files": []
+},
+{
+"full": "ageitgey/face_recognition",
+"stars": 56945,
+"branch": "master",
+"rank": 453,
+"files": []
+},
+{
+"full": "soimort/you-get",
+"stars": 56836,
+"branch": "develop",
+"rank": 454,
+"files": []
+},
+{
+"full": "golang-standards/project-layout",
+"stars": 56773,
+"branch": "master",
+"rank": 455,
+"files": []
+},
+{
+"full": "FuelLabs/fuel-core",
+"stars": 56709,
+"branch": "master",
+"rank": 456,
+"files": [
+{
+"file": "dependencies.yml",
+"last_commit": "2026-11-06T17:59:54Z"
+},
+{
+"file": "e2e-test-beta4-dev.yml",
+"last_commit": "2026-03-14T09:11:05Z"
+},
+{
+"file": "nightly-benchmark.yml",
+"last_commit": "2026-03-14T09:11:05Z"
+},
+{
+"file": "nightly-cargo-audit.yml",
+"last_commit": "2026-03-14T09:11:05Z"
+},
+{
+"file": "update_readme_versions.yml",
+"last_commit": "2026-03-14T09:11:05Z"
+}
+]
+},
+{
+"full": "remix-run/react-router",
+"stars": 56671,
+"branch": "main",
+"rank": 457,
+"files": [
+{
+"file": "no-response.yml",
+"last_commit": "2026-08-07T13:42:52Z"
+}
+]
+},
+{
+"full": "PowerShell/PowerShell",
+"stars": 56606,
+"branch": "master",
+"rank": 458,
+"files": [
+{
+"file": "scorecards.yml",
+"last_commit": "2026-12-01T21:37:02Z"
+},
+{
+"file": "verify-markdown-links.yml",
+"last_commit": "2026-09-28T18:51:43Z"
+}
+]
+},
+{
+"full": "odoo/odoo",
+"stars": 56601,
+"branch": "20.0",
+"rank": 459,
+"files": []
+},
+{
+"full": "vercel-labs/agent-browser",
+"stars": 56595,
+"branch": "main",
+"rank": 460,
+"files": []
+},
+{
+"full": "lyswhut/lx-music-desktop",
+"stars": 56570,
+"branch": "master",
+"rank": 461,
+"files": []
+},
+{
+"full": "anthropics/claude-cookbooks",
+"stars": 56553,
+"branch": "main",
+"rank": 462,
+"files": [
+{
+"file": "links.yml",
+"last_commit": "2026-05-06T18:34:22Z"
+}
+]
+},
+{
+"full": "lukasz-madon/awesome-remote-job",
+"stars": 56436,
+"branch": "master",
+"rank": 463,
+"files": []
+},
+{
+"full": "WerWolv/ImHex",
+"stars": 56394,
+"branch": "master",
+"rank": 464,
+"files": [
+{
+"file": "analysis.yml",
+"last_commit": "2026-12-08T13:16:34Z"
+},
+{
+"file": "nightly_release.yml",
+"last_commit": "2026-12-10T07:22:20Z"
+},
+{
+"file": "stale_issues.yml",
+"last_commit": "2026-08-19T18:18:12Z"
+}
+]
+},
+{
+"full": "ggml-org/whisper.cpp",
+"stars": 56296,
+"branch": "master",
+"rank": 465,
+"files": [
+{
+"file": "close-issue.yml",
+"last_commit": "2026-09-08T09:57:20Z"
+},
+{
+"file": "docker.yml",
+"last_commit": "2026-11-25T10:41:18Z"
+}
+]
+},
+{
+"full": "TryGhost/Ghost",
+"stars": 56064,
+"branch": "main",
+"rank": 466,
+"files": [
+{
+"file": "ci.yml",
+"last_commit": "2026-12-20T01:37:58Z"
+},
+{
+"file": "cleanup-ghcr.yml",
+"last_commit": "2026-12-15T00:57:33Z"
+},
+{
+"file": "docker-nightly.yml",
+"last_commit": "2026-12-15T15:57:18Z"
+},
+{
+"file": "e2e-runner-image.yml",
+"last_commit": "2026-12-17T20:57:35Z"
+},
+{
+"file": "e2e-scheduled.yml",
+"last_commit": "2026-12-15T15:57:18Z"
+},
+{
+"file": "e2e-tests.yml",
+"last_commit": "2026-12-10T15:32:16Z"
+},
+{
+"file": "label-actions.yml",
+"last_commit": "2026-12-20T01:37:58Z"
+},
+{
+"file": "release.yml",
+"last_commit": "2026-12-17T20:57:35Z"
+},
+{
+"file": "renovate.yml",
+"last_commit": "2026-12-20T01:37:58Z"
+},
+{
+"file": "stale-i18n.yml",
+"last_commit": "2026-10-02T21:00:58Z"
+},
+{
+"file": "stale.yml",
+"last_commit": "2026-10-02T21:00:58Z"
+},
+{
+"file": "sync-fork.yml",
+"last_commit": "2026-10-28T14:58:18Z"
+}
+]
+},
+{
+"full": "ngosang/trackerslist",
+"stars": 56058,
+"branch": "master",
+"rank": 467,
+"files": []
+},
+{
+"full": "herdrdev/herdr",
+"stars": 56017,
+"branch": "master",
+"rank": 468,
+"files": [
+{
+"file": "stale-close.yml",
+"last_commit": "2026-10-28T19:44:14Z"
+}
+]
+},
+{
+"full": "gatsbyjs/gatsby",
+"stars": 55904,
+"branch": "master",
+"rank": 469,
+"files": [
+{
+"file": "schedule-stale.yml",
+"last_commit": "2026-01-23T15:26:55Z"
+}
+]
+},
+{
+"full": "azl397985856/leetcode",
+"stars": 55695,
+"branch": "master",
+"rank": 470,
+"files": []
+},
+{
+"full": "FlowiseAI/Flowise",
+"stars": 55626,
+"branch": "main",
+"rank": 471,
+"files": []
+},
+{
+"full": "romkatv/powerlevel10k",
+"stars": 55470,
+"branch": "master",
+"rank": 472,
+"files": []
+},
+{
+"full": "vuejs/core",
+"stars": 55303,
+"branch": "main",
+"rank": 473,
+"files": [
+{
+"file": "lock-closed-issues.yml",
+"last_commit": "2026-07-16T00:21:06Z"
+}
+]
+},
+{
+"full": "facebookresearch/segment-anything",
+"stars": 55273,
+"branch": "main",
+"rank": 474,
+"files": []
+},
+{
+"full": "KeygraphHQ/shannon",
+"stars": 54959,
+"branch": "main",
+"rank": 475,
+"files": []
+},
+{
+"full": "psf/requests",
+"stars": 54916,
+"branch": "main",
+"rank": 476,
+"files": [
+{
+"file": "codeql-analysis.yml",
+"last_commit": "2026-10-26T17:14:41Z"
+},
+{
+"file": "lock-issues.yml",
+"last_commit": "2026-08-25T00:45:57Z"
+}
+]
+},
+{
+"full": "AntonOsika/gpt-engineer",
+"stars": 54905,
+"branch": "main",
+"rank": 477,
+"files": [
+{
+"file": "automation.yml",
+"last_commit": "2023-08-19T06:45:54Z"
+}
+]
+},
+{
+"full": "chinese-poetry/chinese-poetry",
+"stars": 54896,
+"branch": "master",
+"rank": 478,
+"files": []
+},
+{
+"full": "wagoodman/dive",
+"stars": 54827,
+"branch": "main",
+"rank": 479,
+"files": []
+},
+{
+"full": "lencx/ChatGPT",
+"stars": 54798,
+"branch": "v2-dev",
+"rank": 480,
+"files": []
+},
+{
+"full": "DavidHDev/react-bits",
+"stars": 54645,
+"branch": "main",
+"rank": 481,
+"files": []
+},
+{
+"full": "CherryHQ/cherry-studio",
+"stars": 54641,
+"branch": "main",
+"rank": 482,
+"files": [
+{
+"file": "auto-update-catalog.yml",
+"last_commit": "2026-12-13T10:01:03Z"
+},
+{
+"file": "ci.yml",
+"last_commit": "2026-12-16T21:06:33Z"
+},
+{
+"file": "e2e-regression-test.yml",
+"last_commit": "2026-11-26T02:40:08Z"
+},
+{
+"file": "nightly-build.yml",
+"last_commit": "2026-12-07T13:01:20Z"
+},
+{
+"file": "nightly-ci-repair.yml",
+"last_commit": "2026-11-27T07:29:07Z"
+},
+{
+"file": "sync-legacy-os.yml",
+"last_commit": "2026-11-28T13:51:38Z"
+},
+{
+"file": "sync-website-docs.yml",
+"last_commit": "2026-12-17T03:48:34Z"
+}
+]
+},
+{
+"full": "upscayl/upscayl",
+"stars": 54637,
+"branch": "main",
+"rank": 483,
+"files": [
+{
+"file": "stale.yml",
+"last_commit": "2024-06-20T00:48:33Z"
+}
+]
+},
+{
+"full": "dockur/windows",
+"stars": 54619,
+"branch": "master",
+"rank": 484,
+"files": [
+{
+"file": "links.yml",
+"last_commit": "2026-07-27T22:30:42Z"
+}
+]
+},
+{
+"full": "google/material-design-icons",
+"stars": 54541,
+"branch": "master",
+"rank": 485,
+"files": [
+{
+"file": "main.yml",
+"last_commit": "2025-08-08T14:11:04Z"
+}
+]
+},
+{
+"full": "poteto/hiring-without-whiteboards",
+"stars": 54448,
+"branch": "main",
+"rank": 486,
+"files": []
+},
+{
+"full": "storytold/craft-anything",
+"stars": 54395,
+"branch": "main",
+"rank": 487,
+"files": [
+{
+"file": "freebsd.yml",
+"last_commit": "2026-11-01T05:21:23Z"
+},
+{
+"file": "nightly-dispatch.yml",
+"last_commit": "2026-11-29T21:42:49Z"
+},
+{
+"file": "nightly.yml",
+"last_commit": "2026-12-11T16:59:27Z"
+},
+{
+"file": "windows-arm64.yml",
+"last_commit": "2026-11-01T05:21:23Z"
+}
+]
+},
+{
+"full": "vsouza/awesome-ios",
+"stars": 54374,
+"branch": "master",
+"rank": 488,
+"files": []
+},
+{
+"full": "VoltAgent/awesome-openclaw-skills",
+"stars": 54361,
+"branch": "main",
+"rank": 489,
+"files": []
+},
+{
+"full": "mozilla/pdf.js",
+"stars": 54306,
+"branch": "master",
+"rank": 490,
+"files": [
+{
+"file": "update_locales.yml",
+"last_commit": "2026-12-15T12:12:11Z"
+}
+]
+},
+{
+"full": "expo/expo",
+"stars": 54185,
+"branch": "main",
+"rank": 491,
+"files": [
+{
+"file": "check-issues-nightly.yml",
+"last_commit": "2026-09-08T22:06:27Z"
+},
+{
+"file": "cli.yml",
+"last_commit": "2026-12-07T22:56:31Z"
+},
+{
+"file": "create-expo-app.yml",
+"last_commit": "2026-12-04T14:35:45Z"
+},
+{
+"file": "create-expo-module.yml",
+"last_commit": "2026-10-23T01:22:32Z"
+},
+{
+"file": "development-client-latest-e2e.yml",
+"last_commit": "2026-10-27T18:56:28Z"
+},
+{
+"file": "docs-link-health-reporter.yml",
+"last_commit": "2026-10-23T01:22:32Z"
+},
+{
+"file": "docs-upstream-sync.yml",
+"last_commit": "2026-09-09T10:24:42Z"
+},
+{
+"file": "expo-bot-help.yml",
+"last_commit": "2026-10-28T11:58:06Z"
+},
+{
+"file": "fingerprint.yml",
+"last_commit": "2026-10-22T23:03:23Z"
+},
+{
+"file": "ios-static-frameworks.yml",
+"last_commit": "2026-11-23T15:52:42Z"
+},
+{
+"file": "issue-stale.yml",
+"last_commit": "2026-10-13T16:54:31Z"
+},
+{
+"file": "lock.yml",
+"last_commit": "2026-06-08T14:20:05Z"
+},
+{
+"file": "publish-packages.yml",
+"last_commit": "2026-12-04T16:04:13Z"
+},
+{
+"file": "sdk.yml",
+"last_commit": "2026-10-22T23:03:23Z"
+},
+{
+"file": "test-install-expo-modules-nightly.yml",
+"last_commit": "2026-12-17T13:23:30Z"
+},
+{
+"file": "test-react-native-nightly.yml",
+"last_commit": "2026-12-17T13:23:30Z"
+},
+{
+"file": "test-suite-nightly.yml",
+"last_commit": "2026-10-27T18:56:28Z"
+},
+{
+"file": "validate-npm-owners.yml",
+"last_commit": "2026-12-07T18:54:45Z"
+}
+]
+},
+{
+"full": "maybe-finance/maybe",
+"stars": 54150,
+"branch": "main",
+"rank": 492,
+"files": []
+},
+{
+"full": "elder-plinius/CL4R1T4S",
+"stars": 54147,
+"branch": "main",
+"rank": 493,
+"files": []
+},
+{
+"full": "lllyasviel/Fooocus",
+"stars": 54134,
+"branch": "main",
+"rank": 494,
+"files": []
+},
+{
+"full": "dkhamsing/open-source-ios-apps",
+"stars": 53982,
+"branch": "master",
+"rank": 495,
+"files": [
+{
+"file": "ruby.yml",
+"last_commit": "2026-11-25T16:09:31Z"
+}
+]
+},
+{
+"full": "ElemeFE/element",
+"stars": 53943,
+"branch": "dev",
+"rank": 496,
+"files": []
+},
+{
+"full": "QuantumNous/new-api",
+"stars": 53850,
+"branch": "main",
+"rank": 497,
+"files": []
+},
+{
+"full": "JetBrains/kotlin",
+"stars": 53821,
+"branch": "master",
+"rank": 498,
+"files": []
+},
+{
+"full": "jesseduffield/lazydocker",
+"stars": 53640,
+"branch": "master",
+"rank": 499,
+"files": []
+},
+{
+"full": "necolas/normalize.css",
+"stars": 53469,
+"branch": "master",
+"rank": 500,
+"files": []
+}
+]
+}

@@ -26,7 +26,7 @@ export function listFiles(root, { maxFiles = 50000, tests = false } = {}) {
   return out.sort();
 }
 
-export function scanFiles(files, root) {
+export function scanFiles(files, root, opts = {}) {
   const finds = [];
   for (const p of files) {
     const rel = (relative(root, p) || p).split("\\").join("/");
@@ -34,14 +34,14 @@ export function scanFiles(files, root) {
     try { if (statSync(p).size > MAX_BYTES) continue; text = readFileSync(p, "utf8"); } catch { continue; }
     if (text.includes("\0")) continue;
     text = text.replace(/\r\n?/g, "\n");
-    try { finds.push(...detect(rel, text)); } catch (e) { finds.push({ file: rel, line: 1, expr: "", platform: "?", problem: `cronscan couldn't read this file: ${e.message}` }); }
+    try { finds.push(...detect(rel, text, { now: opts.now })); } catch (e) { finds.push({ file: rel, line: 1, expr: "", platform: "?", problem: `cronscan couldn't read this file: ${e.message}` }); }
   }
   return finds;
 }
 
 export function scan(root, opts = {}) {
   const files = listFiles(root, opts);
-  const finds = scanFiles(files, root);
+  const finds = scanFiles(files, root, opts);
   const results = finds.map(f => evaluate(f, opts));
   const busy = collisions(results, opts.now);
   for (const r of results) delete r.runs;

@@ -28,11 +28,13 @@ def match(c, t):
     dm, wm = t.day in D, (t.weekday() + 1) % 7 in W
     return (dm and wm) if both else (dm or wm)
 def get(url):
-    for i in range(4):
+    for i in range(6):
         try:
             with urllib.request.urlopen(urllib.request.Request(url, headers=H), timeout=30) as r: return json.load(r)
         except urllib.error.HTTPError as e:
             if e.code == 404: return None
+            if e.headers.get("x-ratelimit-remaining") == "0":  # primary limit: wait for the reset, don't return None
+                time.sleep(max(1, int(e.headers.get("x-ratelimit-reset", time.time() + 60)) - time.time() + 2)); continue
             time.sleep(20 if e.code in (403, 429) else 2)
         except Exception: time.sleep(2)
 def main(OUT):

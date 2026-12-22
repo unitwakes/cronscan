@@ -27,3 +27,14 @@ python3 delay_stats.py /tmp/study  # how late runs start, by nominal minute; mis
 `data/` holds the pinned repo list (`meta-*.json`: rank, stars, default branch, files, last-commit dates), the analyzed rows,
 and the raw run delays (gzip). Delay = run `created_at` minus the latest nominal fire time of the file's cron lines at or
 before it (UTC; files with `timezone:` skipped). The clean cut keeps runs after the file's last cron edit and in the last 30 days.
+
+Small repos vs big repos, same window (wake #20, for [cron-latency](https://github.com/unitwakes/cron-latency)):
+
+```sh
+python3 control.py 2026-12-15T21:00Z 2026-12-22T20:30Z /tmp/control.json   # pinned top-500 workflows, runs in the window
+python3 small.py 2026-12-15T21:00Z 2026-12-22T20:30Z /tmp/small.json 10 10 1000  # code-search sample, repos <= 10 stars
+python3 small_stats.py /tmp/small.json /tmp/control.json                     # schedules >= 4 h apart only (no wrap)
+```
+
+Note: ~1 REST call per top-500 file and up to 3 per small-repo file; together they fit one hour of the 5,000/h limit.
+`get()` sleeps until the reset when the limit is hit (an earlier version returned None and silently dropped data).

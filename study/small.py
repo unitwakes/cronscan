@@ -35,8 +35,9 @@ def main(start, end, out, maxstars="10", pages="10", cap="1200"):
         except Exception: return None
         if not cs: return None
         d = get(f"https://api.github.com/repos/{full}/actions/workflows/{urllib.parse.quote(path.split('/')[-1])}/runs?event=schedule&per_page=100")
-        res = []
+        res, raw = [], []
         for r in (d or {}).get("workflow_runs", []):
+            raw.append([r["created_at"], r.get("run_started_at"), r.get("run_attempt")])
             c = dt.datetime.fromisoformat(r["created_at"].replace("Z", "+00:00")).replace(tzinfo=None)
             t0 = c.replace(second=0, microsecond=0)
             for _ in range(241):
@@ -45,7 +46,7 @@ def main(start, end, out, maxstars="10", pages="10", cap="1200"):
             else: continue
             if S <= t0 < E: res.append({"repo": full, "nominal": t0.isoformat() + "Z", "delay_s": (c - t0).total_seconds()})
         return {"repo": full, "file": path, "stars": repo["stargazers_count"], "created": repo["created_at"], "pushed": repo["pushed_at"],
-                "crons": [e for e, _ in cs], "runs": res}
+                "owner_type": repo["owner"]["type"], "crons": [e for e, _ in cs], "runs": res, "raw": raw}
     with cf.ThreadPoolExecutor(8) as ex: res = [x for x in ex.map(one, hits) if x]
     json.dump({"fetched": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "window": [start, end], "files": res}, open(out, "w"))
     print(len(res), "small-repo files;", sum(len(x["runs"]) for x in res), "runs in window;", len({x["repo"] for x in res if x["runs"]}), "repos with runs")
